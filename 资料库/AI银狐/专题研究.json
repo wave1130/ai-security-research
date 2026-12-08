@@ -1,6 +1,6 @@
 {
   "title": "AI银狐：AI信任链、软件投递与终端防护",
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-12-05",
   "type": "多来源研究解读",
   "sources": [
     {
@@ -74,6 +74,14 @@
       "title": "甲蚁（G01）团伙攻击态势深入分析报告",
       "url": "https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html",
       "scope": "仅取得原始公告搜索索引；正文附件未获取，直接访问返回404"
+    },
+    {
+      "id": "cncert-g04",
+      "org": "CNCERT / 安恒信息",
+      "date": "2026-12-04",
+      "title": "CNCERT 银狐“灰鹦（G04）”团伙攻击态势分析",
+      "url": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+      "scope": "已核对网页原文的事件、仿冒主题与统计口径；未复测样本或独立验证监测数据。"
     }
   ],
   "sections": [
@@ -214,6 +222,18 @@
       "sources": []
     },
     {
+      "id": "cncert-g04-20261204",
+      "title": "12 月 5 日补充：灰鹦 G04 与 AI 品牌诱饵",
+      "label": "原文解读",
+      "paragraphs": [
+        "CNCERT 12 月 4 日报告将灰鹦 G04 的多条仿冒安装包投递与同一活动分支关联，并在仿冒主题表中列出 DeepSeek、Hello-GPT。监测的 42,540 台境内受控设备对应 11 月 17–29 日的多类仿冒链总体，不能归给其中某个 AI 品牌。",
+        "证据支持借 AI 品牌引流。报告未建立该分支与 AI 辅助制站、自主 Agent 入侵或正版发布链失陷的联系。对 Agent 软件获取流程，校验下载来源和安装授权应独立于搜索排序；对已运行的可疑安装包，按原始响应建议隔离并保全终端证据。"
+      ],
+      "sources": [
+        "cncert-g04"
+      ]
+    },
+    {
       "id": "gaps",
       "title": "仍待核实的问题与后续更新",
       "label": "研究边界",
@@ -230,7 +250,7 @@
     "可复现的AI推荐和下载过程",
     "AI生成页面的直接证据及独立验证"
   ],
-  "last_checked_at": "2026-11-15",
+  "last_checked_at": "2026-12-08",
   "check_history": [
     {
       "date": "2026-11-13",
@@ -242,6 +262,30 @@
       "date": "2026-11-15",
       "result": "金钩G03已发现更完整转载，但尚未取得CNCERT或联合发布方原始材料；继续待核实，不使用转载规模或推断AI参与。",
       "source": "https://www.secrss.com/articles/95524",
+      "confirmed_new_event": false
+    },
+    {
+      "date": "2026-12-05",
+      "result": "核实 CNCERT 12 月 4 日灰鹦报告。AI 关联限部分仿冒主题；不推定自主攻击。",
+      "source": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+      "confirmed_new_event": true
+    },
+    {
+      "date": "2026-12-06",
+      "result": "复查 CNCERT 及公开研究。12 月 4 日 G04 原文已入站，未发现窗口内有新增可验证的 AI 辅助制站或自主执行证据。",
+      "source": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+      "confirmed_new_event": false
+    },
+    {
+      "date": "2026-12-07",
+      "result": "复查 CNCERT 与公开来源，未发现窗口内有新增证据足以确认银狐使用自主 Agent。灰鹦 G04 原文仍按部分样本借 AI 品牌引流记录。",
+      "source": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+      "confirmed_new_event": false
+    },
+    {
+      "date": "2026-12-08",
+      "result": "复核 CNCERT 与公开来源，未核实新的银狐 AI 自主运行或工具轨迹。SafeDep 的仿冒模型供应商调查缺少银狐关联证据，独立归档。",
+      "source": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
       "confirmed_new_event": false
     }
   ]

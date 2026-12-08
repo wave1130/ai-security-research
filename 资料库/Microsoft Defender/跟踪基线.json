@@ -12,7 +12,7 @@
   ],
   "status": {
     "discovery": "Windows/macOS GA，存在单独预览组合",
-    "runtime": "11月17日Defender官方博客宣布Windows运行时GA；Learn概览和矩阵仍标Preview，具体组合与版本需核对",
+    "runtime": "Ignite Book of News 逐项列出 Windows GA 组合与 P2；Learn 概览、配置和矩阵仍标 Preview，实际版本与可用性待验证",
     "cloud_agent_posture": "11月17日公告第三方云Agent姿态预览；依赖Agent 365连接相应平台",
     "soc": "Perception GA；ISOC核心能力GA，完整SIEM与部分新增功能仍预览"
   },
@@ -52,6 +52,14 @@
     {
       "title": "微软Agentic Insider战略说明",
       "url": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/"
+    },
+    {
+      "title": "Microsoft Defender XDR 设备码钓鱼防护预览",
+      "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks"
+    },
+    {
+      "title": "Microsoft Security Research 关于 Linux 入侵的调查",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
     }
   ],
   "sections": [
@@ -172,7 +180,7 @@
       ]
     }
   ],
-  "last_checked_at": "2026-11-19",
+  "last_checked_at": "2026-12-04",
   "check_history": [
     {
       "date": "2026-11-06",
@@ -221,7 +229,7 @@
       ]
     }
   ],
-  "last_reviewed_at": "2026-11-19",
+  "last_reviewed_at": "2026-12-08",
   "documentation_reviews": [
     {
       "id": "defender-preview-tool-response-limit",
@@ -247,6 +255,103 @@
       "setup": "https://learn.microsoft.com/en-us/defender-endpoint/configure-ai-agent-runtime-protection",
       "release_notes": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
       "result": "Learn发布说明将Windows和macOS的受支持本地Agent及其配置的MCP发现列入10月GA，WSL发现仍预览。11月17日更新的配置页和运行时概览仍标Preview，矩阵仍将Windows运行时标为预览。部署渠道可为Intune或Defender门户；配置需要支持的Agent与端点状态以及配置文档所列许可。未核实完整GA切换、修复或云端/XDR新增状态，故不另报一次功能发布。"
+    },
+    {
+      "date": "2026-11-20",
+      "source_document_publication": "2026-11-17",
+      "announcement": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "result": "Ignite Book of News 对 Defender for Endpoint P2 列出 Windows 正式可用组合：原生事件检查覆盖Claude Code、GitHub Copilot CLI 和应用、Claude Desktop 的 Code 功能，以及 VS Code 的 GitHub Copilot / Claude Code 扩展；网络检查覆盖Open Claw、Ollama Desktop、ChatGPT Classic 及 ChatGPT Desktop 的 Chat 功能。 11月20日复核：Learn 概览、部署指南及支持矩阵仍标预览，两个检查路径不可互换。未在租户验证兼容版本、策略是否生效或既有工具响应阻断限制是否修复。补充的是11月17日发布的支持证据，不是新一轮GA。"
+    },
+    {
+      "date": "2026-11-22",
+      "overview": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+      "release_notes": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+      "setup": "https://learn.microsoft.com/en-us/defender-endpoint/configure-ai-agent-runtime-protection",
+      "result": "复核 Learn 发布说明：支持的 Windows 与 macOS 本地 Agent/MCP 发现仍列 10 月 GA，WSL 发现仍为预览。运行时概览与部署文档仍标预览，Ignite 公告与文档口径需继续分别记录。未实测租户状态，未核实云端保护和 XDR 的新发布。"
+    },
+    {
+      "date": "2026-11-24",
+      "source_document_updated": "2026-11-23",
+      "result": "Microsoft Learn 文档 11 月 23 日更新：11 月 22 日起，支持的 Copilot Studio Agent 在启用 Security for AI agents 的租户中分批获得租户级自动接入公测。旧接入体验计划 12 月 23 日停用，已有阻断设置不会迁移；未启用阻断规则时仅审计。 云端许可、工具调用与本地运行时分别验证。本地支持矩阵仍标预览；未实测。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/transition-agent-security-to-agent-365",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "result": "回查 Microsoft Learn。Endpoint 支持矩阵仍把 Windows 运行时保护标为预览，发现能力与 Hooks、网络检查分别核对；继续保留与 Ignite 公告的口径差异。XDR 文档继续标示已公告的 Copilot Studio 租户级接入转换和 12 月 23 日旧接入停用安排。未见足以改写上线状态的证据，未在租户中实测。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "result": "补充 GitHub Copilot CLI 设备码钓鱼预览。检测需 E5、Safe Links、Defender for Cloud Apps 连接器与 GitHub EMU，自动中断需 Entra ID 联合的 EMU。Endpoint 支持矩阵仍将 Windows 运行时保护标为预览；未在租户实测。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks",
+        "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "result": "12 月 1 日威胁研究记录 Linux 入侵中出现的 Defender for Endpoint 告警及 XDR 调查建议。告警时间与覆盖依案例而异。Endpoint Agent 支持矩阵仍列 Windows 运行时为预览。",
+      "sources": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "result": "12 月文档列出 Defender for Endpoint 通用 Linux 桌面支持及防篡改审计 GA，版本门槛为 101.26102.0001。支持矩阵仍将 Windows Agent 运行时列为预览。XDR 的 Copilot Studio 首批自动接入、云端保护和 12 月 23 日迁移安排以专项文档为准。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "source_document_publication": "2026-12-03",
+      "result": "微软 12 月汇总将 Entra Internet Access 的 MCP 防火墙、按本地 Agent 定向网络控制以及由 Defender 和 Global Secure Access 支持的发现后分配 Entra Agent ID 列为公开预览。Agent 365 Dynamic Agent Risk 也为预览。摘要另列 Purview 与 Global Secure Access 的网络 DLP 为 GA，对应 Entra Internet Access 与 Purview。 月度汇总包含 Ignite 和更早披露的能力，不能用 12 月 3 日替代功能首发日期。支持矩阵仍将 Windows Agent 运行时列为预览。未实测租户、未证实本地 stdio 或未转发流量覆盖。Copilot Studio 的 XDR 接入仍按专项文档及 12 月 23 日旧体验停用安排执行。",
+      "sources": [
+        "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+        "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall",
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "result": "复核支持矩阵与 XDR 实时保护文档。Endpoint 仍列 Windows 运行时预览，Hooks 与网络检查分表；云实时防护的支持对象限文档列出的 Microsoft Foundry、Copilot Studio 和 Agent 365 Tooling Servers。旧 Copilot Studio 接入计划 12 月 23 日停用，已配置的阻断规则不会自动迁移。未见新的产品上线证据。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "result": "复查 Endpoint 支持矩阵仍列 Windows Agent 运行时预览，按 Hooks 与网络检查分别列支持组合。XDR 的云端保护与 Copilot Studio 12 月 23 日旧接入迁移继续依专项文档。补收 12 月 3 日 Cato 的 Microsoft 365 Copilot 安全研究，关联产品边界；未由此确认 Defender 覆盖能力或上线状态。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+        "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "result": "复核 Endpoint 支持矩阵仍列 Windows Agent 运行时预览，发现与 Hooks／网络检查分别核对。XDR 云端实时保护按 Foundry、Copilot Studio 与 Agent 365 Tooling Servers 的文档范围；Copilot Studio 旧接入 12 月 23 日停用提示仍在。Defender for Office 365 Plan 2 的入站邮件检测与 Purview 对外部邮件的预览限制属于不同层，均无公开实测可证明覆盖 ReLeak 三条外发路径。",
+      "sources": [
+        "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+        "https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/prompt-injection-protection-defender-for-office-365",
+        "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
+      ]
     }
   ]
 }

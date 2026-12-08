@@ -75,6 +75,8 @@
   },
   {
     "id": "shadow-ai",
+    "mergedInto": "topic-shadow-agent.html",
+    "sectionAnchors": ["scope", "discovery", "vendors", "governance", "evaluation"],
     "title": "影子 AI：从发现到数据与行动治理",
     "en": "Shadow AI: Discovery, Governance and Verifiable Controls",
     "org": "本项目 / Reco / Akto / Zenity / Cyera",
@@ -241,11 +243,11 @@
     ],
     "readingScope": "来源内容、官方描述与本项目分析分别标注；非逐字全文译本",
     "wordCount": 4298,
-    "readingUrl": "shadow-ai.html",
+    "readingUrl": "topic-shadow-agent.html",
     "localLinks": [
       {
         "title": "打开完整影子 AI 专题",
-        "url": "shadow-ai.html"
+        "url": "topic-shadow-agent.html"
       }
     ],
     "noteUrl": "reading/f7e7b2332ed0.html"
@@ -354,7 +356,7 @@
       },
       {
         "title": "影子 AI 综合专题",
-        "url": "shadow-ai.html#reco"
+        "url": "topic-shadow-agent.html#reco"
       }
     ],
     "noteUrl": "reading/8089aae8b0a7.html"
@@ -478,7 +480,7 @@
     "localLinks": [
       {
         "title": "影子 AI 综合专题",
-        "url": "shadow-ai.html#akto"
+        "url": "topic-shadow-agent.html#akto"
       }
     ],
     "noteUrl": "reading/615162144610.html"
@@ -588,7 +590,7 @@
       },
       {
         "title": "影子 AI 专题",
-        "url": "shadow-ai.html#case"
+        "url": "topic-shadow-agent.html#case"
       }
     ],
     "noteUrl": "reading/e6f9502d221f.html"

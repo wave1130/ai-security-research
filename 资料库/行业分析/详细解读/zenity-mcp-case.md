@@ -75,4 +75,4 @@ Zenity · 核实于 2026-11-03
 ## 延伸阅读
 
 - [打开完整逐段精读](../../../web/zenity-video-umv5.html)
-- [影子 AI 专题](../../../web/shadow-ai.html#case)
+- [影子 AI 专题](../../../web/topic-shadow-agent.html#case)

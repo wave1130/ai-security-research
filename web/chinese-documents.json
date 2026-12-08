@@ -42,6 +42,13 @@
     "parent": "industry.html"
   },
   {
+    "title": "Agent 沙箱安全：选型与验收参考",
+    "kind": "专题与资料目录",
+    "url": "reading/4228cdd54412.html",
+    "source": "资料库/Agent沙箱/Agent 沙箱安全：选型与验收参考.md",
+    "parent": "industry.html"
+  },
+  {
     "title": "Armadin 产品研究与视频资料",
     "kind": "中文产品研究",
     "url": "reading/01e089eeb196.html",
@@ -172,21 +179,14 @@
     "kind": "专题与资料目录",
     "url": "reading/5b8bf8c53d6a.html",
     "source": "资料库/影子AI/2026-11-15-MCP环境与身份边界.md",
-    "parent": "shadow-ai.html"
+    "parent": "topic-shadow-agent.html"
   },
   {
     "title": "影子 AI 专题资料库",
     "kind": "专题与资料目录",
     "url": "reading/9516f5eaba40.html",
     "source": "资料库/影子AI/README.md",
-    "parent": "shadow-ai.html"
-  },
-  {
-    "title": "影子 AI 专题",
-    "kind": "专题与资料目录",
-    "url": "reading/4a0b6268feb7.html",
-    "source": "资料库/影子AI/影子AI专题研究.md",
-    "parent": "shadow-ai.html"
+    "parent": "topic-shadow-agent.html"
   },
   {
     "title": "Cisco拟引入Claude Mythos：红队能力加强，同时强调授权目标与操作归属",
@@ -382,13 +382,6 @@
     "kind": "中文报告解读",
     "url": "reading/2e30c9ccddb1.html",
     "source": "资料库/行业分析/详细解读/sacr-soc.md",
-    "parent": "industry.html"
-  },
-  {
-    "title": "影子 AI：从发现到数据与行动治理",
-    "kind": "中文报告解读",
-    "url": "reading/f7e7b2332ed0.html",
-    "source": "资料库/行业分析/详细解读/shadow-ai.md",
     "parent": "industry.html"
   },
   {

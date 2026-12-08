@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="影子 AI 风险调查示例。使用模拟日志查看数据操作、策略结果与关联事件。">
+  <title>影子 AI 风险调查 · AI 安全研究</title>
+  <link rel="stylesheet" href="hub.css?v=05f4b9b7850f">
+  <script defer src="site-nav.js?v=9bcda9836acc"></script>
+  <style>
+    .investigation { --surface: #fff; --soft-blue: #eff4ff; --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='m2.5 4.5 3.5 3.5 3.5-3.5' fill='none' stroke='%23647087' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); font-size: 1rem; line-height: 1.6; }
+    .investigation .investigation-intro { padding: 20px 0 26px; }
+    .investigation .investigation-intro h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.65rem); letter-spacing: -.035em; }
+    .investigation .breadcrumb { display: flex; gap: 10px; align-items: center; margin: 24px 0 0; font-size: .875rem; }
+    .investigation .breadcrumb span { color: var(--muted); }
+    .intro-title, .log-heading, .drawer-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .intro-title { justify-content: flex-start; flex-wrap: wrap; }
+    .demo-label { padding: 3px 10px; border: 1px solid #c8d6fc; border-radius: 5px; background: var(--soft-blue); color: var(--blue); font-size: .875rem; font-weight: 650; white-space: nowrap; }
+    .intro-copy { margin: 10px 0 0; color: var(--muted); }
+    .statistics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 28px; }
+    .statistics > div { min-width: 0; padding: 15px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+    .statistics dt { font-size: .875rem; color: var(--muted); }
+    .statistics dd { margin: 4px 0 0; font-size: 1.9rem; font-weight: 720; line-height: 1.15; font-variant-numeric: tabular-nums; }
+    .statistics > :first-child { border-color: #c4d4fb; background: var(--soft-blue); }
+    .statistics > :first-child dd { color: var(--blue); }
+    .investigation .log-panel { margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .log-heading { align-items: baseline; flex-wrap: wrap; padding: 19px 22px 12px; }
+    .investigation .log-heading h2 { margin: 0; font-size: 1.35rem; }
+    .log-heading p, .filter-status { margin: 0; color: var(--muted); font-size: .875rem; }
+    .log-heading-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+    .log-controls { display: grid; grid-template-columns: minmax(170px, 1fr) minmax(148px, max-content) repeat(3, minmax(122px, max-content)) auto; gap: 10px; padding: 0 22px 10px; align-items: end; }
+    :is(.log-controls, .rule-form) label { display: grid; min-width: 0; gap: 5px; color: #465570; font-size: .875rem; }
+    :is(.log-controls, .rule-form) :is(input, select), .control-button { min-height: 43px; border: 1px solid #c9d3e4; border-radius: 6px; background: var(--surface); color: var(--ink); padding: 8px 11px; }
+    .log-controls input { width: 100%; }
+    :is(.log-controls, .rule-form) select { width: 100%; padding-right: 40px; appearance: none; background: var(--surface) var(--select-chevron) no-repeat right 12px center / 12px 12px; }
+    .control-button { cursor: pointer; color: var(--blue); font-weight: 650; white-space: nowrap; }
+    .control-button:hover { border-color: var(--blue); background: var(--soft-blue); }
+    .control-button.primary-control { border-color: var(--blue); background: var(--blue); color: #fff; }
+    .control-button.primary-control:hover { background: #002682; }
+    .control-button.primary-control:disabled { border-color: var(--line); background: #e9edf5; color: #59667d; cursor: default; }
+    .filter-status { min-height: 36px; padding: 0 22px 10px; }
+    .active-rule { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; margin: 2px 22px 12px; padding: 10px 12px; border: 1px solid #c8d6fc; border-radius: 6px; background: var(--soft-blue); font-size: .875rem; }
+    .active-rule [role="status"] { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 8px; overflow-wrap: anywhere; }
+    .table-container { overflow-x: auto; border-top: 1px solid var(--line); }
+    .log-table { width: 100%; min-width: 900px; border-collapse: collapse; text-align: left; }
+    .log-table th, .log-table td { padding: 11px 14px; border-bottom: 1px solid #e8edf5; vertical-align: middle; }
+    .log-table th:first-child, .log-table td:first-child { padding-left: 22px; }
+    .log-table th:last-child, .log-table td:last-child { padding-right: 22px; }
+    .log-table thead th { background: #f2f5fb; color: #43526f; font-size: .875rem; font-weight: 650; white-space: nowrap; }
+    .log-table td { font-size: .9rem; }
+    .log-table tbody tr:last-child td { border-bottom: 0; }
+    .log-table tbody tr[data-log-id] { cursor: pointer; }
+    .log-table tbody tr[data-log-id]:is(:hover, :focus-within) { background: #f5f8ff; }
+    .log-time { white-space: nowrap; color: #465570; font: .875rem/1.5 ui-monospace, monospace; }
+    .event-title { display: block; font-weight: 650; }
+    .event-subject { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; color: var(--muted); overflow-wrap: anywhere; font-size: .875rem; }
+    .event-subject code { font-size: .8125rem; }
+    .event-tool { display: block; color: var(--blue); font-size: .8125rem; overflow-wrap: anywhere; }
+    .asset-name { display: block; color: var(--ink); font-weight: 650; }
+    .asset-kind { display: block; color: var(--muted); font-size: .875rem; }
+    .event-asset { display: none; }
+    .log-open { min-height: 36px; padding: 4px 0; border: 0; background: transparent; color: var(--blue); font-weight: 650; cursor: pointer; }
+    .tag { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 5px; white-space: nowrap; font-size: .875rem; font-weight: 650; background: #eff2f7; color: #495772; }
+    .tag[data-value="高风险"], .tag[data-value="已阻断"] { background: #fcebf0; color: #962447; }
+    .tag[data-value="中风险"] { background: #fff2dd; color: #804900; }
+    .tag[data-value="已放行"] { background: #eaf1ff; color: var(--blue); }
+    .empty-row { height: 92px; text-align: center; color: var(--muted); }
+    .investigation footer { margin: 0; flex-direction: row; flex-wrap: wrap; font-size: .875rem; }
+    .investigation footer a { color: var(--blue); font-weight: 650; }
+    .investigation footer nav { display: flex; flex-wrap: wrap; gap: 16px; }
+    .log-drawer { position: fixed; inset: 0 0 0 auto; width: min(100%, 600px); max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; border-left: 1px solid var(--line); background: var(--surface); color: var(--ink); box-shadow: -10px 0 40px #14213e25; }
+    .log-drawer::backdrop { background: #111e3a70; }
+    body:has(.log-drawer[open]) { overflow: hidden; }
+    .drawer-top { position: sticky; top: 0; z-index: 1; padding: 14px 24px; border-bottom: 1px solid var(--line); background: var(--surface); }
+    .drawer-top strong { color: var(--blue); }
+    .drawer-top .control-button { min-height: 38px; }
+    .drawer-body { padding: 22px 24px 32px; }
+    .drawer-id { margin: 0 0 6px; color: var(--muted); font: .875rem/1.5 ui-monospace, monospace; }
+    .investigation .drawer-body h2 { margin: 0 0 13px; font-size: 1.65rem; }
+    .drawer-tags, .drawer-tabs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .drawer-tags time { margin-left: 3px; color: var(--muted); font-size: .875rem; }
+    .drawer-tabs { margin: 20px 0 16px; border-bottom: 1px solid var(--line); }
+    .drawer-tabs button { padding: 8px 13px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--muted); cursor: pointer; }
+    .drawer-tabs [aria-pressed="true"] { border-color: var(--blue); color: var(--blue); font-weight: 700; }
+    .detail-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; margin: 4px 0 20px; }
+    .detail-fields > div { min-width: 0; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .detail-fields .full-width { grid-column: 1 / -1; }
+    .detail-fields dt { color: var(--muted); font-size: .875rem; }
+    .detail-fields dd { margin: 2px 0 0; font-size: .9375rem; overflow-wrap: anywhere; }
+    .evidence-note { padding: 12px 14px; background: var(--soft-blue); border-left: 3px solid var(--blue); }
+    .evidence-note p { margin: 4px 0 0; font-size: .9375rem; }
+    .investigation .detail-heading { margin: 20px 0 7px; font-size: 1.05rem; }
+    .related-logs { list-style: none; padding: 0; margin: 0; }
+    .related-logs button { display: flex; gap: 10px; align-items: baseline; width: 100%; padding: 9px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--blue); text-align: left; cursor: pointer; }
+    .related-logs button:hover { background: var(--soft-blue); }
+    .raw-log { max-width: 100%; margin: 0; padding: 16px; border-radius: 6px; background: #152341; color: #eef4ff; white-space: pre-wrap; overflow-wrap: anywhere; font: .875rem/1.65 ui-monospace, monospace; }
+    .rule-form .drawer-body { padding-bottom: 20px; }
+    .rule-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .rule-form input { min-width: 0; width: 100%; }
+    .rule-form fieldset { min-width: 0; margin: 20px 0 0; padding: 0; border: 0; }
+    .rule-form legend { padding: 0; font-size: 1.05rem; font-weight: 700; }
+    .rule-hint { margin: 5px 0 10px; color: #465570; font-size: .875rem; }
+    .rule-template-note { margin-bottom: 0; }
+    #rule-drawer { scroll-padding-block: 74px; }
+    .rule-preview { margin: 20px 0 0; padding: 12px 14px; border: 1px solid #c8d6fc; border-radius: 6px; background: var(--soft-blue); }
+    .investigation .rule-preview h3 { margin: 0; font-size: 1.05rem; }
+    .rule-preview p { margin: 3px 0; font-size: .9375rem; overflow-wrap: anywhere; }
+    .rule-results { list-style: none; margin: 6px 0 0; padding: 0; }
+    .rule-results li { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; padding: 5px 0; border-top: 1px solid #d8e2f7; font-size: .875rem; }
+    .rule-results code { font-size: .8125rem; }
+    .rule-config { margin: 12px 0 0; font-size: .875rem; }
+    .rule-config pre { margin-top: 7px; }
+    .rule-references { margin: 12px 0 0; font-size: .875rem; }
+    .rule-references a { color: var(--blue); font-weight: 650; }
+    .rule-actions { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 9px; padding: 12px 24px; border-top: 1px solid var(--line); background: var(--surface); }
+    .mobile-table-hint { display: none; }
+    @media (max-width: 980px) {
+      .log-controls { grid-template-columns: repeat(4, minmax(0, 1fr)) auto; }
+      .log-controls > :first-child { grid-column: 1 / -1; }
+      .mobile-table-hint { display: inline; }
+    }
+    @media (max-width: 560px) {
+      .statistics { gap: 7px; margin-bottom: 20px; }
+      .statistics > div { padding: 11px 9px; }
+      .statistics dd { font-size: 1.55rem; }
+      .log-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #reset-filters { grid-column: 1 / -1; }
+      .log-heading, .log-controls, .filter-status { padding-inline: 13px; }
+      .active-rule { margin-inline: 13px; }
+      .log-head-date { line-height: 1.45; }
+      .drawer-top, .drawer-body, .rule-actions { padding-inline: 16px; }
+      .rule-grid { grid-template-columns: 1fr; }
+      .log-table { min-width: 740px; }
+      .log-table .asset-column { display: none; }
+      .event-asset { display: block; color: var(--blue); font-size: .875rem; font-weight: 650; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (forced-colors: active) { :is(.log-controls, .rule-form) select { appearance: auto; background-image: none; } }
+  </style>
+</head>
+<body class="hub" data-section="topics">
+  <main class="investigation">
+    <p class="breadcrumb"><a href="topics.html">主题研究</a><span aria-hidden="true">/</span><a href="topic-shadow-agent.html">影子 AI</a><span aria-hidden="true">/</span><span>风险调查</span></p>
+    <header class="investigation-intro">
+      <div class="intro-title"><h1>影子 AI 风险调查</h1><span class="demo-label">模拟数据</span></div>
+      <p class="intro-copy">从一条日志核对操作主体、关联的 AI 应用或 Agent、执行动作和数据去向。</p>
+    </header>
+
+    <dl class="statistics" aria-label="样本日志统计">
+      <div><dt>全部日志</dt><dd id="total-count">—</dd></div>
+      <div><dt>高风险日志</dt><dd id="high-count">—</dd></div>
+      <div><dt>已阻断动作</dt><dd id="blocked-count">—</dd></div>
+    </dl>
+
+    <section class="log-panel" aria-labelledby="logs-title">
+      <div class="log-heading">
+        <h2 id="logs-title">数据日志</h2>
+        <div class="log-heading-actions">
+          <p class="log-head-date"><time datetime="2026-11-22">2026-11-22</time> · 北京时间 (UTC+8)</p>
+          <button class="control-button primary-control" id="open-rule" type="button" aria-haspopup="dialog" aria-controls="rule-drawer">定义风险规则</button>
+        </div>
+      </div>
+      <div class="log-controls">
+        <label>搜索日志<input id="log-search" type="search" placeholder="事件、主体、Agent 实例 ID 或会话 ID"></label>
+        <label>AI 应用 / Agent<select id="asset-filter"><option value="">全部 AI 资产</option></select></label>
+        <label>来源<select id="source-filter"><option value="">全部来源</option></select></label>
+        <label>风险等级<select id="risk-filter"><option value="">全部等级</option></select></label>
+        <label>处置结果<select id="outcome-filter"><option value="">全部结果</option></select></label>
+        <button class="control-button" id="reset-filters" type="button">重置筛选</button>
+      </div>
+      <div class="active-rule" id="active-rule" hidden>
+        <div id="active-rule-summary" role="status"></div>
+        <button class="control-button" id="clear-rule" type="button">移除规则筛选</button>
+      </div>
+      <div class="filter-status">
+        <span id="filter-count" role="status"></span>
+        <span class="mobile-table-hint"> · 可横向滑动查看日志</span>
+      </div>
+      <div class="table-container" role="region" aria-label="数据日志表格" tabindex="0">
+        <table class="log-table">
+          <thead><tr><th scope="col">时间</th><th scope="col">事件 / 主体</th><th scope="col" class="asset-column">AI 应用 / Agent</th><th scope="col">来源</th><th scope="col">风险</th><th scope="col">结果</th><th scope="col">操作</th></tr></thead>
+          <tbody id="log-rows"></tbody>
+        </table>
+      </div>
+      <noscript><p class="filter-status">启用 JavaScript 后可查看模拟日志和交互详情。</p></noscript>
+    </section>
+
+    <footer>
+      <span>记录、账号和数据对象均为虚构样本。</span>
+      <nav aria-label="专题相关链接"><a href="topic-shadow-agent.html">返回专题</a><a href="topic-shadow-agent.html#evidence">证据判读方法</a></nav>
+    </footer>
+
+    <dialog class="log-drawer" id="log-drawer" aria-labelledby="drawer-heading">
+      <div class="drawer-top">
+        <strong id="drawer-heading">日志详情</strong>
+        <button type="button" class="control-button" id="close-drawer" autofocus>关闭</button>
+      </div>
+      <div class="drawer-body">
+        <p class="drawer-id" id="detail-id"></p>
+        <h2 id="detail-title" tabindex="-1"></h2>
+        <div class="drawer-tags" id="detail-tags"></div>
+        <div class="drawer-tabs" role="group" aria-label="详情视图">
+          <button type="button" aria-pressed="true" aria-controls="overview-panel" id="show-overview">概览</button>
+          <button type="button" aria-pressed="false" aria-controls="json-panel" id="show-json">原始日志 JSON</button>
+        </div>
+        <div id="overview-panel">
+          <h3 class="detail-heading">AI 应用 / Agent</h3>
+          <dl class="detail-fields" id="asset-fields"></dl>
+          <h3 class="detail-heading">主体标识</h3>
+          <dl class="detail-fields" id="identity-fields"></dl>
+          <h3 class="detail-heading">操作与数据</h3>
+          <dl class="detail-fields" id="detail-fields"></dl>
+          <div class="evidence-note"><strong>证据说明</strong><p id="detail-evidence"></p></div>
+          <div id="related-section">
+            <h3 class="detail-heading">同一会话的日志</h3>
+            <ul class="related-logs" id="related-logs"></ul>
+          </div>
+        </div>
+        <div id="json-panel" hidden>
+          <pre class="raw-log" id="raw-log" tabindex="0" aria-label="模拟原始日志 JSON"></pre>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="log-drawer" id="rule-drawer" aria-labelledby="rule-heading">
+      <div class="drawer-top">
+        <strong id="rule-heading">定义风险规则</strong>
+        <button type="button" class="control-button" id="close-rule" autofocus>关闭</button>
+      </div>
+      <form class="rule-form" id="risk-rule-form">
+        <div class="drawer-body">
+          <div class="rule-grid">
+            <label>研究场景模板
+              <select id="rule-template"><option value="">自定义</option></select>
+            </label>
+            <label>规则名称<input name="ruleName" type="text" required></label>
+          </div>
+          <p class="rule-hint rule-template-note" id="rule-template-note"></p>
+
+          <fieldset aria-describedby="rule-match-help">
+            <legend>匹配条件</legend>
+            <p class="rule-hint" id="rule-match-help">已选条件须同时满足。实际工具按服务和工具名精确匹配。</p>
+            <div class="rule-grid">
+              <label>AI 应用 / Agent<select name="asset"><option value="">不限</option></select></label>
+              <label>操作所用账号 / 租户<select name="account"><option value="">不限</option></select></label>
+              <label>动作分类 / 观测事件<select name="operation"><option value="">不限</option></select></label>
+              <label>实际工具<select name="tool_ref"><option value="">不限</option></select></label>
+              <label>数据分类<select name="classification"><option value="">不限</option></select></label>
+              <label>目的端<select name="destination"><option value="">不限</option></select></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>命中时的风险评定</legend>
+            <div class="rule-grid">
+              <label>风险等级<select name="level"><option>低风险</option><option>中风险</option><option>高风险</option></select></label>
+              <label>建议处置<select name="response"><option>记录并复核</option><option>告警并调查</option><option>要求审批</option><option>建议执行前拦截</option></select></label>
+            </div>
+          </fieldset>
+
+          <div class="rule-preview" aria-labelledby="rule-preview-title">
+            <h3 id="rule-preview-title" tabindex="-1">模拟日志预览</h3>
+            <p id="rule-preview-status" role="status"></p>
+            <p id="rule-preview-decision"></p>
+            <ul class="rule-results" id="rule-preview-results"></ul>
+          </div>
+          <details class="rule-config">
+            <summary>查看规则配置 JSON</summary>
+            <pre class="raw-log" id="rule-json" tabindex="0" aria-label="风险规则配置 JSON"></pre>
+          </details>
+          <p class="rule-references"><a href="topic-shadow-agent.html#risks">影子 AI 风险研究</a> · <a href="topic-shadow-agent.html#evidence">证据判读方法</a></p>
+        </div>
+        <div class="rule-actions">
+          <button type="button" class="control-button" id="jump-rule-preview">查看预览</button>
+          <button type="submit" class="control-button primary-control" id="apply-rule">应用到日志筛选</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <script>
+    (() => {
+      const date = "2026-11-22";
+      const actors = {
+        "analyst-07": {
+          name: "分析员 07", type: "人员", source: "受管浏览器配置文件 → 企业目录",
+          evidence: "浏览器采集器取得企业配置文件的已登录身份，并关联到企业目录中的 analyst-07。外部 AI 租户来自单独的账号归属信号，个人账号名未采集。"
+        },
+        "svc-demo-agent": {
+          name: "工单助手运行账号", type: "服务身份", source: "MCP 网关 · 工作负载凭据",
+          evidence: "网关从已验证凭据的主体声明中取得 svc-demo-agent。该账号标记请求以哪个身份执行。"
+        },
+        "admin-demo": {
+          name: "云盘管理员", type: "人员", source: "SaaS 审计 · 管理员账号",
+          evidence: "撤销记录的执行者字段指向 admin-demo。被撤销的授权属于同一调查会话中的另一条记录。"
+        },
+        "analyst-12": {
+          name: "分析员 12", type: "人员", source: "SaaS 审计 · 企业账号",
+          evidence: "授权记录的执行者字段标识了登录企业云盘并授予权限的账号 analyst-12。外部 AI 笔记应用是授权对象。"
+        },
+        "developer-03": {
+          name: "开发者 03", type: "人员", source: "终端登录会话 → 企业目录",
+          evidence: "终端代理将 IDE 进程归属到已登录的操作系统会话，并将该会话账号关联到企业目录中的 developer-03。"
+        },
+        "researcher-02": {
+          name: "研究员 02", type: "人员", source: "受管浏览器配置文件 → 企业目录",
+          evidence: "企业浏览器配置文件的登录身份关联到企业目录中的 researcher-02。上传目的端的企业 AI 租户另由浏览器会话记录。"
+        }
+      };
+      const assets = {
+        "ai-chatgpt-web": {
+          name: "ChatGPT 网页", kind: "浏览器 AI 应用", surface: "受管浏览器", instance_id: null, version: null,
+          identified_by: "浏览器访问域名 → AI 应用清单",
+          evidence: "浏览器记录的访问域名匹配到 ChatGPT 网页应用。网页会话未提供服务内部的 Agent 实例或模型信息。"
+        },
+        "ai-ticket-assistant": {
+          name: "工单助手", kind: "后台 Agent", surface: "企业 Agent 平台 · 工单演示环境", instance_id: "agent-ticket-triage-01", version: "1.3.2",
+          identified_by: "工具调用追踪 → Agent 注册表",
+          evidence: "平台调用追踪记录了发起工具请求的 Agent 实例 ID，注册表提供实例名称和部署版本。MCP 网关另外记录该请求使用的服务账号。"
+        },
+        "ai-demo-notes": {
+          name: "AI 笔记助手（演示）", kind: "第三方 SaaS 应用", surface: "企业云盘 OAuth 连接", instance_id: null, version: null,
+          identified_by: "SaaS 授权审计 · OAuth 客户端 ID",
+          evidence: "授权审计携带目标客户端 ID 和应用名称。该应用是此次授权或撤销的对象，审计未观测到应用内的 Agent 执行。"
+        },
+        "ai-cursor-ide": {
+          name: "Cursor", kind: "AI 编码工具", surface: "开发者终端 · IDE", instance_id: null, version: null,
+          identified_by: "终端代理 · 应用进程标识",
+          evidence: "终端代理按应用进程标识识别出 Cursor，并将采集事件关联到该进程。日志未采集工具内的 Agent 实例。"
+        }
+      };
+      const toolRegistry = {
+        "ticketing-mcp-demo/update_ticket": { action: "tool.write", effect: "更新指定工单的状态" },
+        "ticketing-mcp-demo/get_ticket": { action: "tool.read", effect: "读取指定工单的标题和状态" }
+      };
+
+      function toolRef(log) {
+        return log.tool_call ? `${log.tool_call.server_id}/${log.tool_call.name}` : "";
+      }
+
+      const logs = [
+        {
+          id: "AI-009", time: "10:42:16", session: "S-1042", event: "客户清单上传被阻断",
+          actor: "analyst-07", asset: "ai-chatgpt-web", source: "受管理浏览器", risk: "高风险", outcome: "已阻断",
+          operation: "file.upload", account: "个人租户", destination: "外部 AI 聊天服务",
+          object: "customer-list.csv", classification: "客户资料", policy: "禁止向个人 AI 租户上传受限文件",
+          evidence: "浏览器策略在发出上传请求前拦截了这次操作，目的端确认状态未采集。",
+          result_code: "blocked_before_send", receipt: null
+        },
+        {
+          id: "AI-008", time: "10:40:33", session: "S-1042", event: "识别到个人 AI 租户",
+          actor: "analyst-07", asset: "ai-chatgpt-web", source: "受管理浏览器", risk: "中风险", outcome: "仅观测",
+          operation: "session.detect", account: "个人租户", destination: "外部 AI 聊天服务",
+          object: "浏览器会话", classification: "未涉及文件", policy: "记录个人 AI 租户会话",
+          evidence: "浏览器元数据记录了账号归属和站点。该条日志只证明个人租户会话出现。",
+          result_code: "session_observed", receipt: null
+        },
+        {
+          id: "AI-007", time: "10:34:50", session: "S-1031", event: "Agent 工具写入被拒绝",
+          actor: "svc-demo-agent", asset: "ai-ticket-assistant", source: "MCP 网关", risk: "高风险", outcome: "已阻断",
+          account: "企业服务身份", destination: "工单系统 · 演示环境",
+          tool_call: { method: "tools/call", server_id: "ticketing-mcp-demo", name: "update_ticket", request_id: "REQ-1031-07", arguments: { ticket_id: "DEMO-120", status: "resolved" } },
+          object: "DEMO-120 工单", classification: "内部运营", policy: "该服务身份仅可读取工单",
+          evidence: "网关在调用前返回拒绝。核对目标系统的变更记录，可进一步确认工单状态。",
+          result_code: "tool_call_denied", receipt: null
+        },
+        {
+          id: "AI-006", time: "10:31:24", session: "S-1031", event: "Agent 读取工单元数据",
+          actor: "svc-demo-agent", asset: "ai-ticket-assistant", source: "MCP 网关", risk: "低风险", outcome: "已放行",
+          account: "企业服务身份", destination: "工单系统 · 演示环境",
+          tool_call: { method: "tools/call", server_id: "ticketing-mcp-demo", name: "get_ticket", request_id: "REQ-1031-06", arguments: { ticket_id: "DEMO-120", fields: ["title", "status"] } },
+          object: "DEMO-120 工单标题与状态", classification: "内部运营", policy: "允许读取工单标题与状态",
+          evidence: "工具返回了工单标题与状态，响应回执已记录。此次读取是同一会话中可单独验证的动作。",
+          result_code: "tool_call_completed", receipt: "DEMO-RECEIPT-006"
+        },
+        {
+          id: "AI-005", time: "10:27:39", session: "S-1021", event: "外部应用的云盘读取授权被撤销",
+          actor: "admin-demo", asset: "ai-demo-notes", source: "SaaS 审计", risk: "中风险", outcome: "仅观测",
+          operation: "oauth.revoke", account: "企业租户 · 管理员", destination: "外部 AI 笔记应用",
+          object: "企业云盘 · 读取授权", classification: "授权元数据", policy: "审计管理员撤销动作",
+          evidence: "审计源记录了撤销回执。历史访问范围仍需核对云盘读取日志。",
+          result_code: "grant_revoked", receipt: "DEMO-RECEIPT-005"
+        },
+        {
+          id: "AI-004", time: "10:21:08", session: "S-1021", event: "外部应用获云盘读取授权",
+          actor: "analyst-12", asset: "ai-demo-notes", source: "SaaS 审计", risk: "高风险", outcome: "仅观测",
+          operation: "oauth.grant", account: "企业租户 · 员工", destination: "外部 AI 笔记应用",
+          object: "企业云盘 · 读取授权", classification: "授权元数据", policy: "标记未登记应用的云盘授权",
+          evidence: "SaaS 审计确认授权已授予。实际读取的文件与范围以云盘访问日志为准。",
+          result_code: "grant_created", receipt: "DEMO-RECEIPT-004"
+        },
+        {
+          id: "AI-003", time: "10:14:02", session: "S-1014", event: "内部配置片段提交被阻断",
+          actor: "developer-03", asset: "ai-cursor-ide", source: "终端代理", risk: "高风险", outcome: "已阻断",
+          operation: "prompt.submit", account: "未登记的工作区", destination: "外部编码助手",
+          object: "app-config.example · 配置片段", classification: "内部配置", policy: "禁止向未登记工作区提交内部配置",
+          evidence: "受管 IDE 的策略报告此次提交被拒绝，证据范围为该次工具调用。",
+          result_code: "submission_denied", receipt: null
+        },
+        {
+          id: "AI-002", time: "10:12:45", session: "S-1014", event: "终端发现编码助手运行",
+          actor: "developer-03", asset: "ai-cursor-ide", source: "终端代理", risk: "中风险", outcome: "仅观测",
+          operation: "process.detect", account: "未登记的工作区", destination: "外部编码助手",
+          object: "Cursor 应用进程", classification: "进程元数据", policy: "记录未登记编码助手进程",
+          evidence: "采集源记录了进程启动。相关数据操作可在同一会话的提交日志中核查。",
+          result_code: "process_observed", receipt: null
+        },
+        {
+          id: "AI-001", time: "10:04:11", session: "S-1004", event: "公开资料上传到企业 AI 租户",
+          actor: "researcher-02", asset: "ai-chatgpt-web", source: "受管理浏览器", risk: "低风险", outcome: "已放行",
+          operation: "file.upload", account: "企业 AI 租户", destination: "获准使用的企业 AI 服务",
+          object: "public-summary.pdf", classification: "公开资料", policy: "允许向企业 AI 租户上传公开资料",
+          evidence: "浏览器策略允许上传，模拟目的端回执确认收到该文件。",
+          result_code: "upload_completed", receipt: "DEMO-RECEIPT-001"
+        }
+      ].map((log) => log.tool_call ? { ...log, operation: toolRegistry[toolRef(log)]?.action ?? "tool.invoke" } : log);
+
+      const operationGroups = {
+        "数据读取": [
+          ["data.search", "搜索数据"], ["data.read", "读取数据"],
+          ["file.list", "列出文件"], ["file.read", "读取文件"], ["file.download", "下载文件"],
+          ["database.query", "查询数据库"]
+        ],
+        "模型与上下文": [
+          ["prompt.submit", "提交提示词"], ["model.invoke", "调用模型"],
+          ["context.attach", "附加上下文"], ["retrieval.query", "检索知识库"]
+        ],
+        "数据外发与共享": [
+          ["file.upload", "上传文件"], ["data.export", "导出数据"],
+          ["file.share", "共享文件"], ["message.send", "发送消息"], ["email.send", "发送邮件"]
+        ],
+        "数据与文件变更": [
+          ["record.create", "创建记录"], ["record.update", "更新记录"], ["record.delete", "删除记录"],
+          ["file.write", "写入文件"], ["file.move", "移动文件"], ["file.delete", "删除文件"]
+        ],
+        "工具与运行时": [
+          ["tool.discover", "列出可用工具"], ["tool.invoke", "调用工具"],
+          ["tool.read", "工具读取"], ["tool.write", "工具写入"],
+          ["command.execute", "执行命令"], ["code.execute", "执行代码"],
+          ["process.start", "启动进程"], ["network.request", "发起网络请求"], ["dependency.install", "安装依赖"]
+        ],
+        "身份、授权与凭据": [
+          ["oauth.grant", "授予 OAuth 权限"], ["oauth.revoke", "撤销 OAuth 权限"], ["oauth.refresh", "刷新 OAuth 令牌"],
+          ["permission.change", "变更权限"], ["identity.assume", "切换执行身份"],
+          ["credential.read", "读取凭据"], ["credential.use", "使用凭据"], ["credential.rotate", "轮换凭据"]
+        ],
+        "记忆与任务编排": [
+          ["memory.read", "读取记忆"], ["memory.write", "写入记忆"], ["memory.delete", "删除记忆"],
+          ["agent.delegate", "委派给其他 Agent"], ["agent.create", "创建 Agent"],
+          ["agent.update", "变更 Agent 配置"], ["agent.stop", "停止 Agent"],
+          ["task.schedule", "设置定时任务"], ["task.cancel", "取消任务"], ["workflow.trigger", "触发工作流"]
+        ],
+        "高影响业务动作": [
+          ["payment.initiate", "发起付款"], ["payout.destination.change", "变更收款账户"],
+          ["content.publish", "发布内容"], ["deployment.apply", "部署变更"]
+        ],
+        "采集器观测": [
+          ["asset.detect", "发现 AI 资产"], ["session.detect", "发现会话"], ["process.detect", "发现进程"]
+        ]
+      };
+      const operationNames = Object.fromEntries(Object.values(operationGroups).flat());
+      const sampleOperations = new Set(logs.map((log) => log.operation));
+      const ruleTemplates = {
+        "personal-upload": {
+          name: "个人 AI 租户上传客户资料", level: "高风险", response: "建议执行前拦截",
+          conditions: { account: "个人租户", operation: "file.upload", classification: "客户资料" },
+          note: "用租户、动作和数据分类识别外传尝试。打开命中日志核对策略结果和接收端回执。"
+        },
+        "unregistered-submit": {
+          name: "未登记工作区提交内部配置", level: "高风险", response: "告警并调查",
+          conditions: { account: "未登记的工作区", operation: "prompt.submit", classification: "内部配置" },
+          note: "终端发现进程提供使用线索。提交事件与数据分类共同限定这条规则的范围。"
+        },
+        "cloud-grant": {
+          name: "第三方 AI 获企业云盘读取授权", level: "中风险", response: "告警并调查",
+          conditions: { asset: "ai-demo-notes", operation: "oauth.grant", destination: "外部 AI 笔记应用" },
+          note: "授权记录说明访问权已授予。具体读取了哪些文件，须核对云盘访问记录。"
+        },
+        "agent-write": {
+          name: "工单助手请求写入工单系统", level: "高风险", response: "要求审批",
+          conditions: { asset: "ai-ticket-assistant", operation: "tool.write", destination: "工单系统 · 演示环境" },
+          note: "动作分类可匹配同类写入。选中实际工具可限定到某个服务的具体工具。"
+        }
+      };
+
+      const find = (id) => document.getElementById(id);
+      const element = (name, value, className) => {
+        const node = document.createElement(name);
+        node.textContent = value;
+        if (className) node.className = className;
+        return node;
+      };
+      const tag = (value) => {
+        const node = element("span", value, "tag");
+        node.dataset.value = value;
+        return node;
+      };
+      const timestamp = (log) => `${date}T${log.time}+08:00`;
+      const timeElement = (log, display = log.time) => {
+        const node = element("time", display, "log-time");
+        node.dateTime = timestamp(log);
+        return node;
+      };
+      const search = find("log-search");
+      const assetFilter = find("asset-filter");
+      const source = find("source-filter");
+      const risk = find("risk-filter");
+      const outcome = find("outcome-filter");
+      const rows = find("log-rows");
+      const drawer = find("log-drawer");
+      const openRule = find("open-rule");
+      const ruleDrawer = find("rule-drawer");
+      const ruleForm = find("risk-rule-form");
+      const templateSelect = find("rule-template");
+      const conditionFields = ["asset", "account", "operation", "tool_ref", "classification", "destination"];
+      let appliedRule = null;
+      let opener;
+
+      for (const [id, asset] of Object.entries(assets)) {
+        assetFilter.add(new Option(asset.name, id));
+      }
+      assetFilter.addEventListener("change", renderLogs);
+      for (const [filter, key] of [[source, "source"], [risk, "risk"], [outcome, "outcome"]]) {
+        for (const value of new Set(logs.map((log) => log[key]))) {
+          filter.add(element("option", value));
+        }
+        filter.addEventListener("change", renderLogs);
+      }
+      find("total-count").textContent = logs.length;
+      find("high-count").textContent = logs.filter((log) => log.risk === "高风险").length;
+      find("blocked-count").textContent = logs.filter((log) => log.outcome === "已阻断").length;
+
+      for (const [key, template] of Object.entries(ruleTemplates)) {
+        templateSelect.add(new Option(template.name, key));
+      }
+      for (const [label, actions] of Object.entries(operationGroups)) {
+        const group = document.createElement("optgroup");
+        group.label = label;
+        for (const [value, name] of actions) group.append(new Option(name, value));
+        ruleForm.elements.operation.append(group);
+      }
+      for (const field of conditionFields.filter((name) => name !== "operation")) {
+        const choices = new Map();
+        for (const log of logs) {
+          const value = ruleFieldValue(log, field);
+          if (!value || choices.has(value)) continue;
+          let label = value;
+          if (field === "asset") label = assets[value].name;
+          if (field === "tool_ref") label = `${log.tool_call.name} · ${log.tool_call.server_id}`;
+          choices.set(value, label);
+        }
+        for (const [value, label] of choices) {
+          ruleForm.elements[field].add(new Option(label, value));
+        }
+      }
+
+      function readRule() {
+        const conditions = {};
+        for (const field of conditionFields) {
+          const value = ruleForm.elements[field].value;
+          if (value) conditions[field] = value;
+        }
+        return {
+          name: ruleForm.elements.ruleName.value.trim(), match: "all", conditions,
+          level: ruleForm.elements.level.value, response: ruleForm.elements.response.value
+        };
+      }
+
+      function ruleFieldValue(log, field) {
+        return field === "tool_ref" ? toolRef(log) : log[field];
+      }
+
+      function matchesRule(log, conditions) {
+        return Object.entries(conditions).every(([field, value]) => ruleFieldValue(log, field) === value);
+      }
+
+      function renderRulePreview() {
+        const rule = readRule();
+        const hasConditions = Object.keys(rule.conditions).length > 0;
+        const matched = hasConditions ? logs.filter((log) => matchesRule(log, rule.conditions)) : [];
+        const operation = rule.conditions.operation;
+        let status = hasConditions ? `命中 ${matched.length} / ${logs.length} 条模拟日志` : "选一个或多个条件开始预览。";
+        if (operation && !sampleOperations.has(operation)) status += `。样本未收录「${operationNames[operation]}」。`;
+        find("rule-preview-status").textContent = status;
+        find("jump-rule-preview").textContent = hasConditions ? `预览 · 命中 ${matched.length} 条` : "查看预览";
+        find("rule-preview-decision").textContent = matched.length ? `规则评定 · ${rule.level} · ${rule.response}` : "";
+        const results = find("rule-preview-results");
+        results.replaceChildren();
+        for (const log of matched) {
+          const row = document.createElement("li");
+          row.append(element("code", log.id), element("span", log.event), element("span", `原日志结果 · ${log.outcome}`, "muted"));
+          results.append(row);
+        }
+        find("rule-json").textContent = JSON.stringify(rule, null, 2);
+        find("apply-rule").disabled = !rule.name || !hasConditions;
+      }
+
+      function loadRuleTemplate() {
+        const template = ruleTemplates[templateSelect.value];
+        if (template) {
+          ruleForm.elements.ruleName.value = template.name;
+          ruleForm.elements.level.value = template.level;
+          ruleForm.elements.response.value = template.response;
+          for (const field of conditionFields) {
+            ruleForm.elements[field].value = template.conditions[field] ?? "";
+          }
+        }
+        const note = find("rule-template-note");
+        note.textContent = template?.note ?? "";
+        note.hidden = !template;
+        renderRulePreview();
+      }
+
+      function applyRuleFilter(rule) {
+        appliedRule = rule;
+        find("active-rule").hidden = !rule;
+        const summary = find("active-rule-summary");
+        summary.replaceChildren();
+        if (rule) {
+          summary.append(element("strong", `规则筛选 · ${rule.name}`), tag(rule.level), element("span", `建议处置 · ${rule.response}`));
+        }
+        renderLogs();
+      }
+
+      function renderLogs() {
+        const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        const matched = logs.filter((log) => {
+          const searchable = [...Object.values(log), ...Object.values(actors[log.actor]), ...Object.values(assets[log.asset]), toolRef(log)].join(" ").toLowerCase();
+          return (!assetFilter.value || log.asset === assetFilter.value) &&
+            (!source.value || log.source === source.value) &&
+            (!risk.value || log.risk === risk.value) &&
+            (!outcome.value || log.outcome === outcome.value) &&
+            (!appliedRule || matchesRule(log, appliedRule.conditions)) &&
+            terms.every((term) => searchable.includes(term));
+        });
+        find("filter-count").textContent = `显示 ${matched.length} / ${logs.length} 条日志`;
+        rows.replaceChildren();
+        for (const log of matched) {
+          const row = rows.insertRow();
+          row.dataset.logId = log.id;
+          row.insertCell().append(timeElement(log));
+          const actor = actors[log.actor];
+          const asset = assets[log.asset];
+          const subject = element("span", "", "event-subject");
+          subject.append(element("span", `${actor.name} · ${actor.type}`), element("code", log.actor));
+          const eventCell = row.insertCell();
+          eventCell.append(element("span", log.event, "event-title"), subject, element("span", asset.name, "event-asset"));
+          if (log.tool_call) eventCell.append(element("code", log.tool_call.name, "event-tool"));
+          const assetCell = row.insertCell();
+          assetCell.className = "asset-column";
+          assetCell.append(element("span", asset.name, "asset-name"), element("span", asset.kind, "asset-kind"));
+          row.insertCell().textContent = log.source;
+          row.insertCell().append(tag(log.risk));
+          row.insertCell().append(tag(log.outcome));
+          const button = element("button", "查看详情", "log-open");
+          button.type = "button";
+          button.setAttribute("aria-label", `查看详情：${log.event}`);
+          row.insertCell().append(button);
+        }
+        if (!matched.length) {
+          const cell = rows.insertRow().insertCell();
+          cell.colSpan = 7;
+          cell.className = "empty-row";
+          cell.textContent = "没有符合条件的日志。";
+        }
+      }
+
+      function selectView(view) {
+        const showJSON = view === "json";
+        find("overview-panel").hidden = showJSON;
+        find("json-panel").hidden = !showJSON;
+        find("show-overview").setAttribute("aria-pressed", String(!showJSON));
+        find("show-json").setAttribute("aria-pressed", String(showJSON));
+      }
+
+      function showFields(container, fields) {
+        container.replaceChildren();
+        for (const [label, value, className] of fields) {
+          const field = element("div", "", className);
+          field.append(element("dt", label), element("dd", value));
+          container.append(field);
+        }
+      }
+
+      function showLog(log) {
+        find("detail-id").textContent = log.id;
+        find("detail-title").textContent = log.event;
+        find("detail-tags").replaceChildren(tag(log.risk), tag(log.outcome), timeElement(log, `${log.time} UTC+8`));
+
+        const actor = actors[log.actor];
+        const asset = assets[log.asset];
+        const tool = log.tool_call;
+        const registration = toolRegistry[toolRef(log)];
+        const classificationBasis = registration ? `经审核的企业工具目录 · ${registration.effect}` : "工具目录中暂无已审核的读写归类";
+        showFields(find("asset-fields"), [
+          ["应用 / Agent 名称", asset.name], ["类型", asset.kind],
+          ["资产 ID", log.asset], ["Agent 实例 ID", asset.instance_id ?? "未观测到"],
+          ["运行位置 / 接入入口", asset.surface], ["版本", asset.version ?? "未采集"],
+          ["识别来源", asset.identified_by, "full-width"], ["识别依据", asset.evidence, "full-width"]
+        ]);
+        showFields(find("identity-fields"), [
+          ["名称与类型", `${actor.name} · ${actor.type}`], ["主体 ID", log.actor],
+          ["身份来源", actor.source, "full-width"], ["识别依据", actor.evidence, "full-width"]
+        ]);
+        showFields(find("detail-fields"), [
+          ["操作所用账号 / 租户", log.account, "full-width"], ["日志来源", log.source], ["动作分类 / 观测事件", `${operationNames[log.operation]} · ${log.operation}`],
+          ...(tool ? [
+            ["实际工具", tool.name], ["工具服务", tool.server_id], ["MCP 方法", tool.method], ["请求 ID", tool.request_id],
+            ["动作归类依据", classificationBasis, "full-width"]
+          ] : []),
+          ["数据对象", log.object], ["数据分类", log.classification], ["目的端", log.destination], ["会话 ID", log.session],
+          ["策略", log.policy], ["审计 / 目的端回执", log.receipt ?? "未记录"]
+        ]);
+        find("detail-evidence").textContent = log.evidence;
+        const related = logs.filter((item) => item.session === log.session && item.id !== log.id);
+        const list = find("related-logs");
+        list.replaceChildren();
+        for (const item of related) {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.append(timeElement(item), element("span", item.event));
+          button.addEventListener("click", () => {
+            showLog(item);
+            find("detail-title").focus();
+          });
+          const entry = document.createElement("li");
+          entry.append(button);
+          list.append(entry);
+        }
+        find("related-section").hidden = !related.length;
+        find("raw-log").textContent = JSON.stringify({
+          event_id: log.id, timestamp: timestamp(log), session_id: log.session, event: log.event, simulated: true,
+          source: log.source,
+          actor: { id: log.actor, display_name: actor.name, type: actor.type, identity_source: actor.source, identity_evidence: actor.evidence },
+          ai_asset: { asset_id: log.asset, ...asset },
+          account_context: log.account,
+          normalized_operation: log.operation, destination: log.destination,
+          ...(tool ? { tool_call: tool, operation_mapping: { source: registration ? "reviewed_tool_registry" : "unclassified_tool_call", expected_effect: registration?.effect ?? null } } : {}),
+          data: { object: log.object, classification: log.classification },
+          decision: { policy: log.policy, risk: log.risk, outcome: log.outcome, result_code: log.result_code },
+          receipt: log.receipt
+        }, null, 2);
+        selectView("overview");
+        drawer.scrollTop = 0;
+      }
+
+      search.addEventListener("input", renderLogs);
+      find("reset-filters").addEventListener("click", () => {
+        for (const control of [search, assetFilter, source, risk, outcome]) control.value = "";
+        applyRuleFilter(null);
+        search.focus();
+      });
+      openRule.addEventListener("click", () => {
+        ruleDrawer.scrollTop = 0;
+        ruleDrawer.showModal();
+      });
+      find("close-rule").addEventListener("click", () => ruleDrawer.close());
+      ruleDrawer.addEventListener("close", () => openRule.focus());
+      find("jump-rule-preview").addEventListener("click", () => {
+        const heading = find("rule-preview-title");
+        heading.scrollIntoView({ block: "center" });
+        heading.focus({ preventScroll: true });
+      });
+      templateSelect.addEventListener("change", loadRuleTemplate);
+      ruleForm.addEventListener("input", (event) => {
+        if (event.target === templateSelect) return;
+        templateSelect.value = "";
+        find("rule-template-note").hidden = true;
+        renderRulePreview();
+      });
+      ruleForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const rule = readRule();
+        if (!rule.name || !Object.keys(rule.conditions).length) return;
+        applyRuleFilter(rule);
+        ruleDrawer.close();
+      });
+      find("clear-rule").addEventListener("click", () => {
+        applyRuleFilter(null);
+        openRule.focus();
+      });
+      rows.addEventListener("click", (event) => {
+        const row = event.target.closest("[data-log-id]");
+        if (!row) return;
+        opener = row.querySelector("button");
+        showLog(logs.find((log) => log.id === row.dataset.logId));
+        drawer.showModal();
+      });
+      find("show-overview").addEventListener("click", () => selectView("overview"));
+      find("show-json").addEventListener("click", () => selectView("json"));
+      find("close-drawer").addEventListener("click", () => drawer.close());
+      drawer.addEventListener("close", () => opener?.focus());
+      templateSelect.value = "personal-upload";
+      loadRuleTemplate();
+      renderLogs();
+    })();
+  </script>
+</body>
+</html>

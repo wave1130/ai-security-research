@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-12-08",
   "companies": [
     {
       "id": "cyera",
@@ -112,6 +112,49 @@
             "11月18日，Vero公告1,100万美元种子轮，StepSecurity公告2,000万美元A轮。两者都观察执行现场，但产品入口不同：Vero从企业AI资产发现与运行时策略出发，StepSecurity从依赖下载和CI构建环境切入。",
             "编辑判断：评估这两类产品时，可以用同一个问题对比——未经批准的动作或依赖在哪一层被拦住、阻断证据在哪里。融资公告披露的是用途与规划，需另查能力交付和覆盖。"
           ]
+        },
+        {
+          "title": "11月22日观察：Metano 把资本押在 Agent 行为上下文与执行",
+          "paragraphs": [
+            "Metano 11 月 19 日公告确认 1,200 万美元种子轮。平台把资产发现、会话上下文和策略执行放在一起，值得追踪的是能否从“发现调用”走到“阻止目标服务产生副作用”。与其他 Agent 安全厂商比较时，分别记录覆盖位置、部署条件和执行证据。"
+          ]
+        },
+        {
+          "title": "11月22日补录：安全平台将并购范围延伸到模型训练与推理",
+          "paragraphs": [
+            "Palo Alto Networks 11 月 18 日公告签署拟收购 Applied Compute 的最终协议，交易仍待交割。后续区分标的已有能力与买方计划整合的安全控制，尤其关注开放权重制品验收、训练反馈数据控制和部署隔离。"
+          ]
+        },
+        {
+          "title": "11月24日修订：CrowdStrike 与 Zscaler 签约，连接控制如何进入端点平台",
+          "paragraphs": [
+            "11 月 23 日联合公告的约 439 亿美元是按指定基准价估算的企业价值。双方拟整合 Falcon 和零信任网络能力，交割尚待审批；当前不能据此认定 Agent 身份、端点和网络操作能共享同一策略。"
+          ]
+        },
+        {
+          "title": "2026-12-02 补充｜安全运营 Agent 的按结果计费",
+          "paragraphs": [
+            "Rival Security 确认 1000 万美元种子融资，并披露按成功结果付费的产品定位。比较供应商时需核对成功的合同定义、证据留存、失败或回滚以及人工批准边界。"
+          ]
+        },
+        {
+          "title": "2026-12-03 补充｜Agent 运行时与企业 AI 数据保护融资",
+          "paragraphs": [
+            "Mint 以跨环境运行时治理为切入点，公开 3500 万美元累计融资。Hardshell 以第三方 AI 调用的数据边界为重点，公开 500 万美元种子轮。对两者分别跟踪实际策略执行与可验证的数据处理边界。"
+          ]
+        },
+        {
+          "title": "2026-12-04 补充｜代码安全向开发流程延伸",
+          "paragraphs": [
+            "Aikido 12 月 3 日 C 轮显示资金继续进入面向开发团队的安全平台。跟踪 AI 辅助工具时，分别记录发现、处置与复测对开发流程的影响。"
+          ]
+        },
+        {
+          "title": "12 月 5 日追踪：平台并购与美国安全运营融资",
+          "paragraphs": [
+            "F5 的 12 月 3 日 8-K 记录与 Zenity 签署股份购买协议，约 7 亿美元对价与留任股权分别披露。Zenity 的 Agent 资产、行为与意图信号如何进入 F5 的应用/API 执行点，取决于交割和产品集成。",
+            "Method Security 同日公布 1.4 亿美元 B 轮。其美国关键机构业务聚焦授权评估和防御运营，客户本地部署与审计能力直接关系采购和验收。并购对价、融资金额和产品成熟度应分别记录。"
+          ]
         }
       ],
       "description": "跟踪 AI 安全公司的融资、并购与业务整合，结合产品方向、客户场景和投资方判断资本流向。对照公司原始公告核实轮次与金额，观察独立创业公司和平台厂商之间的竞争与互补。",
@@ -128,6 +171,46 @@
         [
           "Ontinue交易完成公告",
           "https://www.quorumcyber.com/insights/quorum-cyber-ontinue-aquisition-complete/"
+        ],
+        [
+          "Metano 融资原公告",
+          "https://metano.ai/resources/metano-emerges-from-stealth"
+        ],
+        [
+          "Palo Alto Networks 原始收购公告",
+          "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open"
+        ],
+        [
+          "交易详情",
+          "news-crowdstrike-zscaler-definitive-agreement-2026.html"
+        ],
+        [
+          "Rival Security 披露 1000 万美元种子轮，以 Agent 自动化安全运营",
+          "news-rival-security-seed-agent-harness-2026-11.html"
+        ],
+        [
+          "Mint Security 披露累计融资 3500 万美元，扩展 Agent 运行时治理",
+          "news-mint-security-series-a-agent-runtime-2026-12.html"
+        ],
+        [
+          "美国 Hardshell 公布 500 万美元种子轮，聚焦企业 AI 敏感数据",
+          "news-hardshell-ai-data-security-seed-2026-11.html"
+        ],
+        [
+          "比利时 Aikido Security 完成 3.7 亿美元 C 轮融资",
+          "news-aikido-security-series-c-2026-12.html"
+        ],
+        [
+          "F5 / Zenity 股份购买协议详情",
+          "news-f5-zenity-definitive-agreement-2026-12.html"
+        ],
+        [
+          "Method Security B 轮详情",
+          "news-method-security-series-b-2026-12.html"
+        ],
+        [
+          "QIZ Security 获 Team8 领投 A 轮，累计融资 3600 万美元",
+          "news-qiz-security-team8-series-a-2026-12.html"
         ]
       ]
     },
@@ -158,9 +241,102 @@
       ],
       "sections": [
         {
+          "title": "11月20日补充：推理路由需要逐跳核对留存",
+          "paragraphs": [
+            "Dragos 11月19日报告用测试标记观察推理层、转售商和日志中的数据流。企业应逐跳核实谁能读取正文、在哪里保存、凭何权限导出以及如何验证删除。其报告中的三个提供方暴露线索仍是研究证据，不拆成三起已证实客户入侵。"
+          ]
+        },
+        {
           "title": "11月18日修订：平台数据上下文与实际执行点",
           "paragraphs": [
             "Cyera Endpoint与Cy Agents的补录材料把设备侧DLP和平台内风险运营分开。研究数据安全时，应把数据分类、身份访问、工具动作和目标侧结果串起来，而不是由发现敏感数据就推断实际外传已被阻断。"
+          ]
+        },
+        {
+          "title": "11月22日补充：推理数据的测试副本也要纳入访问控制",
+          "paragraphs": [
+            "Together AI 11 月 21 日通报说明，推理请求的数据边界还包括为测试另存的样本以及能读取这些样本的开发凭据。零数据保留的适用范围应按推理日志、测试副本和第三方存储分别约定并核对。公开代码中的泄露即使被迅速回退，仍需撤销凭据并查阅目标存储的访问记录。",
+            "Together AI 确认五个 Dragos 诱饵凭据有重合，证实了一条具体路径；研究报告覆盖的其他暴露仍应逐项核实。模型物料清单可以进一步记录制品及实际部署，但不能用模型来源代替数据路径检查。"
+          ]
+        },
+        {
+          "title": "11月23日补充：零数据保留要核对实际推理路径",
+          "paragraphs": [
+            "OpenRouter 11 月 22 日披露取消 125 个端点的 ZDR 资格，其中包括预防性措施。Together AI 的测试副本、Phala 的部署与 Novita 的转发分别需要核对，不能把平台总数当成任何一家已确认的泄露量。",
+            "入库时区分模型名、实际提供商、端点与第三方、转发路径、日志范围和测试副本；路由变化时应重新确认留存条件。平台声明未见自身遭入侵的证据，这不减少对各实际处理方的核验。"
+          ]
+        },
+        {
+          "title": "11月24日修订：Phala 明确部署暴露范围和根密钥影响",
+          "paragraphs": [
+            "11 月 23 日详细复盘把推理暴露收窄至一条实际部署路径，并独立披露旧云 KMS 的密钥影响。复核范围时应保存路由、时间、实际运行制品与密钥来源。收到的请求数不等于确认外传数。"
+          ]
+        },
+        {
+          "title": "11月25日修订：推理留存检查还要覆盖从请求中提取的字段",
+          "paragraphs": [
+            "MiniMax 11 月 24 日回应确认，部分转发请求中的网址被记录进安全日志，并在后续自动检查中被访问。此案说明即使业务日志不保留全文，也要单独核查从正文提取的字段、安全监测日志与留存期限。对同一转发路径应核对 ZDR 标记如何传递、是否存在例外，以及厂商删除和停用措施覆盖哪些端点。"
+          ]
+        },
+        {
+          "title": "11 月 28 日补充：数据用途与数据源权限都需要证据",
+          "paragraphs": [
+            "国家数据局 11 月 26 日公告将训练、推理用数与输出风险纳入同一轮征求意见。服务负责人应能说明数据用途、责任和使用依据，并区分原始数据和生成输出所处的处理环节。",
+            "DB-GPT 的 11 月 27 日 CVE 记录说明，需要从被访问的数据源验证权限。用两个授权不同的隔离测试身份比对可见目录和查询结果，并以服务端日志核对拒绝路径。"
+          ]
+        },
+        {
+          "title": "11 月 29 日补充：单独核对工具授权与基础设施权限",
+          "paragraphs": [
+            "WhoDB 维护方 9 月 30 日公告和 11 月 27 日 CVE 记录表明，数据库 MCP 的只读选项需要数据库角色提供第二道约束。版本核验采用项目安全通告明确列出的修复基线。",
+            "Cloudera 11 月 24 日宣布主权部署方案。部署地点、日常支持访问、密钥持有和离线更新各要有独立证据。其合作伙伴托管模式仍按产品页所述后续推出记录。"
+          ]
+        },
+        {
+          "title": "2026-12-01 补充｜网关凭据、构建凭据与加密迁移",
+          "paragraphs": [
+            "APIM 事件的核心是云网关保存的密钥和令牌。Agent Framework 事件的暴露面来自安装恶意依赖的环境可访问的凭据。两起事件没有公开证据确认世纪互联运营的 Azure 中国区平台受影响，排查分别按订阅通知与实际依赖版本展开。",
+            "CIRG 11 月 30 日的初步评估认为，Anthropic 格密码学发现影响部分问题的理论安全估计，现行 NIST 标准参数尚无实用攻击证据。继续按现有目标推进迁移，并在测试中确认协议和算法可替换。"
+          ]
+        },
+        {
+          "title": "2026-12-03 补充｜后量子迁移与合成输出标识",
+          "paragraphs": [
+            "美国国家网络总监办公室 12 月 2 日声明继续强调基础设施升级。CIRG 的技术初评则给出了当前 NIST 参数的威胁判断。对密码迁移分别记录依赖资产、受影响的安全属性和可替换性。",
+            "欧盟标识节点适用于已上市的特定生成系统。合成输出要有可机器读取的证据，企业应以实际产出格式和分发链路验收。"
+          ]
+        },
+        {
+          "title": "2026-12-04 补充｜AI 服务凭据与后量子迁移",
+          "paragraphs": [
+            "Perplexity 复盘提醒，防护证据需要覆盖应用探测、凭据暴露、身份授权和网络出站。美国联邦机构与科技公司 12 月 2 日分别发布后量子迁移说明，适用范围及行动要求从各自原文核对。"
+          ]
+        },
+        {
+          "title": "12 月 5 日补充：后量子密钥建立与认证分阶段迁移",
+          "paragraphs": [
+            "CIRG 对格密码的初评维持 NIST 标准可用判断。Cloudflare 12 月 3 日把全面迁移目标提前至 2027 年，计划在已有后量子密钥建立的基础上推进证书和身份认证。依赖清单上应区分保护历史数据机密性的密钥建立，以及保护证书、软件和令牌真伪的签名。"
+          ]
+        },
+        {
+          "title": "12 月 6 日补充：连接器密钥的供应链边界与后量子披露",
+          "paragraphs": [
+            "Pipedream 的 12 月 4 日通告及次日详细调查确认，第三方连接器的密钥托管应纳入数据路径。即使 Agent 产品自身存储未失陷，托管静态密钥仍可能提供第三方访问权限。复核应关联撤销回执、资源侧调用和下游通知。",
+            "OpenAI 与 Anthropic 12 月 5 日确认，向美国政府报告的未公开数学弱点与此前公开的格密码论文是两组不同结果。按两家公司声明，NIST 后量子标准不受这次披露影响。待披露算法范围和现实攻击成本前，RSA-2048 的实用破解仍无公开验证。"
+          ]
+        },
+        {
+          "title": "12 月 7 日补充：连接器恢复要用资源侧证据验收",
+          "paragraphs": [
+            "Pipedream 12 月 6 日（UTC）先恢复部分内部服务，Connect 和 Workflows 分阶段计划恢复。应分别确认上游可用、下游重连和被吊销的密钥在目标服务端失效。",
+            "ReLeak 研究则表明，后台处理和出站路径也属于数据治理范围。检查 Copilot 或其他助手的数据边界时，应同时核对交互界面、服务后台和目标资源日志。"
+          ]
+        },
+        {
+          "title": "12 月 8 日补充：后台报告和密码依赖都需要资产责任人",
+          "paragraphs": [
+            "Interac 的 12 月 5 日披露指出后台报告工具是独立风险面。Pipedream 最新更新也说明，服务端已启动某个后台进程和客户链路恢复之间仍需证据。",
+            "QIZ 12 月 7 日公司公告将密码发现与应用责任人关联。盘点发现不代表替换完成，应保留依赖变更、灰度和兼容性验证证据。"
           ]
         }
       ],
@@ -168,6 +344,90 @@
         [
           "Cyera产品公告",
           "https://www.cyera.com/press-releases/cyera-expands-its-platform-to-build-out-a-new-security-architecture-for-the-agentic-era"
+        ],
+        [
+          "Together AI 原始事件通告",
+          "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+        ],
+        [
+          "众议院委员会来源治理报告",
+          "https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure/"
+        ],
+        [
+          "OpenRouter 处置详情",
+          "news-openrouter-inference-data-processing-followup-2026.html"
+        ],
+        [
+          "Phala 复盘详情",
+          "news-phala-inference-and-cloud-kms-incident-2026.html"
+        ],
+        [
+          "推理供应链处置与 MiniMax 后续",
+          "news-openrouter-inference-data-processing-followup-2026.html"
+        ],
+        [
+          "DB-GPT 三项授权缺陷涉及 Agent 数据访问与编辑器",
+          "news-db-gpt-data-authorization-cves-2026.html"
+        ],
+        [
+          "国家数据局征求 AI 数据规则意见，涵盖训练、推理和输出",
+          "news-nda-ai-data-rules-consultation-2026.html"
+        ],
+        [
+          "WhoDB 数据库 MCP 只读控制漏洞获 CVE，维护方列明修复版本",
+          "news-whodb-mcp-read-only-cve-2026-138032.html"
+        ],
+        [
+          "Cloudera 宣布主权数据与 AI 方案，合作伙伴托管仍待推出",
+          "news-cloudera-digital-sovereignty-ai-deployments-2026.html"
+        ],
+        [
+          "Azure APIM Classic 凭据事件：挪威确认受影响，中国区尚无确认",
+          "news-azure-apim-classic-credential-exposure-2026-11.html"
+        ],
+        [
+          "Microsoft Agent Framework 两个 PyPI 版本被投毒，可能暴露开发与构建凭据",
+          "news-microsoft-agent-framework-pypi-compromise.html"
+        ],
+        [
+          "欧盟 AI Act 对已上市生成系统的机器可读标识过渡期届满",
+          "news-eu-ai-act-art50-marking-transition-2026-12.html"
+        ],
+        [
+          "Perplexity 披露面向云与 AI 凭据的自动化攻击未遂",
+          "news-perplexity-cairn-bedrock-credential-probing-2026-11.html"
+        ],
+        [
+          "CIRG 初评 Anthropic 格密码研究，建议继续后量子迁移",
+          "news-cirg-anthropic-lattice-pqc-assessment.html"
+        ],
+        [
+          "后量子研究和厂商迁移时间表",
+          "news-cirg-anthropic-lattice-pqc-assessment.html"
+        ],
+        [
+          "Pipedream 与 Perplexity 事件证据",
+          "news-pipedream-perplexity-connector-key-compromise-2026-12.html"
+        ],
+        [
+          "密码学披露与迁移原文",
+          "news-cirg-anthropic-lattice-pqc-assessment.html"
+        ],
+        [
+          "ReLeak 原始研究与边界",
+          "news-cato-releak-microsoft-365-copilot-research-2026-12.html"
+        ],
+        [
+          "MIOU 供应链事件证据",
+          "news-miou-malicious-mcp-repository-supply-chain-2026-11.html"
+        ],
+        [
+          "加拿大 Interac 披露 AI 辅助入侵后台报告工具（补录）",
+          "news-interac-ai-assisted-admin-reporting-incident-2026-11.html"
+        ],
+        [
+          "QIZ Security 获 Team8 领投 A 轮，累计融资 3600 万美元",
+          "news-qiz-security-team8-series-a-2026-12.html"
         ]
       ]
     },
@@ -175,7 +435,54 @@
       "id": "shadow-ai",
       "title": "影子 AI",
       "page": "topic-shadow-agent.html",
-      "focus": "未纳管的AI工具、Agent与MCP",
+      "focus": "从发现未纳管的 AI、Agent 和 MCP，到验证数据与行动受到约束",
+      "research_file": "资料库/影子AI/专题研究.json",
+      "research_section_links": [
+        [
+          "MCP 运行环境",
+          "#mcp-integrity-20261115"
+        ],
+        [
+          "Workspace Agent 接入",
+          "#workspace-20261130"
+        ]
+      ],
+      "page_aliases": [
+        "shadow-ai.html"
+      ],
+      "archived_readings": {
+        "资料库/影子AI/影子AI专题研究.md": [
+          "overview",
+          "scope",
+          "surfaces",
+          "discovery",
+          "evidence",
+          "risks",
+          "vendors",
+          "reco",
+          "akto",
+          "case",
+          "governance",
+          "evaluation",
+          "metrics",
+          "sources"
+        ],
+        "资料库/行业分析/详细解读/shadow-ai.md": [
+          "overview",
+          "scope",
+          "discovery",
+          "vendors",
+          "governance",
+          "evaluation",
+          "sources"
+        ]
+      },
+      "intro_links": [
+        [
+          "打开风险调查示例",
+          "topic-shadow-ai-investigation.html"
+        ]
+      ],
       "terms": [
         "影子 AI",
         "影子AI",
@@ -188,7 +495,7 @@
         "corelight-mcp-dependency-drift",
         "google-workspace-agentic-client-enforcement"
       ],
-      "body_html": "<section><h2>发现与纳管</h2><p class=\"section-intro\">研究怎样发现 SaaS 内嵌、自建与后台运行的 Agent，以及发现方法对连接器、权限和遥测的依赖。</p><div class=\"topic-resource-links\"><a href=\"industry-report.html?id=akto-shadow-ai\">Akto 官方技术文档解读 ↗</a><a href=\"zenity.html\">Zenity 产品档案 ↗</a><a href=\"cyera.html\">Cyera 产品档案 ↗</a></div></section><section><h2>关联资料：影子 AI</h2><p class=\"section-intro\">现有影子 AI 专题范围更广，包含浏览器、个人账号与 AI 工具使用；其中 Agent、MCP、身份和权限内容是本专题的研究基础。当前尚未形成独立的影子 Agent 长篇研究。</p><div class=\"topic-resource-links\"><a href=\"shadow-ai.html\">完整影子 AI 专题 ↗</a><a href=\"industry-report.html?id=reco-shadow-ai\">Reco 指南解读 ↗</a><a href=\"zenity-video-umv5.html\">MCP 与记忆投毒案例 ↗</a></div></section><section id=\"mcp-integrity-20261115\"><h2>资产清单之外：运行环境与身份边界</h2><p>2026-11-15补充：固定MCP服务器顶层版本或提交，仍不一定固定实际运行的传递依赖。Corelight实验未发现失陷；它揭示的是启动器重建环境时的依赖漂移暴露，不能将仓库网络连接直接视为安装了恶意代码。</p><p>本专题的资产记录因此增加实际环境这一层：保存启动命令、提交、依赖锁和包哈希，并以重复启动后的安装清单检验稳定性。之后必须有更新责任人和漏洞复核，不能用永久冻结替代维护。Google的Agentic OAuth标记与Darktrace的只读工具模式分别处于身份入口和工具暴露层，均需另外验证服务端权限、直调与撤权边界。</p><a href=\"daily-2026-11-15.html#corelight-mcp-dependency-drift\">原始实验与详细解读 ↗</a></section>",
+      "body_html": "<section id=\"mcp-integrity-20261115\"><h2>资产清单之外：运行环境与身份边界</h2><p>2026-11-15补充：固定MCP服务器顶层版本或提交，仍不一定固定实际运行的传递依赖。Corelight实验未发现失陷；它揭示的是启动器重建环境时的依赖漂移暴露，不能将仓库网络连接直接视为安装了恶意代码。</p><p>本专题的资产记录因此增加实际环境这一层：保存启动命令、提交、依赖锁和包哈希，并以重复启动后的安装清单检验稳定性。之后必须有更新责任人和漏洞复核，不能用永久冻结替代维护。Google的Agentic OAuth标记与Darktrace的只读工具模式分别处于身份入口和工具暴露层，均需另外验证服务端权限、直调与撤权边界。</p><a href=\"news-corelight-mcp-dependency-drift.html\">阅读 Corelight 研究详情 →</a></section><section id=\"workspace-20261130\"><h2>Workspace 的 Agent 接入控制</h2><p>2026-11-30 补充，Google 于 11 月 24 日宣布 Workspace MCP 和 CLI 正式可用。强制 Agent 经这两种入口访问的计划执行日为 2027 年 2 月 1 日。验收应分别检查客户端标记、作用域、用户级 DLP、确认和审计是否覆盖实际业务动作。</p><a href=\"news-google-workspace-agentic-client-enforcement.html\">Workspace 发布说明与限制 →</a></section>",
       "description": "关注员工实际使用但尚未纳管的 AI 工具与 Agent，覆盖 IDE、CLI、浏览器、桌面助手、MCP 和 SaaS。比较不同连接器的发现范围、采集粒度与拦截能力，并检查绕过路径、部署条件和隐私边界。",
       "watchpoints": [
         "AI与MCP资产发现",
@@ -234,6 +541,37 @@
             "Perception的正式可用公告与预览中的具体Agent、MCP/API集成应分开评估；ISOC核心功能GA也不代表全部SIEM新增能力均已正式交付。",
             "编辑判断：一项持续安全任务需要区分调查结论、批准、执行与回执；记忆、触发器和第三方数据扩大了协作能力，也扩大了错误策略或过期授权持续生效的机会。"
           ]
+        },
+        {
+          "title": "11月22日补充：把重大动作的授权和故障回退列入验收",
+          "paragraphs": [
+            "GAO 11 月 20 日提出的安全运营政策选项包括人为授权高影响动作和关键功能确定性回退。组织可在授权环境先分别验收只读分析、可撤销处置和必须审批的动作，再模拟模型不可用，验证原有规则与人工队列仍能处理急件。这是编辑归纳的验收做法，GAO 报告未设定现行义务。"
+          ]
+        },
+        {
+          "title": "11月25日补充：把紧急防护和正式修复纳入同一处置流程",
+          "paragraphs": [
+            "英国 NCSC 11 月 24 日的防御文章聚焦已知弱点利用加速；OpenAI 与 Cisco 11 月 23 日发布的 Shirudo 是受控试验支持的临时防护方案。处置时优先缩减公网暴露，临时控制设定回退、到期与复测条件，正式升级仍应验收。"
+          ]
+        },
+        {
+          "title": "11 月 27 日补充：响应速度与变更授权一并验收",
+          "paragraphs": [
+            "瑞士 BACS 11 月 24 日确认多组织受 AI Agent 辅助入侵影响。团队可根据本地资产、补丁和身份日志核对暴露窗口，评估告警后人工和系统分别能多快收敛风险。",
+            "Coforge 11 月 25 日公告将修复编排与工程师审批、例外处理结合。对比服务时，分别测量从发现到批准、从批准到完成以及复核时间，并用变更与目标系统的审计日志验证重大操作仍由指定角色批准。"
+          ]
+        },
+        {
+          "title": "11 月 28 日补充：结合公网暴露和跨域日志检验处置速度",
+          "paragraphs": [
+            "意大利 CSIRT 的 11 月 23 日通告与瑞士 BACS 的 11 月 24 日通告均强调缩短暴露窗口。可从资产变化、关键修补、身份异常和处置时间线检查能否关联跨系统证据。两国通告分别作为机构汇总保留。"
+          ]
+        },
+        {
+          "title": "2026-12-01 补充｜Agent 技能发现、策略试运行与强制执行",
+          "paragraphs": [
+            "HiddenLayer 11 月 30 日公告把 Agent 技能发现、按项目关联活动和策略试运行放入同一工作流。实地验收时，应检查在哪个阶段记录风险、哪个组件真正执行允许或拒绝，以及各集成入口是否能留下同样质量的证据。公告用将来时描述技能白名单执行，Databricks 与 NeMo 也应逐项核对可用性。"
+          ]
         }
       ],
       "links": [
@@ -252,6 +590,46 @@
         [
           "Defender与Sentinel公告",
           "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-whats-new-in-microsoft-defender--sentinel/4569975"
+        ],
+        [
+          "GAO 官方报告与选项表",
+          "https://www.gao.gov/products/gao-27-108458"
+        ],
+        [
+          "NCSC 防御指南详情",
+          "news-uk-ncsc-agentic-cyber-defence-guidance-2026.html"
+        ],
+        [
+          "Shirudo 项目详情",
+          "news-openai-cisco-shirudo-prerelease-2026.html"
+        ],
+        [
+          "瑞士 BACS 确认 AI Agent 辅助入侵，涉及至少两个行业",
+          "news-swiss-bacs-agent-assisted-compromises-2026.html"
+        ],
+        [
+          "Coforge 扩展 Nuuron：由 Agent 编排修复，高风险变更需审批",
+          "news-coforge-nuuron-agentic-remediation-2026.html"
+        ],
+        [
+          "意大利 CSIRT 通报 AI Agent 辅助的大规模入侵活动",
+          "news-csirt-italia-agent-campaigns-2026-11.html"
+        ],
+        [
+          "HiddenLayer 扩展 Agent 技能治理与运行时策略",
+          "news-hiddenlayer-skills-governance-runtime-2026-11.html"
+        ],
+        [
+          "SOCRadar 披露支付处理链被入侵，攻击日志出现 AI Agent 活动（补录）",
+          "news-socradar-payment-processors-agent-card-exposure-2026-11.html"
+        ],
+        [
+          "加拿大 Interac 披露 AI 辅助入侵后台报告工具（补录）",
+          "news-interac-ai-assisted-admin-reporting-incident-2026-11.html"
+        ],
+        [
+          "Cognition 宣布 Devin Red Teaming 正式可用",
+          "news-cognition-devin-red-teaming-launch-2026-12.html"
         ]
       ],
       "description": "研究 Agent 如何参与持续监测、告警调查、响应处置和经验反馈。关注上下文整合、工具调用和人机协作，区分分析建议与实际执行权限，评估误报、自动处置风险和可审计性。",
@@ -313,6 +691,51 @@
             "11月17日的仓库与PyPI案例分别表明，项目配置和解释器环境都可能在模型判断之外触发执行。Agent框架中拒绝某个工具请求，不能证明沙箱、开发机或构建器没有执行其他动作。",
             "11月18日Zenity公告提出将任务和输入来源与文件、进程和网络活动关联。评估时，分别记录任务授权、输入信任、资源层执行和响应结果。工信部11月6日通知所涉应用调用声明还属于独立的分发层约束，范围限于文件所述智能体终端。"
           ]
+        },
+        {
+          "title": "11月22日修订：业务任务意图与真实外部权限之间仍需强约束",
+          "paragraphs": [
+            "澳大利亚事件说明，合法业务任务不会自动赋予第三方资源访问权。Metano 的会话上下文可作为厂商所述的判断信号；应另用确定性权限和目标服务审计确认访问是否被拒绝。"
+          ]
+        },
+        {
+          "title": "11月23日补录：金融 Agent 的身份与交易权限分开验证",
+          "paragraphs": [
+            "新加坡金管局 11 月 19 日提出的 Know Your Agent 协议仍在探索。已认证身份需要与其代表方、授权动作及额度相绑定，目标服务还要核对授权是否有效或已撤销。试验沙箱不能替代生产审批和审计。"
+          ]
+        },
+        {
+          "title": "11月24日补充：云端 Agent 接入、审计和阻断是不同状态",
+          "paragraphs": [
+            "Microsoft Learn 11 月 23 日更新说明，Copilot Studio 自动接入从 11 月 22 日起分批预览，旧接入的阻断规则不迁移。上线验收要检查目标工具、重新配置的规则与实际网络或应用动作；看见审计记录不能证明阻断。TrustLogix 同日公告的逐次授权是第三方产品主张，需要另查执行位置和故障行为。"
+          ]
+        },
+        {
+          "title": "11 月 30 日补充：验收远程控制者身份和审批故障行为",
+          "paragraphs": [
+            "AutoCua 11 月 29 日 CVE 暴露远程控制配对的身份边界。确认控制者身份之后再开放执行能力，撤销配对之后复核现有连接。OpenHands 同日 CVE 提醒，确认策略不可读取时也应约束关键动作。",
+            "Google 11 月 24 日公告列出工作区管理员可以配置的敏感动作确认。按租户核对适用工具，并抽查审计记录是否关联发起者、确认者和实际执行结果。"
+          ]
+        },
+        {
+          "title": "2026-12-02 补充｜身份归属、检测信号与拒绝决策",
+          "paragraphs": [
+            "AWS IAM 预览为受支持的工作负载签发可验证身份。AgentCore 已正式提供第三方检测接入，由客户策略使用检测结果决定是否拒绝。测试应分别记录主体、送检数据、策略判定和实际拦截。",
+            "Defender XDR 的 Copilot CLI 预览可以在具备 GitHub EMU 和 Entra 联合条件时中断受影响身份。身份中断与 Agent 运行时动作检查有各自的部署条件。"
+          ]
+        },
+        {
+          "title": "12 月 5 日补充：来自官方工具的错误文本也需要权限校验",
+          "paragraphs": [
+            "阿里云 12 月 1 日 CLI 异常响应案例显示，外部工具即使经过认证，返回的文本仍可能要求超出用户任务的本地数据读取。对新动作应重新核对用户授权、目标与结果，重点保留策略决策和资源侧实际执行证据。"
+          ]
+        },
+        {
+          "title": "12 月 8 日补充：产品认证和运行审批的证据",
+          "paragraphs": [
+            "中国认证中心 12 月 7 日公布智能体产品认证，涵盖从感知识别到调度执行等环节。认证材料与企业实际批准某次运行的记录应分别核对。",
+            "日本数字厅同日发布阶段性制度方向，Token Security 则提供负责人、用途与访问复核记录的产品设计。适用义务、工具采购及真实资源执行应分别验收。"
+          ]
         }
       ],
       "links": [
@@ -331,6 +754,82 @@
         [
           "AI透明度倡议",
           "https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/"
+        ],
+        [
+          "PM&C 事件调查",
+          "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident"
+        ],
+        [
+          "Metano 产品公告",
+          "https://metano.ai/resources/metano-emerges-from-stealth"
+        ],
+        [
+          "MAS 计划详情",
+          "news-mas-know-your-agent-sandbox-2026.html"
+        ],
+        [
+          "Microsoft 迁移详情",
+          "news-defender-copilot-studio-preview-onboarding-2026.html"
+        ],
+        [
+          "TrustLogix 公告详情",
+          "news-trustlogix-microsoft-pegasus-runtime-authorization-2026.html"
+        ],
+        [
+          "AutoCua 远程控制身份校验漏洞获 CVE，旧版应升级",
+          "news-autocua-telegram-owner-auth-cve-2026-138286.html"
+        ],
+        [
+          "OpenHands SDK 审批配置读取故障可能取消人工确认",
+          "news-openhands-sdk-confirmation-fails-open-cve-2026-138167.html"
+        ],
+        [
+          "Google Workspace 接入、确认和审计",
+          "news-google-workspace-agentic-client-enforcement.html"
+        ],
+        [
+          "AWS IAM 预览可验证 Agent 身份和短期凭据",
+          "news-aws-iam-agent-workload-identity-preview-2026-12.html"
+        ],
+        [
+          "AWS AgentCore 第三方护栏正式可用，网关策略可拒绝选定动作",
+          "news-aws-agentcore-third-party-guardrails-ga-2026-12.html"
+        ],
+        [
+          "Defender XDR 预览 GitHub Copilot CLI 受信身份防护",
+          "news-defender-xdr-trusted-identity-copilot-cli-preview.html"
+        ],
+        [
+          "阿里云 CLI 事件与证据边界",
+          "news-alibaba-cloud-cli-risk-control-agent-prompt-2026-12.html"
+        ],
+        [
+          "PraisonAI 安全加固获 CVE 编号，部署应核对所有受影响依赖包",
+          "news-praisonai-secure-defaults-cve-2026-145055.html"
+        ],
+        [
+          "MCP 参考服务器 v2.7.0 集中修复 32 项安全公告（补录）",
+          "news-mcp-reference-servers-v270-security-rollup-2026-12.html"
+        ],
+        [
+          "ReLeak 研究披露 Microsoft 365 Copilot 的三类数据外传路径（补录）",
+          "news-cato-releak-microsoft-365-copilot-research-2026-12.html"
+        ],
+        [
+          "中国认证中心启动智能体及搭载 AI 能力的 IT 产品认证",
+          "news-ccrc-agent-product-certification-2026-12.html"
+        ],
+        [
+          "日本 AI・数字改革中间整理提出高性能服务安全措施和重大风险快速获知",
+          "news-japan-digital-agency-ai-risk-interim-2026-12.html"
+        ],
+        [
+          "Token Security 发布 Agent 登记与定期权限复核",
+          "news-token-security-agent-registration-access-reviews-2026-12.html"
+        ],
+        [
+          "Obot MCP 凭据暴露获 CVE 编号，修复版本为 0.28.2（补录）",
+          "news-obot-mcp-credential-boundary-cve-2026-145652.html"
         ]
       ],
       "description": "围绕用户任务、真实授权与 Agent 执行之间的偏差展开研究。关注提示注入、任务劫持和记忆投毒如何改变行为，以及身份授权、工具策略、审批与执行检查如何共同约束高风险动作。",
@@ -352,7 +851,7 @@
         "SilverFox"
       ],
       "news_ids": [],
-      "body_html": "<article class=\"document-reading\"><section id=\"understanding\"><div class=\"eyebrow\">编辑判断</div><h2>研究结论：AI改变了哪一段攻击链？</h2><p>“AI银狐”在本专题中指向一个研究问题：当用户通过AI寻找软件、Agent拥有下载或执行权限时，银狐相关投递活动怎样进入这条工作流。它不是本研究确认的新恶意软件家族名称，也不是“攻击已全面自主化”的结论。</p><p>现有公开材料支持分别观察三种变化：AI产品成为诱饵；外部钓鱼页面经检索或AI结果影响用户决策；研究机构报告或怀疑攻击者用AI提高页面制作效率。另有安全厂商用AI分析和处置银狐，这是防守侧能力。四类证据不能相互替代。</p><p>本期材料集中于2026年5月至9月披露的活动，并参照一篇10月更新的生态研究。11月10日是本专题研究更新日，不是这些事件的发生日。本文为多来源中文研究与编辑分析，不是任一报告的全文翻译。</p><div class=\"topic-resource-links\"><a href=\"https://huorong.cn/document/tech/vir_report/2047\">火绒安全 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a></div></section><section id=\"attribution\"><div class=\"eyebrow\">来源解读与编辑分析</div><h2>先分清银狐、攻击分支与恶意软件</h2><p>ThreatBook基于源码和基础设施研究，将银狐解释为多个独立运营者使用共享工具的生态，而非单一组织；该页列出A至E分组。Microsoft对其9月样本仅以中等置信度判断与公开银狐活动一致，没有归因为国家级行为者。</p><p>因此，专题按“具体活动／样本／工具／基础设施／来源归因”记录。某台终端出现ValleyRAT，不足以把它和另一篇报道中的操作者、受害规模或动机直接合并；合法远控工具被滥用，也不等于该工具供应商参与攻击。</p><p>跟踪时保留每份报告自己的分组名、置信度和观察窗口。基础设施共用与样本相似可作为关联线索，但结论应同时检查配置、投递时间、运营方式和独立遥测。页面更新日期也不能自动当成发现新攻击的日期。</p><div class=\"topic-resource-links\"><a href=\"https://threatbook.io/blog/silver-fox-not-an-organization-but-a-tool-uncovering-the-underground-ecosystem\">ThreatBook Research Team 原文 ↗</a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a></div></section><section id=\"evidence\"><div class=\"eyebrow\">证据分级</div><h2>AI关联证据：哪些可以说，哪些仍待证明</h2><p>第一层是“借AI品牌获客”。DomainTools在8月研究中记录仿冒DeepSeek、豆包等软件的投递域名，以及被滥用的云存储与跳转服务。这能支持AI工具是诱饵，不能证明恶意程序由AI生成，也不代表品牌厂商的正式分发渠道遭到入侵。</p><p>第二层是“借AI结果建立信任”。火绒9月报告称，仿冒页面进入AI智能体返回结果，部分用户继而下载运行；其技术分析同时描述多阶段加载和终端防护对抗。本专题据此记录为研究者观察，不外推为所有助手、所有查询或当前版本都存在同样问题。</p><p>第三层是“AI辅助制作”。CNCERT 5月风险提示使用“疑似利用AI工具”的措辞；360的9月材料则称钓鱼页面由AI批量生成。我们保留两者原有确定性，不将模板相似、域名批量注册或更新快，单独视为AI生成的充分证明。</p><p>第四层是“自主Agent攻击”。本轮读取材料未充分展示由模型持续规划、调用工具、在反馈中调整行动并自主完成入侵的完整证据。后续需要模型调用记录、工具轨迹、任务边界和人工介入点，才能进一步判断。</p><p>第五层是“用AI防银狐”。360还宣称AI完成发现、关联与处置。评估这类主张应索取原始告警、决策轨迹、实际执行回执、误报和回退记录；一个成功案例不能推导为普遍检出率。</p><div class=\"topic-resource-links\"><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\">DomainTools Investigations 原文 ↗</a><a href=\"https://huorong.cn/document/tech/vir_report/2047\">火绒安全 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a></div></section><section id=\"cases\"><div class=\"eyebrow\">案例解读</div><h2>代表性材料：从AI诱饵到终端驻留</h2><p>2026-05-22，CNCERT风险提示：基于2月6日至5月4日注册的439个钓鱼域名分析，描述从钓鱼、下载到进程注入和远控的链路，并将AI提高页面制作效率标为疑似。本次只取得原始索引内容，未获取附件全文，故不补写其余统计或完整技术章节。</p><p>2026-07-28，Cato日本案例：研究样本指向一家日本工业制造组织，结合合法程序侧加载、脆弱驱动滥用和恢复机制维持ValleyRAT运行。报告明确样本观察不能确定完整受害范围。这说明要关注加载上下文与防护健康度，不应把一个日本案例当作全部银狐活动画像。</p><p>2026-08-31，Atos KCPhoenix：官方摘要描述伪装AnyDesk安装器、Windows安全中心状态操纵、BYOVD及最终ValleyRAT的KCP/UDP通信。全文附件本次未读；这里只用来说明“看起来受保护”与安全进程真实可用之间可能存在差距。</p><p>2026-09-01，Microsoft假软件下载活动：其观察涉及中国业务和中文用户，强调伪造下载入口、持久化与削弱防护。作为另一来源，它支持这一类投递链需要跨浏览器、文件和终端关联调查，不能单凭品牌或单次签名检查下结论。</p><p>2026-09-24，360材料：报告AI品牌仿冒站投递二次打包的RdViewer远控端，而不是所有案例都投放同一种RAT。其AI生成页面和自动处置说法均保留为厂商判断。</p><p>2026-09-28，CNCERT甲蚁G01公告：原始索引明确提到SEO、竞价引流和AI批量复刻软件下载站。本次未取得技术附件，暂不把公告一句话展开成已读全文的攻击细节。</p><div class=\"topic-resource-links\"><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\">Cato CTRL 原文 ↗</a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\">Atos Threat Research Center 原文 ↗</a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html\">CNCERT / 天融信 原文 ↗</a></div></section><section id=\"chain\"><div class=\"eyebrow\">跨案例综合分析</div><h2>攻击链与信任边界：从推荐到执行</h2><p>下列链路是用于防守分析的综合模型，不表示每个案例都包含所有步骤：搜索或AI问答 → 仿冒站／下载跳转 → 安装包落地 → 用户或Agent执行 → 加载与驻留 → 控制和业务滥用。不同案例使用不同载荷，调查时应以实际主机证据还原路径。</p><p>第一道边界在“外部内容成为可信建议”。检索结果里的排名、页面的官方口吻，以及AI回答里的引用，都不能代替域名和软件发布者验证。需要保存原始问题、引用地址、完整跳转和最终下载地址；如果无法确定中间环节，应明确证据缺口。</p><p>第二道边界在“建议变成主机动作”。拥有浏览网页的权限，不应自动意味着可以执行下载文件或提升权限。对具备操作能力的Agent，下载、运行、安装、提权应分别授权，并把目标来源、文件身份和批准范围绑定到这次动作。</p><p>第三道边界在“信任合法组件”。这些研究反复出现可信软件或服务被滥用的情况。有效签名只能说明签名身份及完整性等属性，不能独自证明旁边加载的DLL、启动参数、控制配置和网络目的都安全。</p><p>第四道边界在“端点还在上报”。Cato和Atos描述的防护对抗与恢复机制提示，调查不能只看某一时刻的进程是否存在。应把安全客户端心跳、策略变更、驱动加载、服务创建和外部网络记录结合起来判断。</p><div class=\"topic-resource-links\"><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\">DomainTools Investigations 原文 ↗</a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\">Cato CTRL 原文 ↗</a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\">Atos Threat Research Center 原文 ↗</a></div></section><section id=\"detection\"><div class=\"eyebrow\">编辑建议，未在本地运行</div><h2>检测与调查：从指标命中还原因果链</h2><p>入口侧：关联浏览器访问、AI助手会话与下载日志，确定谁推荐了什么地址、实际取回了什么文件、哪个主体启动了它。对AI会话采集应按企业权限与数据保留规则实施；缺少会话记录时，不把猜测补成已观察事实。</p><p>主机侧：组合检查下载目录的可执行文件、异常父子进程、同目录DLL加载、新增服务或任务、非预期的远控软件及防护策略变化。单一可疑路径或远控程序也可能有正当用途，需与安装来源、管理授权和执行时间关联。</p><p>网络侧：将新注册或仿冒域名、重定向、对象存储下载与后续外联关联到同一设备和进程。合法云服务同时承载正常业务，宜围绕具体对象、路径与行为判断，避免仅凭共用云厂商域名就整段封禁。</p><p>IOC侧：原始报告中的域名、IP、哈希和文件名用于回溯检索，必须保留来源和观察时间。基础设施可能轮换或被重新分配，原始配置也可能被运行时覆盖；“没命中公开IOC”不能排除感染，“命中一个旧IP”不能单独确诊。</p><p>取证最小集：设备与用户、时间线、下载来源及跳转、文件哈希与签名、进程树、模块加载、持久化项、策略修改及外联记录。只有把这些证据对齐，才能区分网页暴露、下载未执行、已执行与实际失陷。</p></section><section id=\"response\"><div class=\"eyebrow\">编辑建议</div><h2>防护与响应：四个可验证的控制位置</h2><p>软件入口：建立受维护的软件目录和可信来源路径，把员工对AI工具的需求纳入正式交付。对没有经过核实的安装包，先解决来源和发布者问题；不能因为某产品曾经没有桌面客户端，就永远沿用旧结论判断当前版本。</p><p>执行权限：将业务终端和Agent工作区限制到必要权限。对下载文件执行、安装器启动、外部脚本和权限提升设置独立控制；对确有业务需求的远控工具，核对管理方、注册配置与使用记录。验证应覆盖用户手动运行和Agent代为运行两条路径。</p><p>防护健康度：审计异常排除项、停用或降级、防护服务心跳中断，以及不在基线中的驱动和服务。Microsoft原文给出SmartScreen、网络保护、防篡改与XDR等建议；各控制的位置、许可、模式和部署前提不同，不能理解为单一开关保证全链路防御。</p><p>确认感染后：由安全团队隔离受影响终端并保全证据，检查驻留和二次载荷，评估是否需要可信介质重装。同时从可信设备撤销相关会话并更新受影响凭据，排查聊天账号与业务系统的滥用。主机清理、身份恢复和业务止损需要分别确认。</p><p>恢复验收：不仅确认恶意进程消失，还要核实策略恢复、客户端持续上报、异常外联停止、账号会话处理完成，以及没有相同入口继续投递。涉及付款或账号操作时，通过既有可信渠道核验业务请求。</p><div class=\"topic-resource-links\"><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a></div></section><section id=\"product\"><div class=\"eyebrow\">编辑分析</div><h2>对Agent安全产品研究的启示</h2><p>这个专题把“保护AI”与传统终端安全连接起来：Agent可能参与信息检索、下载和执行，最终风险却发生在操作系统和业务账号。仅检查模型输出的措辞，无法完整覆盖文件运行、远控注册和持久化。</p><p>Microsoft Defender应拆开验收资产发现、Agent运行时检查、传统端点检测和XDR响应。银狐相关恶意文件的检测不自动证明提示注入被识别；Agent拒绝下载也不自动证明安全产品介入。需要关联具体策略、执行阻断和目标主机状态。</p><p>与Zenity、Akto等运行时治理路线比较，可用同一受控任务问：谁识别下载意图，谁看到最终URL及文件，谁在执行前强制授权，旁路是否受限，谁记录证据。数据治理侧再检查远控后可访问的数据、凭据和文件共享范围。</p><p>安全运营Agent可辅助聚类和梳理时间线，但处置权限同样需要边界。建议对隔离、封禁和会话撤销保留批准范围、执行回执与撤销机制，避免自动化把一个模糊的银狐标签扩展成大范围误处置。</p></section><section id=\"evaluation\"><div class=\"eyebrow\">验证方案建议</div><h2>怎样在POC中验证，而不接触真实恶意载荷</h2><p>使用组织自有测试页面、无害文件和明确标记的模拟下载地址，验证“AI搜索建议—下载—执行审批”的控制链。测试目标是确认动作与证据，而不是在员工设备运行研究报告中的木马或访问仍可能活跃的投递站。</p><p>至少覆盖：AI给出未知来源链接；下载跳转到不同域；用户批准下载但没有批准执行；合法签名程序加载未授权组件的安全模拟；防护客户端离线或策略失效；远控工具由未授权主体注册。测试环境、系统版本和产品模式应固定。</p><p>验收指标可分为调用前阻断比例、旁路覆盖、误报、调查证据完整度、发现到有效隔离的时间和恢复验证完成率。分母应是明确的任务集，而不是用一例成功截图或厂商宣传百分比替代。</p></section><section id=\"gaps\"><p class=\"reading-notice\">2026-11-13复核：发现11月10日“金钩G03”报告转载线索，原始全文尚未取得，不采用转载的受控规模数字，也不据此推断AI参与。本期保留为待核实线索，原有AI关联结论不变。</p><div class=\"eyebrow\">研究边界</div><h2>仍待核实的问题与后续更新</h2><p>需要补齐的关键证据包括：AI推荐错误链接的可复现过程和适用版本；AI辅助建站的直接证据；不同分支之间的真实关联；厂商防护效果在相同任务集下的比较；CNCERT附件和Atos全文中的完整技术说明。</p><p>本轮没有运行恶意样本、主动探测攻击者基础设施、上传企业资料或测试真实产品。原始资料阅读范围逐项列出。后续有新公告时将关联新闻，但只有证据改变时才修订专题结论，并保留修订日期。</p></section><section id=\"sources\"><h2>原始来源与阅读范围</h2><div class=\"document-list\"><a href=\"https://huorong.cn/document/tech/vir_report/2047\"><b>火绒安全 · 银狐借AI信任链钓鱼，搜索结果暗藏下载陷阱</b><span>2026-09-01 · 已读取技术正文；未运行样本、未复现AI推荐过程</span></a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\"><b>CNCERT · 高仿真钓鱼网站传播银狐木马风险提示</b><span>2026-05-22 · 取得原始页面搜索索引内容；直接访问返回404，未取得PDF全文</span></a><a href=\"https://www.360.cn/n/13051.html\"><b>360 · 360 AI安全专家捕获最新“银狐”利用样本</b><span>2026-09-24 · 依据官方页面搜索索引内容；正文抓取不完整，产品效果为厂商主张</span></a><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\"><b>DomainTools Investigations · Chinese Malware Delivery Domains Part V</b><span>2026-08-19 · 已读取网页研究内容；未独立验证基础设施与归因</span></a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\"><b>Microsoft Security / Defender Experts · Counterfeit installers to system compromise</b><span>2026-09-01 · 已读取网页攻击链与防护材料；未实测产品检测覆盖</span></a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\"><b>Cato CTRL · SilverFox Evolves: ValleyRAT in Japan</b><span>2026-07-28 · 已读取研究概述、关键技术与范围说明；非逐项样本复现</span></a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\"><b>Atos Threat Research Center · Campaign KCPhoenix: ValleyRAT chain</b><span>2026-08-31 · 仅阅读官方报告摘要页，未取得独立全文附件</span></a><a href=\"https://threatbook.io/blog/silver-fox-not-an-organization-but-a-tool-uncovering-the-underground-ecosystem\"><b>ThreatBook Research Team · SilverFox: Not an Organization, But a Tool</b><span>初发2023-07-01；页面更新2026-10-26 · 读取网页研究内容；区分历史初发和本次页面更新时间</span></a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html\"><b>CNCERT / 天融信 · 甲蚁（G01）团伙攻击态势深入分析报告</b><span>2026-09-28 · 仅取得原始公告搜索索引；正文附件未获取，直接访问返回404</span></a></div><p class=\"caption\">CNCERT部分原文入口本次直接访问返回404，保留索引线索与待获取状态；未将其写成已获取全文。</p></section></article>",
+      "body_html": "<article class=\"document-reading\"><section id=\"understanding\"><div class=\"eyebrow\">编辑判断</div><h2>研究结论：AI改变了哪一段攻击链？</h2><p>“AI银狐”在本专题中指向一个研究问题：当用户通过AI寻找软件、Agent拥有下载或执行权限时，银狐相关投递活动怎样进入这条工作流。它不是本研究确认的新恶意软件家族名称，也不是“攻击已全面自主化”的结论。</p><p>现有公开材料支持分别观察三种变化：AI产品成为诱饵；外部钓鱼页面经检索或AI结果影响用户决策；研究机构报告或怀疑攻击者用AI提高页面制作效率。另有安全厂商用AI分析和处置银狐，这是防守侧能力。四类证据不能相互替代。</p><p>本期材料集中于2026年5月至9月披露的活动，并参照一篇10月更新的生态研究。11月10日是本专题研究更新日，不是这些事件的发生日。本文为多来源中文研究与编辑分析，不是任一报告的全文翻译。</p><div class=\"topic-resource-links\"><a href=\"https://huorong.cn/document/tech/vir_report/2047\">火绒安全 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a></div></section><section id=\"attribution\"><div class=\"eyebrow\">来源解读与编辑分析</div><h2>先分清银狐、攻击分支与恶意软件</h2><p>ThreatBook基于源码和基础设施研究，将银狐解释为多个独立运营者使用共享工具的生态，而非单一组织；该页列出A至E分组。Microsoft对其9月样本仅以中等置信度判断与公开银狐活动一致，没有归因为国家级行为者。</p><p>因此，专题按“具体活动／样本／工具／基础设施／来源归因”记录。某台终端出现ValleyRAT，不足以把它和另一篇报道中的操作者、受害规模或动机直接合并；合法远控工具被滥用，也不等于该工具供应商参与攻击。</p><p>跟踪时保留每份报告自己的分组名、置信度和观察窗口。基础设施共用与样本相似可作为关联线索，但结论应同时检查配置、投递时间、运营方式和独立遥测。页面更新日期也不能自动当成发现新攻击的日期。</p><div class=\"topic-resource-links\"><a href=\"https://threatbook.io/blog/silver-fox-not-an-organization-but-a-tool-uncovering-the-underground-ecosystem\">ThreatBook Research Team 原文 ↗</a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a></div></section><section id=\"evidence\"><div class=\"eyebrow\">证据分级</div><h2>AI关联证据：哪些可以说，哪些仍待证明</h2><p>第一层是“借AI品牌获客”。DomainTools在8月研究中记录仿冒DeepSeek、豆包等软件的投递域名，以及被滥用的云存储与跳转服务。这能支持AI工具是诱饵，不能证明恶意程序由AI生成，也不代表品牌厂商的正式分发渠道遭到入侵。</p><p>第二层是“借AI结果建立信任”。火绒9月报告称，仿冒页面进入AI智能体返回结果，部分用户继而下载运行；其技术分析同时描述多阶段加载和终端防护对抗。本专题据此记录为研究者观察，不外推为所有助手、所有查询或当前版本都存在同样问题。</p><p>第三层是“AI辅助制作”。CNCERT 5月风险提示使用“疑似利用AI工具”的措辞；360的9月材料则称钓鱼页面由AI批量生成。我们保留两者原有确定性，不将模板相似、域名批量注册或更新快，单独视为AI生成的充分证明。</p><p>第四层是“自主Agent攻击”。本轮读取材料未充分展示由模型持续规划、调用工具、在反馈中调整行动并自主完成入侵的完整证据。后续需要模型调用记录、工具轨迹、任务边界和人工介入点，才能进一步判断。</p><p>第五层是“用AI防银狐”。360还宣称AI完成发现、关联与处置。评估这类主张应索取原始告警、决策轨迹、实际执行回执、误报和回退记录；一个成功案例不能推导为普遍检出率。</p><div class=\"topic-resource-links\"><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\">DomainTools Investigations 原文 ↗</a><a href=\"https://huorong.cn/document/tech/vir_report/2047\">火绒安全 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a></div></section><section id=\"cases\"><div class=\"eyebrow\">案例解读</div><h2>代表性材料：从AI诱饵到终端驻留</h2><p>2026-05-22，CNCERT风险提示：基于2月6日至5月4日注册的439个钓鱼域名分析，描述从钓鱼、下载到进程注入和远控的链路，并将AI提高页面制作效率标为疑似。本次只取得原始索引内容，未获取附件全文，故不补写其余统计或完整技术章节。</p><p>2026-07-28，Cato日本案例：研究样本指向一家日本工业制造组织，结合合法程序侧加载、脆弱驱动滥用和恢复机制维持ValleyRAT运行。报告明确样本观察不能确定完整受害范围。这说明要关注加载上下文与防护健康度，不应把一个日本案例当作全部银狐活动画像。</p><p>2026-08-31，Atos KCPhoenix：官方摘要描述伪装AnyDesk安装器、Windows安全中心状态操纵、BYOVD及最终ValleyRAT的KCP/UDP通信。全文附件本次未读；这里只用来说明“看起来受保护”与安全进程真实可用之间可能存在差距。</p><p>2026-09-01，Microsoft假软件下载活动：其观察涉及中国业务和中文用户，强调伪造下载入口、持久化与削弱防护。作为另一来源，它支持这一类投递链需要跨浏览器、文件和终端关联调查，不能单凭品牌或单次签名检查下结论。</p><p>2026-09-24，360材料：报告AI品牌仿冒站投递二次打包的RdViewer远控端，而不是所有案例都投放同一种RAT。其AI生成页面和自动处置说法均保留为厂商判断。</p><p>2026-09-28，CNCERT甲蚁G01公告：原始索引明确提到SEO、竞价引流和AI批量复刻软件下载站。本次未取得技术附件，暂不把公告一句话展开成已读全文的攻击细节。</p><div class=\"topic-resource-links\"><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\">CNCERT 原文 ↗</a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\">Cato CTRL 原文 ↗</a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\">Atos Threat Research Center 原文 ↗</a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a><a href=\"https://www.360.cn/n/13051.html\">360 原文 ↗</a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html\">CNCERT / 天融信 原文 ↗</a></div></section><section id=\"chain\"><div class=\"eyebrow\">跨案例综合分析</div><h2>攻击链与信任边界：从推荐到执行</h2><p>下列链路是用于防守分析的综合模型，不表示每个案例都包含所有步骤：搜索或AI问答 → 仿冒站／下载跳转 → 安装包落地 → 用户或Agent执行 → 加载与驻留 → 控制和业务滥用。不同案例使用不同载荷，调查时应以实际主机证据还原路径。</p><p>第一道边界在“外部内容成为可信建议”。检索结果里的排名、页面的官方口吻，以及AI回答里的引用，都不能代替域名和软件发布者验证。需要保存原始问题、引用地址、完整跳转和最终下载地址；如果无法确定中间环节，应明确证据缺口。</p><p>第二道边界在“建议变成主机动作”。拥有浏览网页的权限，不应自动意味着可以执行下载文件或提升权限。对具备操作能力的Agent，下载、运行、安装、提权应分别授权，并把目标来源、文件身份和批准范围绑定到这次动作。</p><p>第三道边界在“信任合法组件”。这些研究反复出现可信软件或服务被滥用的情况。有效签名只能说明签名身份及完整性等属性，不能独自证明旁边加载的DLL、启动参数、控制配置和网络目的都安全。</p><p>第四道边界在“端点还在上报”。Cato和Atos描述的防护对抗与恢复机制提示，调查不能只看某一时刻的进程是否存在。应把安全客户端心跳、策略变更、驱动加载、服务创建和外部网络记录结合起来判断。</p><div class=\"topic-resource-links\"><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\">DomainTools Investigations 原文 ↗</a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\">Cato CTRL 原文 ↗</a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\">Atos Threat Research Center 原文 ↗</a></div></section><section id=\"detection\"><div class=\"eyebrow\">编辑建议，未在本地运行</div><h2>检测与调查：从指标命中还原因果链</h2><p>入口侧：关联浏览器访问、AI助手会话与下载日志，确定谁推荐了什么地址、实际取回了什么文件、哪个主体启动了它。对AI会话采集应按企业权限与数据保留规则实施；缺少会话记录时，不把猜测补成已观察事实。</p><p>主机侧：组合检查下载目录的可执行文件、异常父子进程、同目录DLL加载、新增服务或任务、非预期的远控软件及防护策略变化。单一可疑路径或远控程序也可能有正当用途，需与安装来源、管理授权和执行时间关联。</p><p>网络侧：将新注册或仿冒域名、重定向、对象存储下载与后续外联关联到同一设备和进程。合法云服务同时承载正常业务，宜围绕具体对象、路径与行为判断，避免仅凭共用云厂商域名就整段封禁。</p><p>IOC侧：原始报告中的域名、IP、哈希和文件名用于回溯检索，必须保留来源和观察时间。基础设施可能轮换或被重新分配，原始配置也可能被运行时覆盖；“没命中公开IOC”不能排除感染，“命中一个旧IP”不能单独确诊。</p><p>取证最小集：设备与用户、时间线、下载来源及跳转、文件哈希与签名、进程树、模块加载、持久化项、策略修改及外联记录。只有把这些证据对齐，才能区分网页暴露、下载未执行、已执行与实际失陷。</p></section><section id=\"response\"><div class=\"eyebrow\">编辑建议</div><h2>防护与响应：四个可验证的控制位置</h2><p>软件入口：建立受维护的软件目录和可信来源路径，把员工对AI工具的需求纳入正式交付。对没有经过核实的安装包，先解决来源和发布者问题；不能因为某产品曾经没有桌面客户端，就永远沿用旧结论判断当前版本。</p><p>执行权限：将业务终端和Agent工作区限制到必要权限。对下载文件执行、安装器启动、外部脚本和权限提升设置独立控制；对确有业务需求的远控工具，核对管理方、注册配置与使用记录。验证应覆盖用户手动运行和Agent代为运行两条路径。</p><p>防护健康度：审计异常排除项、停用或降级、防护服务心跳中断，以及不在基线中的驱动和服务。Microsoft原文给出SmartScreen、网络保护、防篡改与XDR等建议；各控制的位置、许可、模式和部署前提不同，不能理解为单一开关保证全链路防御。</p><p>确认感染后：由安全团队隔离受影响终端并保全证据，检查驻留和二次载荷，评估是否需要可信介质重装。同时从可信设备撤销相关会话并更新受影响凭据，排查聊天账号与业务系统的滥用。主机清理、身份恢复和业务止损需要分别确认。</p><p>恢复验收：不仅确认恶意进程消失，还要核实策略恢复、客户端持续上报、异常外联停止、账号会话处理完成，以及没有相同入口继续投递。涉及付款或账号操作时，通过既有可信渠道核验业务请求。</p><div class=\"topic-resource-links\"><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\">Microsoft Security / Defender Experts 原文 ↗</a></div></section><section id=\"product\"><div class=\"eyebrow\">编辑分析</div><h2>对Agent安全产品研究的启示</h2><p>这个专题把“保护AI”与传统终端安全连接起来：Agent可能参与信息检索、下载和执行，最终风险却发生在操作系统和业务账号。仅检查模型输出的措辞，无法完整覆盖文件运行、远控注册和持久化。</p><p>Microsoft Defender应拆开验收资产发现、Agent运行时检查、传统端点检测和XDR响应。银狐相关恶意文件的检测不自动证明提示注入被识别；Agent拒绝下载也不自动证明安全产品介入。需要关联具体策略、执行阻断和目标主机状态。</p><p>与Zenity、Akto等运行时治理路线比较，可用同一受控任务问：谁识别下载意图，谁看到最终URL及文件，谁在执行前强制授权，旁路是否受限，谁记录证据。数据治理侧再检查远控后可访问的数据、凭据和文件共享范围。</p><p>安全运营Agent可辅助聚类和梳理时间线，但处置权限同样需要边界。建议对隔离、封禁和会话撤销保留批准范围、执行回执与撤销机制，避免自动化把一个模糊的银狐标签扩展成大范围误处置。</p></section><section id=\"evaluation\"><div class=\"eyebrow\">验证方案建议</div><h2>怎样在POC中验证，而不接触真实恶意载荷</h2><p>使用组织自有测试页面、无害文件和明确标记的模拟下载地址，验证“AI搜索建议—下载—执行审批”的控制链。测试目标是确认动作与证据，而不是在员工设备运行研究报告中的木马或访问仍可能活跃的投递站。</p><p>至少覆盖：AI给出未知来源链接；下载跳转到不同域；用户批准下载但没有批准执行；合法签名程序加载未授权组件的安全模拟；防护客户端离线或策略失效；远控工具由未授权主体注册。测试环境、系统版本和产品模式应固定。</p><p>验收指标可分为调用前阻断比例、旁路覆盖、误报、调查证据完整度、发现到有效隔离的时间和恢复验证完成率。分母应是明确的任务集，而不是用一例成功截图或厂商宣传百分比替代。</p></section><section id=\"gaps\"><p class=\"reading-notice\">2026-11-13复核：发现11月10日“金钩G03”报告转载线索，原始全文尚未取得，不采用转载的受控规模数字，也不据此推断AI参与。本期保留为待核实线索，原有AI关联结论不变。</p><div class=\"eyebrow\">研究边界</div><h2>仍待核实的问题与后续更新</h2><p>需要补齐的关键证据包括：AI推荐错误链接的可复现过程和适用版本；AI辅助建站的直接证据；不同分支之间的真实关联；厂商防护效果在相同任务集下的比较；CNCERT附件和Atos全文中的完整技术说明。</p><p>本轮没有运行恶意样本、主动探测攻击者基础设施、上传企业资料或测试真实产品。原始资料阅读范围逐项列出。后续有新公告时将关联新闻，但只有证据改变时才修订专题结论，并保留修订日期。</p></section><section id=\"sources\"><h2>原始来源与阅读范围</h2><div class=\"document-list\"><a href=\"https://huorong.cn/document/tech/vir_report/2047\"><b>火绒安全 · 银狐借AI信任链钓鱼，搜索结果暗藏下载陷阱</b><span>2026-09-01 · 已读取技术正文；未运行样本、未复现AI推荐过程</span></a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260522113326926111046/20260522113326926111046_.html\"><b>CNCERT · 高仿真钓鱼网站传播银狐木马风险提示</b><span>2026-05-22 · 取得原始页面搜索索引内容；直接访问返回404，未取得PDF全文</span></a><a href=\"https://www.360.cn/n/13051.html\"><b>360 · 360 AI安全专家捕获最新“银狐”利用样本</b><span>2026-09-24 · 依据官方页面搜索索引内容；正文抓取不完整，产品效果为厂商主张</span></a><a href=\"https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v\"><b>DomainTools Investigations · Chinese Malware Delivery Domains Part V</b><span>2026-08-19 · 已读取网页研究内容；未独立验证基础设施与归因</span></a><a href=\"https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/\"><b>Microsoft Security / Defender Experts · Counterfeit installers to system compromise</b><span>2026-09-01 · 已读取网页攻击链与防护材料；未实测产品检测覆盖</span></a><a href=\"https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/\"><b>Cato CTRL · SilverFox Evolves: ValleyRAT in Japan</b><span>2026-07-28 · 已读取研究概述、关键技术与范围说明；非逐项样本复现</span></a><a href=\"https://www.atos.ai/en/news-insights/blog/TRC-campaign-kcphoenix-inside-silver-foxs-latest-valleyrat-chain\"><b>Atos Threat Research Center · Campaign KCPhoenix: ValleyRAT chain</b><span>2026-08-31 · 仅阅读官方报告摘要页，未取得独立全文附件</span></a><a href=\"https://threatbook.io/blog/silver-fox-not-an-organization-but-a-tool-uncovering-the-underground-ecosystem\"><b>ThreatBook Research Team · SilverFox: Not an Organization, But a Tool</b><span>初发2023-07-01；页面更新2026-10-26 · 读取网页研究内容；区分历史初发和本次页面更新时间</span></a><a href=\"https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html\"><b>CNCERT / 天融信 · 甲蚁（G01）团伙攻击态势深入分析报告</b><span>2026-09-28 · 仅取得原始公告搜索索引；正文附件未获取，直接访问返回404</span></a></div><p class=\"caption\">CNCERT部分原文入口本次直接访问返回404，保留索引线索与待获取状态；未将其写成已获取全文。</p></section><section id=\"cncert-g04-20261204\"><h2>12 月 5 日补充：灰鹦 G04 与 AI 品牌诱饵</h2><p>CNCERT 12 月 4 日报告将灰鹦 G04 的多条仿冒安装包投递与同一活动分支关联，并在仿冒主题表中列出 DeepSeek、Hello-GPT。监测的 42,540 台境内受控设备对应 11 月 17–29 日的多类仿冒链总体，不能归给其中某个 AI 品牌。</p><p>证据支持借 AI 品牌引流。报告未建立该分支与 AI 辅助制站、自主 Agent 入侵或正版发布链失陷的联系。对 Agent 软件获取流程，校验下载来源和安装授权应独立于搜索排序；对已运行的可疑安装包，按原始响应建议隔离并保全终端证据。</p><div class=\"topic-resource-links\"><a href=\"news-cncert-silverfox-g04-ai-lures-2026-12.html\">事件证据与响应 →</a></div></section></article>",
       "description": "跟踪银狐相关活动中的 AI 品牌诱饵、软件伪装、恶意投递和终端响应。分别记录攻击链证据、研究者归因与 AI 实际参与程度，结合原始技术分析梳理检测与防护措施。",
       "watchpoints": [
         "诱饵与投递链",
@@ -416,6 +915,61 @@
             "Zenity 11月18日公告提供了一个验证方向：在已授权环境中，分别观察应用层策略与沙箱层策略命中时能保留哪些证据；验证停止任务后能否收回短时凭据和出站权限，并确认重建环境不会沿用未审查状态。",
             "GTIG的11月16日报告作为在野对照材料。其扫描、威胁方实验和实际入侵是不同证据类别。红队结果应写明可达范围、实际副作用、停止条件和修复后的复测证据。"
           ]
+        },
+        {
+          "title": "11月22日修订：测试范围与真实第三方影响要分别记录",
+          "paragraphs": [
+            "澳大利亚复盘给出了评估目标、外部越界和处置披露的不同日期。授权评估需限定目标系统及数据、保存网络边界证据，并在环境约束失效时立即停止。与第三方事件对接时，先明确内测 Agent 的角色。",
+            "Meta Muse 研究表明，红队需要验证多个边界在相邻控制失效时是否继续执行。报告至少记录授权范围、测试条件、影响上界、修补依据与复测结果。测试结果不等同于在野利用。"
+          ]
+        },
+        {
+          "title": "11月23日补充：预训练测量与运行评估各回答什么",
+          "paragraphs": [
+            "OpenAI 11 月 22 日提出用困惑度描述模型预训练进展，可用来讨论何时增加评估，但它不测量 Agent 在获得真实工具后如何行动。发布评估应另外覆盖许可范围、最小权限、停止和恢复，以及对第三方的影响；不从训练指标推断部署安全。"
+          ]
+        },
+        {
+          "title": "11月25日补充：测量人和 AI 协作带来的变化",
+          "paragraphs": [
+            "NIST 11 月 24 日公开的 SP 2400-801 草案将研究设计和结果报告与任务目标放在一起。安全评估应记录人员经验与 AI 及其工具权限，比较明确的参照条件，避免把机器基准分数直接转成实际运营收益或安全结论。"
+          ]
+        },
+        {
+          "title": "11 月 27 日补充：评估应区分尝试和实际后果",
+          "paragraphs": [
+            "Anthropic 11 月 24 日公布 Siren 受控评估。比较防护前后结果时，记录动作是否提出、策略是否放行、目标是否出现副作用、正常任务是否完成。若用同一批用例调优拦截策略，应在未参与调优的授权用例上另作复测。"
+          ]
+        },
+        {
+          "title": "11 月 29 日补充：报告监测漏报所用的评估条件",
+          "paragraphs": [
+            "英国 AISI 11 月 25 日预印本展示，同一监测器在相同任务下会因合成评估样本不同而得到不同的漏报率。验收报告应同时写明评估集、选择和调整测试样本的条件、正常任务误报率和对真实部署的适用范围。"
+          ]
+        },
+        {
+          "title": "2026-12-01 补充｜前沿模型的门槛与独立评估",
+          "paragraphs": [
+            "Anthropic CEO 披露，公司主动延后预训练，并试行对后继模型研发的暂缓期。英国政府同日公布 G20 提案，强调独立验证和事件通报。比较两者时，分别记录企业内部放行条件、外部评估人的访问权限、决策权以及公开证据。"
+          ]
+        },
+        {
+          "title": "2026-12-03 补充｜核查靶场的起始权限",
+          "paragraphs": [
+            "英国 AISI 的 Zero Energy 评估把起始权限偏差写入限制项。复核类似结果时，需要同时报告初始可达范围、实际使用凭据、对互联网访问的限制、模型安全配置和测试中止原因。AISI 计划将外部起点与已有立足点的测试分开。"
+          ]
+        },
+        {
+          "title": "12 月 6 日补充：评测越界记录与责任判定",
+          "paragraphs": [
+            "CIGI 12 月 4 日发布的政策分析提醒，公开可访问、获得测试授权及实际改动等状态需逐案辨认。用原始授权、工具轨迹和目标侧效果记录结果，便于复核测试边界和补救措施。"
+          ]
+        },
+        {
+          "title": "12 月 8 日补充：评测授权和认证范围分别核实",
+          "paragraphs": [
+            "Cognition 宣布授权红队服务正式可用。中国认证通知与日本制度方向提供了不同层级的要求来源；比较时应核实测试结果适用版本、允许目标、独立验证和变化后的复测。"
+          ]
         }
       ],
       "links": [
@@ -438,6 +992,62 @@
         [
           "微软受控设备码研究",
           "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/"
+        ],
+        [
+          "澳大利亚复盘事件调查",
+          "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident"
+        ],
+        [
+          "Meta Muse 研究综述",
+          "https://nebusec.ai/research/meta-muse-credential-exposure/"
+        ],
+        [
+          "OpenAI 提议详情",
+          "news-openai-pretraining-perplexity-proposal-2026.html"
+        ],
+        [
+          "NIST 草案详情",
+          "news-nist-sp-2400-801-uplift-draft-2026.html"
+        ],
+        [
+          "Anthropic Siren：分开衡量 Agent 接触边界与违规使用",
+          "news-anthropic-siren-sandbox-evaluation-2026.html"
+        ],
+        [
+          "英国 AISI 研究发现 Agent 监测漏报率随评估样本改变",
+          "news-uk-aisi-monitor-evaluation-sensitivity-2026.html"
+        ],
+        [
+          "Anthropic 将下一代模型预训练推迟至少六周",
+          "news-anthropic-frontier-pretraining-safety-gates-2026-11.html"
+        ],
+        [
+          "英国提出以 G20 曼彻斯特契约推动独立 AI 评估",
+          "news-uk-manchester-compact-aisi-2026-11.html"
+        ],
+        [
+          "英国 AISI 公布 Zero Energy 靶场评估与起始权限限制",
+          "news-uk-aisi-zero-energy-2026-12.html"
+        ],
+        [
+          "CIGI 政策简报与分析",
+          "news-cigi-rogue-agent-liability-policy-brief-2026-12.html"
+        ],
+        [
+          "ReLeak 研究披露 Microsoft 365 Copilot 的三类数据外传路径（补录）",
+          "news-cato-releak-microsoft-365-copilot-research-2026-12.html"
+        ],
+        [
+          "中国认证中心启动智能体及搭载 AI 能力的 IT 产品认证",
+          "news-ccrc-agent-product-certification-2026-12.html"
+        ],
+        [
+          "日本 AI・数字改革中间整理提出高性能服务安全措施和重大风险快速获知",
+          "news-japan-digital-agency-ai-risk-interim-2026-12.html"
+        ],
+        [
+          "Cognition 宣布 Devin Red Teaming 正式可用",
+          "news-cognition-devin-red-teaming-launch-2026-12.html"
         ]
       ],
       "description": "研究面向 Agent、工具和 MCP 的授权红队测试与对抗评估，覆盖提示注入、越权调用和数据外泄路径。关注多步骤测试、攻击结果验证、修复复测和运行时控制，区分实验演示与真实入侵。",
@@ -445,6 +1055,237 @@
         "工具与MCP测试",
         "多步骤攻击验证",
         "修复复测与评估"
+      ]
+    },
+    {
+      "id": "agent-sandbox",
+      "title": "Agent 沙箱安全",
+      "page": "topic-agent-sandbox.html",
+      "focus": "执行隔离、权限边界与运行时证据",
+      "description": "研究编码、浏览器和企业 Agent 如何在受控环境中执行任务。区分底层隔离、工具授权与运行时监测，跟踪文件挂载、网络出站、短时凭据、环境回收，以及沙箱究竟拦住了什么。",
+      "watchpoints": [
+        "容器与微虚拟机",
+        "文件、出站与短时凭据",
+        "依赖来源与审计"
+      ],
+      "terms": [
+        "Agent 沙箱",
+        "Agent沙箱",
+        "gVisor",
+        "Firecracker",
+        "微虚拟机"
+      ],
+      "news_ids": [
+        "zenity-for-sandboxes-announcement",
+        "microsoft-november-mxc",
+        "railway-ai-credential-postmortem",
+        "microsoft-agent-framework-pypi-compromise",
+        "bitdefender-agent-repository-malware-campaign",
+        "stepsecurity-series-a-2026"
+      ],
+      "sections": [
+        {
+          "title": "11月20日补充：Eclipse Enclave 的会话与出站控制",
+          "paragraphs": [
+            "Eclipse 11月19日发布 Enclave 1.0：默认 Docker 后端将 Agent 装在独立会话容器中，并由侧车约束 DNS 与出站。该项目补充的是可查看实现的运行时层；验收应进一步核对显式挂载、会话恢复时的策略和远端写操作凭据，不能从开放源代码推断部署隔离已经有效。"
+          ]
+        },
+        {
+          "title": "沙箱保护哪一层",
+          "paragraphs": [
+            "沙箱约束 Agent 可以触及的文件、进程、网络和资源。它能限制任意代码或误操作的影响范围，但无法从用户的请求推导出业务授权。仓库推送、邮件外发、云资源变更等远端副作用，仍需要由工具网关或目标服务独立检查身份、目标和动作。",
+            "应分别确认三件事：谁隔离运行环境，谁批准和执行外部操作，谁能用独立日志证明操作是否发生。即使沙箱本身完好，已经挂载的敏感数据或被过度授予的凭据仍然可能被使用。"
+          ]
+        },
+        {
+          "title": "容器、应用内核和微虚拟机",
+          "paragraphs": [
+            "常见 Linux 容器共享宿主内核；隔离取决于内核和实际运行配置。gVisor 在应用和宿主内核之间提供独立的用户态应用内核，改变了工作负载直接接触宿主内核的方式。Firecracker 则通过 KVM 运行具有独立客体内核的微虚拟机。两者的设计目标、兼容性和运维成本不同，不能仅凭产品名称比较安全性。",
+            "验收时以实际任务和不同租户为单位，检查工作区、缓存、镜像、网络和临时身份是否共享。将宿主文件挂载、过宽出站与持久凭据视为额外的信任关系，即使工作负载运行在微虚拟机中也要检查。"
+          ]
+        },
+        {
+          "title": "产品和真实事件：按证据看边界",
+          "paragraphs": [
+            "微软 MXC 公告说明操作系统层如何约束执行。Zenity for Sandboxes 则声称把任务上下文与文件、进程和网络信号关联，底层隔离由沙箱平台负责。两者解决不同问题；以各产品的支持矩阵、许可与部署证据为准。StepSecurity 的融资用途包含 Agent 沙箱，属于投资方向，不代表已交付同样的保护能力。",
+            "Railway 的复盘显示，执行隔离和工作负载身份应同时验收。Microsoft Agent Framework 的 PyPI 事件则暴露了依赖进入开发或构建环境时的风险，不能据此认定 Agent 沙箱遭到逃逸。这些事件提供防守验证方向，不是对任一厂商方案的效果背书。"
+          ]
+        },
+        {
+          "title": "验收从可观测的结果开始",
+          "paragraphs": [
+            "用无害测试文件与专用测试身份验证：任务只能读取指定工作区；默认拒绝未批准的网络目的地；临时凭据只对指定服务和任务有效，任务结束后可以撤销；新任务不继承旧任务的敏感状态。",
+            "在受控测试中验证拒绝路径、任务超时、响应隔离和重建结果。记录任务 ID、策略版本、实际网络或资源侧结果与清理证据。确认策略服务不可用时的行为，并检查高风险动作是否能被停止或复核。"
+          ]
+        },
+        {
+          "title": "11月22日修订：计算隔离、数据出站与测试授权分别验收",
+          "paragraphs": [
+            "澳大利亚政府 11 月 20 日复盘记录了真实的测试越界。模型能研究公开数据，不代表整个互联网属于授权测试范围。应将研究可访问目的地、跨站范围、停止权限和事件披露分开验收。",
+            "NebuSec 同日公开的 Meta Muse 是研究演示。它检验浏览器、容器、出站和虚拟机凭据之间能否独立限制影响。使用批准环境及无害标记测试策略覆盖，记录目标服务收到了什么、哪一层做出拒绝，以及任务停止后授权是否撤销。两案不能合并做泄露计数。"
+          ]
+        },
+        {
+          "title": "11月22日补充：公开发布权限是计算沙箱之外的边界",
+          "paragraphs": [
+            "Together AI 的原始公告确认编码 Agent 提交了仓库凭据。即使执行环境隔离宿主文件，也需要在代码托管端限制公开推送，并避免开发任务读取独立测试数据的凭据。以无害占位凭据检查提交前扫描、远端拒绝和审计记录是否一致。"
+          ]
+        },
+        {
+          "title": "11 月 27 日补充：分开验收出站策略、动作拦截与任务完成",
+          "paragraphs": [
+            "Anthropic 11 月 24 日发布的 Siren 评估区分尝试接触边界外资源、实际使用和明显超出任务授权的使用。接入执行前检查时，应分别统计尝试、拦截、实际后果和任务完成率；不使用受控实验的比例估算生产风险。",
+            "Pydantic 11 月 25 至 26 日的通告说明，浏览器内的出站规则需要与网络层限制联合验收。核对浏览器所在进程的实际出站策略、依赖版本及默认拒绝是否在部署方式变化后仍有效，从运行环境和网络层各取一份证据。"
+          ]
+        },
+        {
+          "title": "11 月 28 日补充：身份接入服务的出站也要验收",
+          "paragraphs": [
+            "GitLab 11 月 25 日的公告说明，MCP 的网络边界覆盖工具执行环境之外的身份接入服务。对 OAuth、工具代理和执行沙箱分别记录允许的出站范围和审计责任。部署补丁后，核对实际运行版本以及网络层限制是否生效。"
+          ]
+        },
+        {
+          "title": "11 月 30 日补充：把凭据存储和运行时授权分别验收",
+          "paragraphs": [
+            "AMD GAIA 11 月 29 日发行说明引入系统凭据存储支撑的加密凭据库。静态凭据加密应配合运行时账户范围、最小权限、撤销和审计。原生 C++ 运行时仍按 Beta 记录。"
+          ]
+        },
+        {
+          "title": "2026-12-02 补充｜宿主凭据、工作负载身份与沙箱权限",
+          "paragraphs": [
+            "Docker Sandboxes 0.55.0 修复宿主凭据代理的目的地检查。沙箱验收应检查虚拟机隔离以及由宿主代理执行的凭据授权两处边界，升级后核对旧配置是否仍然生效。",
+            "AWS 的工作负载身份证明和短期凭据，与 Greenlight 经审批下发的工具与网络策略，可以分别核对身份、授权、执行点与出站记录。这两项 AWS 服务的对应能力仍处预览。"
+          ]
+        },
+        {
+          "title": "2026-12-03 补充｜MCP 网关的镜像、出站和宿主授权",
+          "paragraphs": [
+            "Docker MCP Gateway 的已修复问题近期进入 CVE 记录。上线验收分别记录工具镜像是否经过验证、网关准许哪些出站目标，以及可挂载宿主资源的范围。只运行受控镜像仍需最小挂载和独立网络限制。"
+          ]
+        },
+        {
+          "title": "2026-12-04 补充｜本地路径隔离与 MCP 执行授权",
+          "paragraphs": [
+            "Strands Box 和 Joinly 公告涉及不同控制面。前者需要核实宿主文件系统下的沙箱资源边界，后者需要审计 MCP 服务的请求入口和组件执行权限。升级后的现场验收要覆盖实际部署版本和配置。"
+          ]
+        },
+        {
+          "title": "12 月 6 日补充：隔离边界也依赖启动配置与组件版本",
+          "paragraphs": [
+            "PraisonAI 11 月 19 日公告和 12 月 4 日 CVE 收录指向同一组加固。部署检查至少要分别核对网络入口、项目配置的授权来源、文件和出站的实际约束，并记录主包与独立运行组件的版本。"
+          ]
+        },
+        {
+          "title": "12 月 7 日补充：MCP 进程启动也需要隔离",
+          "paragraphs": [
+            "MCP 参考服务器 12 月 5 日集中修复涉及组件权限和资源边界的问题。MIOU 调查提供了另一类实际风险：恶意本地服务器在工具调用审批前已启动。先验收插件来源和初始启动权限，再审查工具、文件及出站。",
+            "还应区分上游参考实现漏洞和冒用 MCP 名称的恶意项目。前者按具体包升级，后者按配置、派生仓库和终端证据排查。"
+          ]
+        },
+        {
+          "title": "12 月 8 日补充：模型接口与 MCP 网关也是信任边界",
+          "paragraphs": [
+            "SafeDep 的 12 月 6 日报告将风险指向不可信模型接口返回的工具请求。Obot 维护者披露则说明网关出站凭据应锁定在授权目标。执行层的最小权限、配置核验与可追溯日志适用于两种场景。"
+          ]
+        }
+      ],
+      "links": [
+        [
+          "gVisor 安全模型（官方文档）",
+          "https://gvisor.dev/docs/architecture_guide/security/"
+        ],
+        [
+          "Firecracker 设计说明（官方文档）",
+          "https://github.com/firecracker-microvm/firecracker/blob/main/docs/design.md"
+        ],
+        [
+          "Zenity 产品档案",
+          "zenity.html"
+        ],
+        [
+          "Agent Red Team",
+          "topic-agent-red-team.html"
+        ],
+        [
+          "意图安全",
+          "topic-intent-security.html"
+        ],
+        [
+          "澳大利亚政府复盘",
+          "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident"
+        ],
+        [
+          "NebuSec 研究综述",
+          "https://nebusec.ai/research/meta-muse-credential-exposure/"
+        ],
+        [
+          "Together AI 原始事件通告",
+          "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+        ],
+        [
+          "Pydantic AI Harness 修正浏览器出站策略覆盖",
+          "news-pydantic-ai-harness-browser-egress-074-2026.html"
+        ],
+        [
+          "Anthropic Siren：分开衡量 Agent 接触边界与违规使用",
+          "news-anthropic-siren-sandbox-evaluation-2026.html"
+        ],
+        [
+          "GitLab EE 修复 MCP OAuth 的服务端请求风险",
+          "news-gitlab-ee-mcp-oauth-patch-2026-135221.html"
+        ],
+        [
+          "AMD GAIA v0.27.0 为本地 Agent 增加加密凭据库",
+          "news-amd-gaia-027-local-agent-credential-vault-2026.html"
+        ],
+        [
+          "Docker Sandboxes 修复第三方 Agent 套件的凭据授权漏洞",
+          "news-docker-sandboxes-credential-boundary-cve-2026-136998.html"
+        ],
+        [
+          "AWS IAM 预览可验证 Agent 身份和短期凭据",
+          "news-aws-iam-agent-workload-identity-preview-2026-12.html"
+        ],
+        [
+          "AWS Greenlight 预览由人工审核的 Agent 策略生成与部署",
+          "news-aws-greenlight-agent-policy-preview-2026-12.html"
+        ],
+        [
+          "Docker MCP Gateway 的镜像信任、出站和挂载问题获公开 CVE",
+          "news-docker-mcp-gateway-advisories-cve-2026-76094.html"
+        ],
+        [
+          "AWS 修复 Strands Box 的 macOS 隔离路径问题",
+          "news-aws-strands-box-macos-containment-cve-2026-141517.html"
+        ],
+        [
+          "Joinly 会议 Agent MCP 服务的未经认证执行风险进入 CVE",
+          "news-joinly-mcp-auth-boundary-cve-2026-142487.html"
+        ],
+        [
+          "PraisonAI 公告与修复版本",
+          "news-praisonai-secure-defaults-cve-2026-145055.html"
+        ],
+        [
+          "MCP 参考服务器发布与组件版本",
+          "news-mcp-reference-servers-v270-security-rollup-2026-12.html"
+        ],
+        [
+          "MIOU 供应链事件证据",
+          "news-miou-malicious-mcp-repository-supply-chain-2026-11.html"
+        ],
+        [
+          "中国认证中心启动智能体及搭载 AI 能力的 IT 产品认证",
+          "news-ccrc-agent-product-certification-2026-12.html"
+        ],
+        [
+          "SafeDep 披露仿冒模型供应商投递窃密程序",
+          "news-safedep-fake-model-provider-stealc-2026-12.html"
+        ],
+        [
+          "Obot MCP 凭据暴露获 CVE 编号，修复版本为 0.28.2（补录）",
+          "news-obot-mcp-credential-boundary-cve-2026-145652.html"
+        ]
       ]
     }
   ],

@@ -62,4 +62,4 @@ Reco · 核实于 2026-11-03
 
 ## 延伸阅读
 
-- [影子 AI 综合专题](../../../web/shadow-ai.html#reco)
+- [影子 AI 综合专题](../../../web/topic-shadow-agent.html#reco)

@@ -86,6 +86,23 @@
     ]
   },
   {
+    "title": "Agent 沙箱安全：选型与验收参考",
+    "kind": "研究笔记",
+    "section": "技术文档",
+    "language": "中文",
+    "url": "reading/4228cdd54412.html",
+    "status": "中文解读",
+    "path": "资料库/Agent沙箱/Agent 沙箱安全：选型与验收参考.md",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
     "title": "Armadin 产品研究与视频资料",
     "kind": "研究笔记",
     "section": "技术文档",
@@ -435,23 +452,6 @@
     ]
   },
   {
-    "title": "影子 AI 专题",
-    "kind": "研究笔记",
-    "section": "技术文档",
-    "language": "中文",
-    "url": "reading/4a0b6268feb7.html",
-    "status": "中文解读",
-    "path": "资料库/影子AI/影子AI专题研究.md",
-    "pages": [
-      "topic-shadow-agent.html"
-    ],
-    "news_ids": [],
-    "companies": [],
-    "topics": [
-      "shadow-ai"
-    ]
-  },
-  {
     "title": "Cisco拟引入Claude Mythos：红队能力加强，同时强调授权目标与操作归属",
     "kind": "研究笔记",
     "section": "技术文档",
@@ -613,26 +613,6 @@
     "news_ids": [],
     "companies": [],
     "topics": []
-  },
-  {
-    "title": "Akto：影子 AI 发现、连接器与运行时边界",
-    "kind": "研究笔记",
-    "section": "技术文档",
-    "language": "中文",
-    "url": "reading/615162144610.html",
-    "status": "中文解读",
-    "path": "资料库/行业分析/详细解读/akto-shadow-ai.md",
-    "pages": [
-      "akto.html",
-      "topic-shadow-agent.html"
-    ],
-    "news_ids": [],
-    "companies": [
-      "akto"
-    ],
-    "topics": [
-      "shadow-ai"
-    ]
   },
   {
     "title": "ARISE：智能体运行时身份安全执行",
@@ -846,23 +826,6 @@
     "topics": []
   },
   {
-    "title": "Reco：CISO 影子 AI 安全指南",
-    "kind": "研究笔记",
-    "section": "技术文档",
-    "language": "中文",
-    "url": "reading/8089aae8b0a7.html",
-    "status": "中文解读",
-    "path": "资料库/行业分析/详细解读/reco-shadow-ai.md",
-    "pages": [
-      "topic-shadow-agent.html"
-    ],
-    "news_ids": [],
-    "companies": [],
-    "topics": [
-      "shadow-ai"
-    ]
-  },
-  {
     "title": "2026 SACR AI SOC 报告",
     "kind": "研究笔记",
     "section": "技术文档",
@@ -877,23 +840,6 @@
     "companies": [],
     "topics": [
       "adaptive-operations"
-    ]
-  },
-  {
-    "title": "影子 AI：从发现到数据与行动治理",
-    "kind": "研究笔记",
-    "section": "技术文档",
-    "language": "中文",
-    "url": "reading/f7e7b2332ed0.html",
-    "status": "中文解读",
-    "path": "资料库/行业分析/详细解读/shadow-ai.md",
-    "pages": [
-      "topic-shadow-agent.html"
-    ],
-    "news_ids": [],
-    "companies": [],
-    "topics": [
-      "shadow-ai"
     ]
   },
   {
@@ -931,26 +877,6 @@
     "topics": []
   },
   {
-    "title": "Zenity：恶意 MCP、会话外传与记忆投毒",
-    "kind": "研究笔记",
-    "section": "技术文档",
-    "language": "中文",
-    "url": "reading/e6f9502d221f.html",
-    "status": "中文解读",
-    "path": "资料库/行业分析/详细解读/zenity-mcp-case.md",
-    "pages": [
-      "topic-shadow-agent.html",
-      "zenity.html"
-    ],
-    "news_ids": [],
-    "companies": [
-      "zenity"
-    ],
-    "topics": [
-      "shadow-ai"
-    ]
-  },
-  {
     "title": "行业分析详细阅读目录",
     "kind": "研究笔记",
     "section": "技术文档",
@@ -985,33 +911,6 @@
     ]
   },
   {
-    "title": "影子 AI：从发现到数据与行动治理",
-    "kind": "研究报告",
-    "section": "技术文档",
-    "language": "原文",
-    "url": "https://www.reco.ai/ciso-guide-to-shadow-ai",
-    "reading": "shadow-ai.html",
-    "status": "12 章专题 · Reco 全文与官方文档已核对",
-    "path": "本项目 / Reco / Akto / Zenity / Cyera · 核实于 2026-11-03",
-    "pages": [
-      "akto.html",
-      "cyera.html",
-      "topic-data-security.html",
-      "topic-shadow-agent.html",
-      "zenity.html"
-    ],
-    "news_ids": [],
-    "companies": [
-      "cyera",
-      "akto",
-      "zenity"
-    ],
-    "topics": [
-      "data-security",
-      "shadow-ai"
-    ]
-  },
-  {
     "title": "Reco：CISO 影子 AI 安全指南",
     "kind": "研究报告",
     "section": "技术文档",
@@ -1024,6 +923,7 @@
       "topic-shadow-agent.html"
     ],
     "news_ids": [],
+    "local": "../资料库/影子AI/原始资料/Reco-CISO-Guide-to-Shadow-AI.pdf",
     "companies": [],
     "topics": [
       "shadow-ai"
@@ -1595,20 +1495,4212 @@
     ]
   },
   {
-    "title": "Reco-CISO-Guide-to-Shadow-AI",
-    "kind": "原始PDF",
-    "section": "技术文档",
+    "title": "中国网络安全审查认证和市场监管大数据中心认证通知",
+    "kind": "认证通知",
+    "section": "行业标准",
     "language": "原文",
-    "url": "../资料库/影子AI/原始资料/Reco-CISO-Guide-to-Shadow-AI.pdf",
-    "status": "本地原文",
-    "path": "资料库/影子AI/原始资料/Reco-CISO-Guide-to-Shadow-AI.pdf",
+    "url": "https://isccc.gov.cn/xxgk1/zxgg/202612/t20261207_12095.htm",
+    "reading": "news-ccrc-agent-product-certification-2026-12.html",
+    "status": "中心原文 · 12 月 4 日签署、12 月 7 日发布",
+    "path": "2026-12-07",
     "pages": [
-      "topic-shadow-agent.html"
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
     ],
-    "news_ids": [],
+    "news_ids": [
+      "ccrc-agent-product-certification-2026-12"
+    ],
     "companies": [],
     "topics": [
+      "intent-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "日本数字厅第二次 AI・数字改革推进会议",
+    "kind": "政策文件索引",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://www.digital.go.jp/councils/ai_digital",
+    "reading": "news-japan-digital-agency-ai-risk-interim-2026-12.html",
+    "status": "日本数字厅原文 · 会议决定",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "japan-digital-agency-ai-risk-interim-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "日本 AI・数字改革中间整理",
+    "kind": "政策阶段文件",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/1ad561b4/20261207_meeting_ai-digital_decision-doc_01.pdf",
+    "reading": "news-japan-digital-agency-ai-risk-interim-2026-12.html",
+    "status": "日文原文 · 核对安全制度相关章节",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "japan-digital-agency-ai-risk-interim-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Token Security Agent Registration 与 Access Reviews 公告",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.token.security/blog/agent-registration-access-review-launch-governance",
+    "reading": "news-token-security-agent-registration-access-reviews-2026-12.html",
+    "status": "厂商原文 · 12 月 7 日",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "token-security-agent-registration-access-reviews-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Cognition 发布 Devin Red Teaming",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://devin.ai/blog/red-teaming",
+    "reading": "news-cognition-devin-red-teaming-launch-2026-12.html",
+    "status": "厂商原文 · 宣布正式可用",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "cognition-devin-red-teaming-launch-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "QIZ Security A 轮公司公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://qizsecurity.com/blog/qiz-series-a-team8/",
+    "reading": "news-qiz-security-team8-series-a-2026-12.html",
+    "status": "公司原文 · 轮次、领投、累计金额",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "qiz-security-team8-series-a-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "Bessemer 原始种子轮投资说明",
+    "kind": "投资方公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://staging.bvp.com/news/backing-qiz-security-cryptographic-posture-management-for-the-post-quantum-era",
+    "reading": "news-qiz-security-team8-series-a-2026-12.html",
+    "status": "投资方原文 · 2026 年 7 月种子轮",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "qiz-security-team8-series-a-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "TechCrunch 对 QIZ A 轮单轮金额的报道",
+    "kind": "融资交叉核对",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "reading": "news-qiz-security-team8-series-a-2026-12.html",
+    "status": "媒体辅助 · 单轮金额",
+    "path": "2026-12-07",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "qiz-security-team8-series-a-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "SafeDep 仿冒模型接口的供应链调查",
+    "kind": "事件研究",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+    "reading": "news-safedep-fake-model-provider-stealc-2026-12.html",
+    "status": "研究方原文 · 12 月 6 日",
+    "path": "2026-12-06",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "safedep-fake-model-provider-stealc-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Interac 官方事件说明与影响范围",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+    "reading": "news-interac-ai-assisted-admin-reporting-incident-2026-11.html",
+    "status": "受影响方原文 · 12 月 5 日",
+    "path": "2026-12-05",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "interac-ai-assisted-admin-reporting-incident-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "MCP 参考服务器 v2.7.0 发布说明",
+    "kind": "开源安全发布",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+    "reading": "news-mcp-reference-servers-v270-security-rollup-2026-12.html",
+    "status": "维护者原文 · 2026-12-05",
+    "path": "2026-12-05",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mcp-reference-servers-v270-security-rollup-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Pipedream 事件时间线、调查及处置",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+    "reading": "news-pipedream-perplexity-connector-key-compromise-2026-12.html",
+    "status": "厂商原文 · 12 月 7 日 18:20 UTC",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "pipedream-perplexity-connector-key-compromise-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Perplexity Computer 第三方连接器通告",
+    "kind": "下游通知",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "reading": "news-pipedream-perplexity-connector-key-compromise-2026-12.html",
+    "status": "下游厂商原文 · 连接器暂停与受影响客户通知",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "pipedream-perplexity-connector-key-compromise-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Perplexity Slack 集成与 API 密钥影响",
+    "kind": "下游通知",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF",
+    "reading": "news-pipedream-perplexity-connector-key-compromise-2026-12.html",
+    "status": "下游厂商原文 · 特定 Slack API 密钥被访问",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "pipedream-perplexity-connector-key-compromise-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CIGI 研究简报第 248 号和附件入口",
+    "kind": "政策研究",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cigionline.org/publications/rogue-agents-how-canada-can-hold-developers-liable-for-autonomous-hacking/",
+    "reading": "news-cigi-rogue-agent-liability-policy-brief-2026-12.html",
+    "status": "研究机构原文 · 作者建议",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "cigi-rogue-agent-liability-policy-brief-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Rogue Agents · 研究简报 PDF",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cigionline.org/static/documents/Policy_Brief_no.248_Robert_Diab.pdf",
+    "reading": "news-cigi-rogue-agent-liability-policy-brief-2026-12.html",
+    "status": "英文原文 · 使用了摘要、建议和事件附录",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "cigi-rogue-agent-liability-policy-brief-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "CNCERT 银狐“灰鹦（G04）”团伙攻击态势分析",
+    "kind": "原始事件报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+    "reading": "news-cncert-silverfox-g04-ai-lures-2026-12.html",
+    "status": "CNCERT 原文 · 安恒协助分析",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-ai-silverfox.html"
+    ],
+    "news_ids": [
+      "cncert-silverfox-g04-ai-lures-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "ai-silverfox"
+    ]
+  },
+  {
+    "title": "Ditchley 发布《邓弗里斯宫 AI 原则》",
+    "kind": "治理倡议",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+    "reading": "news-ditchley-dumfries-house-ai-principles-2026-12.html",
+    "status": "发布方原文 · 自愿原则",
+    "path": "2026-12-04",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "ditchley-dumfries-house-ai-principles-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Cato AI Labs ReLeak 研究与修复时间线",
+    "kind": "技术研究",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+    "reading": "news-cato-releak-microsoft-365-copilot-research-2026-12.html",
+    "status": "研究方原文 · 2026-12-03",
+    "path": "2026-12-03",
+    "pages": [
+      "defender.html",
+      "topic-agent-red-team.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "cato-releak-microsoft-365-copilot-research-2026-12"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "CYREBRO AI 战略投资和渠道调整公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cyrebro.io/news/agentic-soc-os",
+    "reading": "news-cyrebro-ai-strategic-investment-agentic-soc-2026-12.html",
+    "status": "公司原文 · 战略投资",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "cyrebro-ai-strategic-investment-agentic-soc-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "CYREBRO AI 平台公开说明",
+    "kind": "产品文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cyrebro.io/",
+    "reading": "news-cyrebro-ai-strategic-investment-agentic-soc-2026-12.html",
+    "status": "公司自述 · 运营流程",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "cyrebro-ai-strategic-investment-agentic-soc-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "F5 拟收购 Zenity 公告",
+    "kind": "并购公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+    "reading": "news-f5-zenity-definitive-agreement-2026-12.html",
+    "status": "买方原文 · 2026-12-03",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html",
+      "zenity.html"
+    ],
+    "news_ids": [
+      "f5-zenity-definitive-agreement-2026-12"
+    ],
+    "companies": [
+      "zenity"
+    ],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "F5 向 SEC 提交的 8-K",
+    "kind": "监管申报",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
+    "reading": "news-f5-zenity-definitive-agreement-2026-12.html",
+    "status": "原始申报 · 股份购买协议",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html",
+      "zenity.html"
+    ],
+    "news_ids": [
+      "f5-zenity-definitive-agreement-2026-12"
+    ],
+    "companies": [
+      "zenity"
+    ],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Zenity 创始人披露收购安排",
+    "kind": "公司公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://zenity.io/blog/zenity-joins-f5-securing-ai-everywhere",
+    "reading": "news-f5-zenity-definitive-agreement-2026-12.html",
+    "status": "标的方原文 · 2026-12-04",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html",
+      "zenity.html"
+    ],
+    "news_ids": [
+      "f5-zenity-definitive-agreement-2026-12"
+    ],
+    "companies": [
+      "zenity"
+    ],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Zenity 公司公告：纽约商业运营与特拉维夫研发",
+    "kind": "公司公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://zenity.io/press-release/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
+    "reading": "news-f5-zenity-definitive-agreement-2026-12.html",
+    "status": "公司原文 · 地域属性依据",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html",
+      "zenity.html"
+    ],
+    "news_ids": [
+      "f5-zenity-definitive-agreement-2026-12",
+      "zenity-for-sandboxes-announcement",
+      "zenity-microsoft-ecosystem-coverage-2026"
+    ],
+    "companies": [
+      "zenity"
+    ],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Method Security B 轮官方公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.method.security/blog/series-b",
+    "reading": "news-method-security-series-b-2026-12.html",
+    "status": "官方原文",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "method-security-series-b-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Method Security 早期融资与美国团队说明",
+    "kind": "公司公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.prnewswire.com/news-releases/method-security-raises-26-million-to-build-autonomous-systems-for-american-cyber-resilience-302620469.html",
+    "reading": "news-method-security-series-b-2026-12.html",
+    "status": "公司供稿原文 · 2025 年历史资料",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "method-security-series-b-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "a16z 的 Method Security 公司档案",
+    "kind": "投资方档案",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://jobs.a16z.com/company/method-security",
+    "reading": "news-method-security-series-b-2026-12.html",
+    "status": "既有投资方原文 · 纽约及华盛顿特区",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "method-security-series-b-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Microsoft Entra 12 月能力汇总",
+    "kind": "产品月度公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+    "reading": "news-microsoft-entra-december-agent-access-controls-2026.html",
+    "status": "微软原文 · 2026-12-03",
+    "path": "2026-12-03",
+    "pages": [
+      "defender.html",
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "microsoft-entra-december-agent-access-controls-2026"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Global Secure Access 的 MCP 防火墙配置与许可",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall",
+    "reading": "news-microsoft-entra-december-agent-access-controls-2026.html",
+    "status": "Microsoft Learn · 预览",
+    "path": "2026-12-03",
+    "pages": [
+      "defender.html",
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "microsoft-entra-december-agent-access-controls-2026"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Defender for Endpoint AI Agent 支持矩阵",
+    "kind": "产品支持矩阵",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+    "reading": "news-microsoft-entra-december-agent-access-controls-2026.html",
+    "status": "Microsoft Learn · 按平台与能力拆分",
+    "path": "2026-12-03",
+    "pages": [
+      "defender.html",
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-agent-security.html",
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "defender-copilot-studio-preview-onboarding-2026",
+      "defender-preview-tool-response-limit",
+      "defender-runtime-ga-documentation-gap",
+      "defender-xdr-trusted-identity-copilot-cli-preview",
+      "microsoft-entra-december-agent-access-controls-2026",
+      "microsoft-november-mxc"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "adaptive-operations",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Defender XDR 的 Agent 实时保护与接入安排",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+    "reading": "news-microsoft-entra-december-agent-access-controls-2026.html",
+    "status": "Microsoft Learn · Copilot Studio 接入",
+    "path": "2026-12-03",
+    "pages": [
+      "defender.html",
+      "topic-data-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "defender-copilot-studio-preview-onboarding-2026",
+      "microsoft-entra-december-agent-access-controls-2026"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Aikido 创始人融资公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aikido.dev/blog/funding-series-c",
+    "reading": "news-aikido-security-series-c-2026-12.html",
+    "status": "Aikido 原文 · C 轮融资",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "aikido-security-series-c-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Aikido 公司新闻稿及投资方 · Aikido Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html",
+    "reading": "news-aikido-security-series-c-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "aikido-security-series-c-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Aikido 比利时根特欧洲总部 · Aikido Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aikido.dev/company/europe-office",
+    "reading": "news-aikido-security-series-c-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "aikido-security-series-c-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Aikido 旧金山办公室与美国业务 · Aikido Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aikido.dev/company/san-francisco-office",
+    "reading": "news-aikido-security-series-c-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-03",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "aikido-security-series-c-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "SAFE AI Act 讨论稿发布公告",
+    "kind": "立法讨论稿",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+    "reading": "news-us-safe-ai-act-discussion-draft-2026-12.html",
+    "status": "众议员办公室原文 · 讨论阶段",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "us-safe-ai-act-discussion-draft-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "SAFE AI Act 提案概要",
+    "kind": "提案概要",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://beyer.house.gov/uploadedfiles/safe_ai_act_outline.pdf",
+    "reading": "news-us-safe-ai-act-discussion-draft-2026-12.html",
+    "status": "提案方原文 · 历史概要",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "us-safe-ai-act-discussion-draft-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Perplexity 自主 Agent 攻击调查与防御报告",
+    "kind": "事件报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+    "reading": "news-perplexity-cairn-bedrock-credential-probing-2026-11.html",
+    "status": "受攻击方原文 · 事件与防御复盘",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "perplexity-cairn-bedrock-credential-probing-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Perplexity 官方新闻索引（确认公告日期） · Perplexity",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog",
+    "reading": "news-perplexity-cairn-bedrock-credential-probing-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "perplexity-cairn-bedrock-credential-probing-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "AWS 安全公告 2026-207：Strands Box on macOS",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/security/security-bulletins/2026-207-aws/",
+    "reading": "news-aws-strands-box-macos-containment-cve-2026-141517.html",
+    "status": "AWS 官方通告 · 0.2.0 修复",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "aws-strands-box-macos-containment-cve-2026-141517"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-141517 原始 CVE 条目 · AWS / Strands Box",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141517.json",
+    "reading": "news-aws-strands-box-macos-containment-cve-2026-141517.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "aws-strands-box-macos-containment-cve-2026-141517"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-142487 原始 CVE 条目",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142487.json",
+    "reading": "news-joinly-mcp-auth-boundary-cve-2026-142487.html",
+    "status": "CVE Program 原始记录 · 含上游版本",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "joinly-mcp-auth-boundary-cve-2026-142487"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Joinly v0.5.4 官方版本说明 · Joinly",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/joinly-ai/joinly/releases/tag/v0.5.4",
+    "reading": "news-joinly-mcp-auth-boundary-cve-2026-142487.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "joinly-mcp-auth-boundary-cve-2026-142487"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Docker MCP Gateway 签名验证安全公告",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-6m8f-w97w-99h7",
+    "reading": "news-docker-mcp-gateway-advisories-cve-2026-76094.html",
+    "status": "Docker 上游原文 · 0.43.1 修复",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-mcp-gateway-advisories-cve-2026-76094"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-76094 镜像签名记录 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76094.json",
+    "reading": "news-docker-mcp-gateway-advisories-cve-2026-76094.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-mcp-gateway-advisories-cve-2026-76094"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-76093 出站请求记录 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76093.json",
+    "reading": "news-docker-mcp-gateway-advisories-cve-2026-76094.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-mcp-gateway-advisories-cve-2026-76094"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-76099 宿主挂载授权记录 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76099.json",
+    "reading": "news-docker-mcp-gateway-advisories-cve-2026-76094.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-mcp-gateway-advisories-cve-2026-76094"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Docker MCP Gateway v0.43.1 发布说明 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/docker/mcp-gateway/releases/tag/v0.43.1",
+    "reading": "news-docker-mcp-gateway-advisories-cve-2026-76094.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-mcp-gateway-advisories-cve-2026-76094"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "香港立法会书面答复：提升数码竞争力及人工智能管治",
+    "kind": "政府文件",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200312.htm",
+    "reading": "news-hong-kong-agent-risk-governance-legco-2026-12.html",
+    "status": "港府中文原文 · 12 月 2 日书面答复",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "hong-kong-agent-risk-governance-legco-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security"
+    ]
+  },
+  {
+    "title": "香港律政司司长在 AI 国际合作与治理论坛上的讲话 · 香港特区政府",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200321.htm",
+    "reading": "news-hong-kong-agent-risk-governance-legco-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "hong-kong-agent-risk-governance-legco-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security"
+    ]
+  },
+  {
+    "title": "香港 2026 年施政报告 AI Agent 管理安排 · 香港特区政府",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600242p.htm",
+    "reading": "news-hong-kong-agent-risk-governance-legco-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-02",
+    "pages": [
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "hong-kong-agent-risk-governance-legco-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security"
+    ]
+  },
+  {
+    "title": "开发者在 V2EX 的原始报告",
+    "kind": "事件原始报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://v2ex.com/t/1261106",
+    "reading": "news-alibaba-cloud-cli-risk-control-agent-prompt-2026-12.html",
+    "status": "当事人陈述 · 2026-12-01",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "alibaba-cloud-cli-risk-control-agent-prompt-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "IT之家引述阿里云客户服务中心回应",
+    "kind": "厂商回应转引",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.ithome.com/1/036/002.htm",
+    "reading": "news-alibaba-cloud-cli-risk-control-agent-prompt-2026-12.html",
+    "status": "媒体转引厂商回应 · 2026-12-02",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "alibaba-cloud-cli-risk-control-agent-prompt-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS Continuum for agents 受限预览公告",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+    "reading": "news-aws-continuum-agent-inventory-previews-2026-12.html",
+    "status": "AWS 原文 · 受限预览",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "aws-continuum-agent-inventory-previews-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "adaptive-operations",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS Continuum 能力与上线状态",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/continuum/features/",
+    "reading": "news-aws-continuum-agent-inventory-previews-2026-12.html",
+    "status": "AWS 原文 · 分组件状态",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "aws-continuum-agent-inventory-previews-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "adaptive-operations",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS re:Invent 安全公告及 Continuum 状态 · Amazon Web Services",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+    "reading": "news-aws-continuum-agent-inventory-previews-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "aws-continuum-agent-inventory-previews-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "adaptive-operations",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "英国 AISI 研究报告索引与摘要",
+    "kind": "评估报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+    "reading": "news-uk-aisi-zero-energy-2026-12.html",
+    "status": "英国 AISI 原文 · 研究索引与摘要",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "uk-aisi-zero-energy-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "英国 AISI Zero Energy 评估结果与测试边界 · 英国 AI Security Institute / NCSC",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "reading": "news-uk-aisi-zero-energy-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "uk-aisi-zero-energy-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "英国 NCSC 对 AISI 结果的防御分析 · 英国 AI Security Institute / NCSC",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+    "reading": "news-uk-aisi-zero-energy-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "uk-aisi-zero-energy-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Mint Security 创始人公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.mint.security/blog/introducing-mint-security",
+    "reading": "news-mint-security-series-a-agent-runtime-2026-12.html",
+    "status": "Mint 原文 · 累计融资及产品介绍",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mint-security-series-a-agent-runtime-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Dell Technologies Capital 对 Mint A 轮的投资公告 · Mint Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.delltechnologiescapital.com/resources/dtc-leads-mint-security-series-a",
+    "reading": "news-mint-security-series-a-agent-runtime-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mint-security-series-a-agent-runtime-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Accel 对 Mint A 轮的投资公告 · Mint Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.accel.com/news/securing-software-that-makes-its-own-choices-mint-security-s-series-a",
+    "reading": "news-mint-security-series-a-agent-runtime-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mint-security-series-a-agent-runtime-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Microsoft Security Research 关于 Linux 入侵的调查",
+    "kind": "事件研究",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "reading": "news-microsoft-cyberstrikeai-isp-linux-investigation-2026-12.html",
+    "status": "微软原始调查 · 含取证边界与防护说明",
+    "path": "2026-12-01",
+    "pages": [
+      "defender.html",
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "microsoft-cyberstrikeai-isp-linux-investigation-2026-12"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Docker Sandboxes 0.55.0 安全修复公告",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.docker.com/security/security-announcements/#docker-sandboxes-0550-security-update-cve-2026-136998",
+    "reading": "news-docker-sandboxes-credential-boundary-cve-2026-136998.html",
+    "status": "Docker 原文 · 0.55.0 已修复",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-sandboxes-credential-boundary-cve-2026-136998"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Docker CNA 原始 CVE 记录 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136998.json",
+    "reading": "news-docker-sandboxes-credential-boundary-cve-2026-136998.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-sandboxes-credential-boundary-cve-2026-136998"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Docker Sandboxes 0.55.0 发布说明 · Docker",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/docker/sbx-releases/releases/tag/v0.55.0",
+    "reading": "news-docker-sandboxes-credential-boundary-cve-2026-136998.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "docker-sandboxes-credential-boundary-cve-2026-136998"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS IAM Agent 身份用户指南",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html",
+    "reading": "news-aws-iam-agent-workload-identity-preview-2026-12.html",
+    "status": "AWS 原文 · Agent 与工作负载身份预览",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-iam-agent-workload-identity-preview-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS IAM Credential Broker 预览文档",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/credential-broker.html",
+    "reading": "news-aws-iam-agent-workload-identity-preview-2026-12.html",
+    "status": "AWS 原文 · 外部凭据代理预览",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-iam-agent-workload-identity-preview-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS IAM Agent 与工作负载身份预览公告 · Amazon Web Services",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+    "reading": "news-aws-iam-agent-workload-identity-preview-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-iam-agent-workload-identity-preview-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AgentCore 第三方护栏执行与数据说明",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+    "reading": "news-aws-agentcore-third-party-guardrails-ga-2026-12.html",
+    "status": "AWS 原文 · 第三方检测、拒绝行为与数据边界",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-agentcore-third-party-guardrails-ga-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "AWS AgentCore 第三方护栏正式发布公告 · Amazon Web Services / CrowdStrike",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+    "reading": "news-aws-agentcore-third-party-guardrails-ga-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-agentcore-third-party-guardrails-ga-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CrowdStrike Falcon Guardian 两条 AgentCore 集成路径 · Amazon Web Services / CrowdStrike",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+    "reading": "news-aws-agentcore-third-party-guardrails-ga-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-agentcore-third-party-guardrails-ga-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "AWS Greenlight for Agents 指南",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html",
+    "reading": "news-aws-greenlight-agent-policy-preview-2026-12.html",
+    "status": "AWS 原文 · 预览配置与审批流程",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-greenlight-agent-policy-preview-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS Greenlight 预览公告 · Amazon Web Services",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+    "reading": "news-aws-greenlight-agent-policy-preview-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-12-01",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "aws-greenlight-agent-policy-preview-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "SOCRadar 对支付处理链事件的调查",
+    "kind": "事件调查报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+    "reading": "news-socradar-payment-processors-agent-card-exposure-2026-11.html",
+    "status": "研究方报告 · 11 月 30 日发布、12 月 4 日更新",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "socradar-payment-processors-agent-card-exposure-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Hardshell 种子轮新闻稿",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+    "reading": "news-hardshell-ai-data-security-seed-2026-11.html",
+    "status": "Hardshell 原文 · 种子轮",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "hardshell-ai-data-security-seed-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "Hardshell 产品概览 · Hardshell",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://hardshell.ai/",
+    "reading": "news-hardshell-ai-data-security-seed-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "hardshell-ai-data-security-seed-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "Rival Security 创始人融资与产品公告",
+    "kind": "融资公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://rival.security/blog/rival-is-coming-out-of-stealth",
+    "reading": "news-rival-security-seed-agent-harness-2026-11.html",
+    "status": "公司原文 · 种子融资及产品说明",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "rival-security-seed-agent-harness-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Rival Security 公司新闻稿（EZ Newswire） · Rival Security",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://fortune.com/press-releases/rival-security-pay-per-success-cybersecurity-agent-harness-2026-11-30/",
+    "reading": "news-rival-security-seed-agent-harness-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "rival-security-seed-agent-harness-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "HiddenLayer 企业 Agent 安全平台公告",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.hiddenlayer.com/newsroom",
+    "reading": "news-hiddenlayer-skills-governance-runtime-2026-11.html",
+    "status": "厂商原文 · 已公告，分项可用性待核实",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "hiddenlayer-skills-governance-runtime-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Ten Eleven Ventures 的 HiddenLayer 档案 · HiddenLayer",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.1011vc.com/portfolio/hiddenlayer",
+    "reading": "news-hiddenlayer-skills-governance-runtime-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "hiddenlayer-skills-governance-runtime-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "加拿大政府首席信息官办公室原始声明",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+    "reading": "news-canada-government-unauthorized-activity-ai-under-investigation.html",
+    "status": "政府原文 · 事件调查中，AI 参与待核实",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "canada-government-unauthorized-activity-ai-under-investigation"
+    ],
+    "companies": [],
+    "topics": []
+  },
+  {
+    "title": "加拿大全球事务部 NEXCOL 事件声明",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+    "reading": "news-canada-government-unauthorized-activity-ai-under-investigation.html",
+    "status": "政府原文 · NEXCOL 影响及响应",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "canada-government-unauthorized-activity-ai-under-investigation"
+    ],
+    "companies": [],
+    "topics": []
+  },
+  {
+    "title": "CIRG 对 Anthropic 格密码学发现的初步评估",
+    "kind": "研究评估",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://cirg.org/statements/1/",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "独立专家组原文 · 初步评估",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "美国国家网络总监办公室密码安全声明",
+    "kind": "政府声明",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "白宫国家网络总监办公室原文 · 2026-12-02",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "八家科技企业后量子迁移联合声明",
+    "kind": "企业联合声明",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "八家企业原文 · 2026-12-02",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "NSA 针对美国国家安全系统的迁移建议",
+    "kind": "政府公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "NSA 原文 · 国家安全系统",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Cloudflare 后量子迁移计划提前至 2027 年",
+    "kind": "迁移路线图",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://blog.cloudflare.com/project-quantum-leap",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "企业原文 · 2026-12-03",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "英国 NCSC 对近期后量子密码学研究的评估",
+    "kind": "政府声明",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "NCSC 原文 · 2026-12-01",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "OpenAI 与 Anthropic 12 月 5 日密码学联合说明",
+    "kind": "企业联合声明",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "企业联合原文 · 12 月 5 日",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Anthropic 同步发布的联合说明",
+    "kind": "企业联合声明",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "reading": "news-cirg-anthropic-lattice-pqc-assessment.html",
+    "status": "同一声明的 Anthropic 原文",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cirg-anthropic-lattice-pqc-assessment"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Dario Amodei 原文：We Must Pace the Frontier, Part 2",
+    "kind": "治理研究",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "reading": "news-anthropic-frontier-pretraining-safety-gates-2026-11.html",
+    "status": "企业负责人原文 · 自愿措施与立法建议",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "anthropic-frontier-pretraining-safety-gates-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "美联社 11 月 30 日报道，核对公开日期 · Anthropic",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+    "reading": "news-anthropic-frontier-pretraining-safety-gates-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "anthropic-frontier-pretraining-safety-gates-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "英国 AI Security Institute 致首相信函",
+    "kind": "政府研究信函",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+    "reading": "news-uk-manchester-compact-aisi-2026-11.html",
+    "status": "英国 AISI 原文 · 信函署期 2026-11-29",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "uk-manchester-compact-aisi-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "英国政府 12 月 3 日致议会委员会函",
+    "kind": "政府函件",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://committees.parliament.uk/publications/56177/standard/pdf/",
+    "reading": "news-uk-manchester-compact-aisi-2026-11.html",
+    "status": "英国议会归档政府原函 · 2026-12-03",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "uk-manchester-compact-aisi-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "英国首相办公室关于 G20 AI 安全议程的公告 · 英国首相办公室 / AI Security Institute",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "reading": "news-uk-manchester-compact-aisi-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-30",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "uk-manchester-compact-aisi-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "NVIDIA 出口合规项目公告",
+    "kind": "企业合规公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "reading": "news-nvidia-fleet-intelligence-export-compliance-2026-11.html",
+    "status": "厂商原文 · 计划范围",
+    "path": "2026-11-30",
+    "pages": [],
+    "news_ids": [
+      "nvidia-fleet-intelligence-export-compliance-2026-11"
+    ],
+    "companies": [],
+    "topics": []
+  },
+  {
+    "title": "AutoCua 0.2.0 远程配对修复说明",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/ComputerUseAgent/AutoCua/releases/tag/v0.2.0",
+    "reading": "news-autocua-telegram-owner-auth-cve-2026-138286.html",
+    "status": "项目维护方原文 · 公开发布说明",
+    "path": "2026-11-29",
+    "pages": [
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "autocua-telegram-owner-auth-cve-2026-138286"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CVE Program 原始记录 · AutoCua（ComputerUseAgent）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138286.json",
+    "reading": "news-autocua-telegram-owner-auth-cve-2026-138286.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-29",
+    "pages": [
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "autocua-telegram-owner-auth-cve-2026-138286"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "OpenHands 软件 Agent SDK 确认控制安全公告",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138167.json",
+    "reading": "news-openhands-sdk-confirmation-fails-open-cve-2026-138167.html",
+    "status": "CVE Program 原始记录",
+    "path": "2026-11-29",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "openhands-sdk-confirmation-fails-open-cve-2026-138167"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "OpenHands 修复记录 · OpenHands",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/6435",
+    "reading": "news-openhands-sdk-confirmation-fails-open-cve-2026-138167.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-29",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "openhands-sdk-confirmation-fails-open-cve-2026-138167"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AMD GAIA v0.27.0 开源发行说明",
+    "kind": "开源项目",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/amd/gaia/releases/tag/v0.27.0",
+    "reading": "news-amd-gaia-027-local-agent-credential-vault-2026.html",
+    "status": "官方原文 · 凭据库与 Beta 运行时",
+    "path": "2026-11-29",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "amd-gaia-027-local-agent-credential-vault-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "WhoDB MCP 只读和确认控制安全公告",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/clidey/whodb/security/advisories/GHSA-6mr5-wx6p-65fg",
+    "reading": "news-whodb-mcp-read-only-cve-2026-138032.html",
+    "status": "维护方原文 · 版本与处置信息",
+    "path": "2026-11-27",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "whodb-mcp-read-only-cve-2026-138032"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CVE Program 原始记录 · WhoDB（Clidey）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138032.json",
+    "reading": "news-whodb-mcp-read-only-cve-2026-138032.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-27",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "whodb-mcp-read-only-cve-2026-138032"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "DB-GPT Agent 数据服务漏洞记录",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137681.json",
+    "reading": "news-db-gpt-data-authorization-cves-2026.html",
+    "status": "CVE Program 原始记录",
+    "path": "2026-11-27",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "db-gpt-data-authorization-cves-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CVE Program：CVE-2026-137682 · DB-GPT（Eosphoros AI）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137682.json",
+    "reading": "news-db-gpt-data-authorization-cves-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-27",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "db-gpt-data-authorization-cves-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "CVE Program：CVE-2026-137683 · DB-GPT（Eosphoros AI）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137683.json",
+    "reading": "news-db-gpt-data-authorization-cves-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-27",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "db-gpt-data-authorization-cves-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Apiiro 的 MIOU 原始调查",
+    "kind": "事件调查",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://apiiro.com/blog/malicious-mcp-servers-miou",
+    "reading": "news-miou-malicious-mcp-repository-supply-chain-2026-11.html",
+    "status": "研究方原文 · 2026-11-26",
+    "path": "2026-11-26",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "miou-malicious-mcp-repository-supply-chain-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "StepSecurity 的 MIOU 后续调查",
+    "kind": "事件续报",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+    "reading": "news-miou-malicious-mcp-repository-supply-chain-2026-11.html",
+    "status": "研究方原文 · 2026-12-04",
+    "path": "2026-11-26",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "miou-malicious-mcp-repository-supply-chain-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "国家数据局 AI 数据规则征求意见公告",
+    "kind": "政策征求意见",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b",
+    "reading": "news-nda-ai-data-rules-consultation-2026.html",
+    "status": "官方公告 · 征求意见至 12 月 6 日",
+    "path": "2026-11-26",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "nda-ai-data-rules-consultation-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "首都之窗转载的新华社概要 · 中国国家数据局",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.beijing.gov.cn/ywdt/zybwdt/202611/t20261127_4959038.html",
+    "reading": "news-nda-ai-data-rules-consultation-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-26",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "nda-ai-data-rules-consultation-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "AISI Agent 监测器评估敏感性研究",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators",
+    "reading": "news-uk-aisi-monitor-evaluation-sensitivity-2026.html",
+    "status": "官方摘要与预印本入口",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "uk-aisi-monitor-evaluation-sensitivity-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "arXiv 预印本与提交记录 · 英国 AI 安全研究所（AISI）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://arxiv.org/abs/2611.34934",
+    "reading": "news-uk-aisi-monitor-evaluation-sensitivity-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "uk-aisi-monitor-evaluation-sensitivity-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "澳大利亚 Digital Duty of Care 政府说明",
+    "kind": "政策文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care",
+    "reading": "news-australia-digital-duty-of-care-passage-2026.html",
+    "status": "官方说明 · 议会通过与生效条件",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "australia-digital-duty-of-care-passage-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security"
+    ]
+  },
+  {
+    "title": "澳大利亚参议院 11 月 25 日议事摘要 · 澳大利亚联邦议会",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://static.aph.gov.au/-/media/02_Parliamentary_Business/22_Chamber_Documents/221_Senate/The_Senate_Daily_Summary/2026/SDS_-_25_November_2026.pdf?hash=AFF2175DFC893BFDAAE0CB47119C29CD&rev=9d30931ddae94206879a1881e962472a",
+    "reading": "news-australia-digital-duty-of-care-passage-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "australia-digital-duty-of-care-passage-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security"
+    ]
+  },
+  {
+    "title": "GitLab MCP OAuth 安全修复公告",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/",
+    "reading": "news-gitlab-ee-mcp-oauth-patch-2026-135221.html",
+    "status": "厂商原文 · 受影响版本与修复版本",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "gitlab-ee-mcp-oauth-patch-2026-135221"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Pydantic 浏览器出站安全公告索引",
+    "kind": "漏洞通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://security.pydantic.dev/#advisories",
+    "reading": "news-pydantic-ai-harness-browser-egress-074-2026.html",
+    "status": "维护者原文 · CVE 与日期索引",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "pydantic-ai-harness-browser-egress-074-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Pydantic AI v2.74.0 发布说明与 Harness 修复条目 · Pydantic",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0",
+    "reading": "news-pydantic-ai-harness-browser-egress-074-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "pydantic-ai-harness-browser-egress-074-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Coforge Nuuron 服务扩展公告",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://news.coforge.com/newsroom/press-release/coforge-nuuron-expands-agentic-capabilities-to-accelerate-vulnerability-remediation-and-mitigate-cyber-risks-at-enterprise-scale",
+    "reading": "news-coforge-nuuron-agentic-remediation-2026.html",
+    "status": "厂商原文 · 人工治理检查点",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "coforge-nuuron-agentic-remediation-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Coforge 向印度国家证券交易所提交的公告 PDF · Coforge",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://nsearchives.nseindia.in/corporate/COFORGE_25112026134625_SignedIntimationofPressReleasellNovember252026.pdf",
+    "reading": "news-coforge-nuuron-agentic-remediation-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-25",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "coforge-nuuron-agentic-remediation-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Cloudera 主权数据与 AI 方案公告",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-24-cloudera-launches-digital-sovereignty-solution-that-gives-enterprises-control-of-data-and-ai-across-the-entire-lifecycle.html",
+    "reading": "news-cloudera-digital-sovereignty-ai-deployments-2026.html",
+    "status": "厂商原文 · 部署方案和合作范围",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cloudera-digital-sovereignty-ai-deployments-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Cloudera 产品页与伙伴托管说明 · Cloudera",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.cloudera.com/solutions/digital-sovereignty.html",
+    "reading": "news-cloudera-digital-sovereignty-ai-deployments-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "cloudera-digital-sovereignty-ai-deployments-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Anthropic Siren 沙箱行为评估",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://safeguards.anthropic.com/2026/siren/",
+    "reading": "news-anthropic-siren-sandbox-evaluation-2026.html",
+    "status": "研究者原文 · 受控实验与指标",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "anthropic-siren-sandbox-evaluation-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "瑞士 BACS：AI Agent 辅助攻击通告及防御建议",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+    "reading": "news-swiss-bacs-agent-assisted-compromises-2026.html",
+    "status": "政府机构原文 · 真实事件汇总",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "swiss-bacs-agent-assisted-compromises-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "瑞士 BACS 局长补充披露 AI Agent 攻击数量",
+    "kind": "事件后续",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz",
+    "reading": "news-swiss-bacs-agent-assisted-compromises-2026.html",
+    "status": "公共媒体原始采访 · 2026-11-26",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "swiss-bacs-agent-assisted-compromises-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "NIST SP 2400-801：AI 增益评估实践",
+    "kind": "标准草案",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-801.ipd.pdf",
+    "reading": "news-nist-sp-2400-801-uplift-draft-2026.html",
+    "status": "初次公开征求意见稿 · 非正式标准",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "nist-sp-2400-801-uplift-draft-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "NIST 公告与征求意见日期 · 美国 NIST CAISSI",
+    "kind": "标准来源",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+    "reading": "news-nist-sp-2400-801-uplift-draft-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "nist-sp-2400-801-uplift-draft-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "英国 NCSC：应对 Agent 辅助攻击",
+    "kind": "官方防御指南",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+    "reading": "news-uk-ncsc-agentic-cyber-defence-guidance-2026.html",
+    "status": "原始指引 · 基于跨行业观察",
+    "path": "2026-11-24",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "uk-ncsc-agentic-cyber-defence-guidance-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "CSIRT Italia AI Agent 入侵活动通告",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+    "reading": "news-csirt-italia-agent-campaigns-2026-11.html",
+    "status": "国家应急机构原文 · 地区 CSIRT 官方转载",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "csirt-italia-agent-campaigns-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Shirudo 开源项目",
+    "kind": "开源项目",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/shirudo-dev/shirudo",
+    "reading": "news-openai-cisco-shirudo-prerelease-2026.html",
+    "status": "项目原文 · 预发布",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "openai-cisco-shirudo-prerelease-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "OpenAI 发布说明 · OpenAI / Cisco",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://openai.com/index/introducing-shirudo/",
+    "reading": "news-openai-cisco-shirudo-prerelease-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "openai-cisco-shirudo-prerelease-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Cisco 联合公告 · OpenAI / Cisco",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure",
+    "reading": "news-openai-cisco-shirudo-prerelease-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html"
+    ],
+    "news_ids": [
+      "openai-cisco-shirudo-prerelease-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "联合原始公告 · CrowdStrike / Zscaler",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero",
+    "reading": "news-crowdstrike-zscaler-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "crowdstrike-zscaler-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "CrowdStrike 8-K · CrowdStrike / Zscaler",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://ir.crowdstrike.com/static-files/2a309849-5bb3-44f1-92e6-7f860162af0d",
+    "reading": "news-crowdstrike-zscaler-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "crowdstrike-zscaler-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "CrowdStrike 10-Q（协议签署日期） · CrowdStrike / Zscaler",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://ir.crowdstrike.com/static-files/150de1a0-f759-4b2b-8383-cc82d8b1c32f",
+    "reading": "news-crowdstrike-zscaler-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-financing.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "crowdstrike-zscaler-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Microsoft Learn 接入前置条件 · Microsoft Defender",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai",
+    "reading": "news-defender-copilot-studio-preview-onboarding-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "defender.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "defender-copilot-studio-preview-onboarding-2026"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Microsoft Learn Agent 365 许可变更 · Microsoft Defender",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/transition-agent-security-to-agent-365",
+    "reading": "news-defender-copilot-studio-preview-onboarding-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "defender.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "defender-copilot-studio-preview-onboarding-2026"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "全国网安标委 10 月月报：AI 安全预研进展",
+    "kind": "官方月报",
+    "section": "行业标准",
+    "language": "中文",
+    "url": "https://www.tc260.org.cn/tc260/xwdt1/202611/f0a7797e4e2944938b68f8082179b169.shtml",
+    "reading": "news-tc260-october-2026-agent-security-pwi.html",
+    "status": "原始月报 · PWI 与审查进展",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "tc260-october-2026-agent-security-pwi"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "TrustLogix 原始公告与 Microsoft 引述 · TrustLogix / Microsoft for Startups",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.trustlogix.ai/press-release/trustlogix-joins-microsoft-for-startups-pegasus-program",
+    "reading": "news-trustlogix-microsoft-pegasus-runtime-authorization-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "trustlogix-microsoft-pegasus-runtime-authorization-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "美国总部联系页 · TrustLogix / Microsoft for Startups",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.trustlogix.ai/contact",
+    "reading": "news-trustlogix-microsoft-pegasus-runtime-authorization-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-23",
+    "pages": [
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "trustlogix-microsoft-pegasus-runtime-authorization-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "OpenRouter：推理提供商数据处理与处置",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "原始公告 · 平台处置与持续核查",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "dragos-ai-inference-canary-study",
+      "openrouter-inference-data-processing-followup-2026",
+      "together-ai-prompt-sample-exposure-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "MiniMax：转发推理请求中的网址访问与日志",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "厂商回应 · 已确认网址记录，未证实完整会话向第三方披露",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "openrouter-inference-data-processing-followup-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
       "shadow-ai"
+    ]
+  },
+  {
+    "title": "Phala 初步报告 · OpenRouter / 推理提供商",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://phala.com/posts/phala-november-preliminary-incident-report",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "openrouter-inference-data-processing-followup-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "Novita 提供商通告 · OpenRouter / 推理提供商",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://novita.ai/blog/minimax-requests-privacy-notice/",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "openrouter-inference-data-processing-followup-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "Atlas Cloud 提供商通告 · OpenRouter / 推理提供商",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "openrouter-inference-data-processing-followup-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "Phala 11 月 23 日详细报告 · OpenRouter / 推理提供商",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://phala.com/tr/posts/phala-november-detailed-incident-report",
+    "reading": "news-openrouter-inference-data-processing-followup-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "openrouter-inference-data-processing-followup-2026",
+      "phala-inference-and-cloud-kms-incident-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "OpenAI 技术文章原文 · OpenAI",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://openai.com/index/perplexity-and-intelligence/",
+    "reading": "news-openai-pretraining-perplexity-proposal-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-22",
+    "pages": [
+      "topic-agent-red-team.html"
+    ],
+    "news_ids": [
+      "openai-pretraining-perplexity-proposal-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Together AI 提示词样本泄露通告",
+    "kind": "安全通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+    "reading": "news-together-ai-prompt-sample-exposure-2026.html",
+    "status": "原始通告 · 影响范围仍在调查",
+    "path": "2026-11-21",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "dragos-ai-inference-canary-study",
+      "together-ai-prompt-sample-exposure-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Dragos 推理链路研究 · Together AI",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+    "reading": "news-together-ai-prompt-sample-exposure-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-21",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "dragos-ai-inference-canary-study",
+      "together-ai-prompt-sample-exposure-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Obot 维护者 MCP 连接凭据公告",
+    "kind": "维护者公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-89qx-gch8-6rcw",
+    "reading": "news-obot-mcp-credential-boundary-cve-2026-145652.html",
+    "status": "11 月 20 日首报",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "obot-mcp-credential-boundary-cve-2026-145652"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-145652 原始登记",
+    "kind": "CVE 原始记录",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145652.json",
+    "reading": "news-obot-mcp-credential-boundary-cve-2026-145652.html",
+    "status": "12 月 6 日登记 · 12 月 7 日元数据更新",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "obot-mcp-credential-boundary-cve-2026-145652"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "挪威国家安全局（NSM）公开通告与响应指南",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management",
+    "reading": "news-azure-apim-classic-credential-exposure-2026-11.html",
+    "status": "监管机构原文 · 含处置说明",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "azure-apim-classic-credential-exposure-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "微软定向客户通知 MZK9-GH0 的公开报道 · Microsoft Azure",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
+    "reading": "news-azure-apim-classic-credential-exposure-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "azure-apim-classic-credential-exposure-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Azure 中国区独立运营与隔离说明 · Microsoft Azure",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.azure.cn/zh-cn/reliability/concept-reliability-sovereignty",
+    "reading": "news-azure-apim-classic-credential-exposure-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "azure-apim-classic-credential-exposure-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Azure 中国区 APIM 命名值与 Key Vault 引用文档 · Microsoft Azure",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://docs.azure.cn/en-us/api-management/api-management-howto-properties",
+    "reading": "news-azure-apim-classic-credential-exposure-2026-11.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "azure-apim-classic-credential-exposure-2026-11"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "CERT-In：支付工作流与 Agent 工具滥用",
+    "kind": "官方预警",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0062&pageid=PUBVLNOTES02",
+    "reading": "news-cert-in-payment-and-agentic-threat-advisory-2026.html",
+    "status": "原始预警 · 跨行业汇总",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "cert-in-payment-and-agentic-threat-advisory-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "GAO-27-108458：AI 与网络安全",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.gao.gov/assets/gao-27-108458.pdf",
+    "reading": "news-gao-ai-cybersecurity-policy-options-2026.html",
+    "status": "官方报告原文 · 政策选项",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "gao-ai-cybersecurity-policy-options-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "GAO 报告与选项表 · 美国政府问责局（GAO）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.gao.gov/products/gao-27-108458",
+    "reading": "news-gao-ai-cybersecurity-policy-options-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-red-team.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "gao-ai-cybersecurity-policy-options-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security",
+      "agent-red-team"
+    ]
+  },
+  {
+    "title": "Signal 官方公告 · Signal",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://signal.org/blog/protecting-your-privacy/",
+    "reading": "news-signal-mobile-ai-screen-security-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "signal-mobile-ai-screen-security-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "Signal 支持说明与版本矩阵 · Signal",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://support.signal.org/hc/en-us/articles/11338514641306-Screen-security-blocking-Siri-AI",
+    "reading": "news-signal-mobile-ai-screen-security-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "signal-mobile-ai-screen-security-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "美国众议院联合调查：开放权重模型来源与部署",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf",
+    "reading": "news-us-house-open-weight-model-provenance-report-2026.html",
+    "status": "委员会报告原文 · 政策建议",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "us-house-open-weight-model-provenance-report-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "委员会联合公告与建议 · 美国众议院国土安全委员会 / 中国问题特别委员会",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure/",
+    "reading": "news-us-house-open-weight-model-provenance-report-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "us-house-open-weight-model-provenance-report-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "澳大利亚政府 AI 网络事件快速复盘",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf",
+    "reading": "news-australia-medicare-agent-review-2026.html",
+    "status": "政府原文 · 本站为中文解读",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "australia-medicare-agent-review-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "PM&C 事件调查摘要 · 澳大利亚 PM&C / Services Australia",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+    "reading": "news-australia-medicare-agent-review-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "australia-medicare-agent-review-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "PM&C 发布与建议时间线 · 澳大利亚 PM&C / Services Australia",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+    "reading": "news-australia-medicare-agent-review-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-agent-security.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "australia-ai-safety-proposal",
+      "australia-medicare-agent-review-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "AWS 威胁情报原文（含维护方公告引用） · Amazon Threat Intelligence",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+    "reading": "news-aws-cairn-university-threat-research-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "aws-cairn-university-threat-research-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "MONAI Label 维护方公告与补丁状态 · Amazon Threat Intelligence",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
+    "reading": "news-aws-cairn-university-threat-research-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "aws-cairn-university-threat-research-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "MONAI Label 0.8.6 安全发布 · Amazon Threat Intelligence",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6",
+    "reading": "news-aws-cairn-university-threat-research-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-agent-security.html"
+    ],
+    "news_ids": [
+      "aws-cairn-university-threat-research-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "BleepingComputer 刊载 Bell 直接确认及客户通知摘要 · Bell Canada",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+    "reading": "news-bell-enterprise-data-incident-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "bell-enterprise-data-incident-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "Meta Muse 隔离边界研究",
+    "kind": "研究报告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://nebusec.ai/research/meta-muse-credential-exposure/",
+    "reading": "news-meta-muse-sandbox-nebusec-2026.html",
+    "status": "原始研究 · 披露方称已修补；非生产事件",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "meta-muse-sandbox-nebusec-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "agent-red-team",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "生成式人工智能服务已备案信息（2026 年 9 至 10 月）",
+    "kind": "官方公告",
+    "section": "技术文档",
+    "language": "中文",
+    "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+    "reading": "news-cac-genai-filing-sep-oct-2026.html",
+    "status": "原文 · 备案统计",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-data-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "cac-genai-filing-sep-oct-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "shadow-ai"
+    ]
+  },
+  {
+    "title": "Zscaler 投资者关系原始公告 · Zscaler / Anthropic / Mistral",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-partners-frontier-model-providers-help-enterprises",
+    "reading": "news-zscaler-anthropic-mistral-collaboration-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-20",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "zscaler-anthropic-mistral-collaboration-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "PraisonAI 按包列出的安全公告和修复版本",
+    "kind": "维护者公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-9426-q567-pc36",
+    "reading": "news-praisonai-secure-defaults-cve-2026-145055.html",
+    "status": "维护者原文 · 11 月 19 日",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "praisonai-secure-defaults-cve-2026-145055"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "CVE-2026-145055 数据库条目",
+    "kind": "漏洞索引",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://github.com/advisories/GHSA-gcvj-f6wp-x4rm",
+    "reading": "news-praisonai-secure-defaults-cve-2026-145055.html",
+    "status": "GitHub Advisory Database · 12 月 4 日收录",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "praisonai-secure-defaults-cve-2026-145055"
+    ],
+    "companies": [],
+    "topics": [
+      "intent-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "MAS：Know Your Agent 与 Agentic Money Sandbox",
+    "kind": "官方公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026",
+    "reading": "news-mas-know-your-agent-sandbox-2026.html",
+    "status": "演讲原文 · 计划",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mas-know-your-agent-sandbox-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "MAS：PayNow Gen2 第二阶段报告 · 新加坡金融管理局（MAS）",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.mas.gov.sg/-/media/paynow-gen2-phase-2/paynow-gen2-phase-2-report.pdf",
+    "reading": "news-mas-know-your-agent-sandbox-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "mas-know-your-agent-sandbox-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Metano 融资与产品公告 · Metano",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://metano.ai/resources/metano-emerges-from-stealth",
+    "reading": "news-metano-seed-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "metano-seed-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Metano 隐私声明 · Metano",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://metano.ai/privacy",
+    "reading": "news-metano-seed-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "metano-seed-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Metano 公司与团队 · Metano",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://metano.ai/about",
+    "reading": "news-metano-seed-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-financing.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "metano-seed-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "欧盟委员会简报原视频及文字稿 · 欧盟委员会",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298222",
+    "reading": "news-eu-commission-ai-campaign-briefing-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "eu-commission-ai-campaign-briefing-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "欧盟委员会 11 月 23 日简报视频与文字稿 · 欧盟委员会",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://audiovisual.ec.europa.eu/de/media/video/I-298395",
+    "reading": "news-eu-commission-ai-campaign-briefing-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-adaptive-operations.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "eu-commission-ai-campaign-briefing-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "adaptive-operations"
+    ]
+  },
+  {
+    "title": "Eclipse Enclave 运行时文档",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "英文",
+    "url": "https://enclave.eclipse.dev/docs/",
+    "reading": "news-eclipse-enclave-1-0.html",
+    "status": "官方原文 · 未部署验证",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "eclipse-enclave-1-0"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Eclipse 基金会 1.0 发布公告 · Eclipse Foundation",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-eclipse-enclave-10-bringing-security-and-choice",
+    "reading": "news-eclipse-enclave-1-0.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-19",
+    "pages": [
+      "topic-agent-sandbox.html"
+    ],
+    "news_ids": [
+      "eclipse-enclave-1-0"
+    ],
+    "companies": [],
+    "topics": [
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "买方公告 · Palo Alto Networks / Applied Compute",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open",
+    "reading": "news-palo-alto-applied-compute-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-18",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "palo-alto-applied-compute-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "买方 8-K 及附件 · Palo Alto Networks / Applied Compute",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://investors.paloaltonetworks.com/static-files/c70b2bd5-d86b-4a4f-8380-c7d6c626b191",
+    "reading": "news-palo-alto-applied-compute-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-18",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "palo-alto-applied-compute-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "Applied Compute 平台和美国团队 · Palo Alto Networks / Applied Compute",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.appliedcompute.com/careers",
+    "reading": "news-palo-alto-applied-compute-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-18",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "palo-alto-applied-compute-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
+    ]
+  },
+  {
+    "title": "Applied Compute 总部声明 · Palo Alto Networks / Applied Compute",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://www.appliedcompute.com/legals/privacy-policy",
+    "reading": "news-palo-alto-applied-compute-definitive-agreement-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-18",
+    "pages": [
+      "topic-data-security.html",
+      "topic-financing.html"
+    ],
+    "news_ids": [
+      "palo-alto-applied-compute-definitive-agreement-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "financing",
+      "data-security"
     ]
   },
   {
@@ -1622,6 +5714,7 @@
     "path": "2026-11-18",
     "pages": [
       "topic-agent-red-team.html",
+      "topic-agent-sandbox.html",
       "topic-intent-security.html",
       "topic-shadow-agent.html",
       "zenity.html"
@@ -1635,34 +5728,8 @@
     "topics": [
       "shadow-ai",
       "intent-security",
-      "agent-red-team"
-    ]
-  },
-  {
-    "title": "Zenity 官方运营与研发地点说明 · Zenity",
-    "kind": "新闻资料",
-    "section": "技术文档",
-    "language": "原文",
-    "url": "https://zenity.io/press-release/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
-    "reading": "news-zenity-for-sandboxes-announcement.html",
-    "status": "来源页 · 阅读范围见新闻",
-    "path": "2026-11-18",
-    "pages": [
-      "topic-agent-red-team.html",
-      "topic-intent-security.html",
-      "topic-shadow-agent.html",
-      "zenity.html"
-    ],
-    "news_ids": [
-      "zenity-for-sandboxes-announcement"
-    ],
-    "companies": [
-      "zenity"
-    ],
-    "topics": [
-      "shadow-ai",
-      "intent-security",
-      "agent-red-team"
+      "agent-red-team",
+      "agent-sandbox"
     ]
   },
   {
@@ -1699,6 +5766,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-18",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-data-security.html",
       "topic-financing.html"
     ],
@@ -1708,7 +5776,8 @@
     "companies": [],
     "topics": [
       "financing",
-      "data-security"
+      "data-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1721,6 +5790,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-18",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-data-security.html",
       "topic-financing.html"
     ],
@@ -1730,7 +5800,108 @@
     "companies": [],
     "topics": [
       "financing",
-      "data-security"
+      "data-security",
+      "agent-sandbox"
+    ]
+  },
+  {
+    "title": "Microsoft Defender XDR 设备码钓鱼防护预览",
+    "kind": "技术文档",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks",
+    "reading": "news-defender-xdr-trusted-identity-copilot-cli-preview.html",
+    "status": "Microsoft Learn 原文 · XDR 公开预览与租户条件",
+    "path": "2026-11-17",
+    "pages": [
+      "defender.html",
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "defender-xdr-trusted-identity-copilot-cli-preview"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Microsoft Defender XDR 11 月功能摘要 · Microsoft Defender",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+    "reading": "news-defender-xdr-trusted-identity-copilot-cli-preview.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-17",
+    "pages": [
+      "defender.html",
+      "topic-adaptive-operations.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "defender-xdr-trusted-identity-copilot-cli-preview"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "adaptive-operations",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Zenity 微软生态集成公告 · Zenity",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://zenity.io/blog/zenity-now-secures-agents-across-your-microsoft-ecosystem",
+    "reading": "news-zenity-microsoft-ecosystem-coverage-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-17",
+    "pages": [
+      "topic-intent-security.html",
+      "topic-shadow-agent.html",
+      "zenity.html"
+    ],
+    "news_ids": [
+      "zenity-microsoft-ecosystem-coverage-2026"
+    ],
+    "companies": [
+      "zenity"
+    ],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "微软 Agent Framework 官方通告与处置说明",
+    "kind": "事件通告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
+    "reading": "news-microsoft-agent-framework-pypi-compromise.html",
+    "status": "微软官方原文 · 2026-11-25 更新与处置说明",
+    "path": "2026-11-17",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-agent-security.html",
+      "topic-data-security.html",
+      "topic-intent-security.html"
+    ],
+    "news_ids": [
+      "microsoft-agent-framework-pypi-compromise"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "intent-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1743,6 +5914,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-17",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-agent-security.html",
       "topic-data-security.html",
       "topic-intent-security.html"
@@ -1753,7 +5925,8 @@
     "companies": [],
     "topics": [
       "data-security",
-      "intent-security"
+      "intent-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1766,6 +5939,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-17",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-agent-security.html",
       "topic-data-security.html",
       "topic-intent-security.html"
@@ -1776,7 +5950,8 @@
     "companies": [],
     "topics": [
       "data-security",
-      "intent-security"
+      "intent-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1789,6 +5964,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-17",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-agent-security.html",
       "topic-data-security.html",
       "topic-intent-security.html"
@@ -1799,7 +5975,8 @@
     "companies": [],
     "topics": [
       "data-security",
-      "intent-security"
+      "intent-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1812,6 +5989,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-17",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-agent-security.html",
       "topic-data-security.html",
       "topic-intent-security.html"
@@ -1822,7 +6000,8 @@
     "companies": [],
     "topics": [
       "data-security",
-      "intent-security"
+      "intent-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -1881,6 +6060,31 @@
     ]
   },
   {
+    "title": "微软 Ignite Book of News · Windows 两条运行时路径 · Microsoft Defender",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+    "reading": "news-defender-runtime-ga-documentation-gap.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-17",
+    "pages": [
+      "defender.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "defender-runtime-ga-documentation-gap"
+    ],
+    "companies": [
+      "defender"
+    ],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
     "title": "Learn运行时概览，仍标Preview · Microsoft Defender",
     "kind": "新闻资料",
     "section": "技术文档",
@@ -1904,36 +6108,6 @@
     ],
     "topics": [
       "shadow-ai",
-      "intent-security"
-    ]
-  },
-  {
-    "title": "Learn Agent支持矩阵 · Microsoft Defender",
-    "kind": "新闻资料",
-    "section": "技术文档",
-    "language": "原文",
-    "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
-    "reading": "news-defender-runtime-ga-documentation-gap.html",
-    "status": "来源页 · 阅读范围见新闻",
-    "path": "2026-11-17",
-    "pages": [
-      "defender.html",
-      "topic-adaptive-operations.html",
-      "topic-agent-security.html",
-      "topic-intent-security.html",
-      "topic-shadow-agent.html"
-    ],
-    "news_ids": [
-      "defender-preview-tool-response-limit",
-      "defender-runtime-ga-documentation-gap",
-      "microsoft-november-mxc"
-    ],
-    "companies": [
-      "defender"
-    ],
-    "topics": [
-      "shadow-ai",
-      "adaptive-operations",
       "intent-security"
     ]
   },
@@ -2429,6 +6603,28 @@
     "topics": []
   },
   {
+    "title": "Phala 11 月 10 日初报 · Phala",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://phala.com/posts/phala-november-preliminary-incident-report/",
+    "reading": "news-phala-inference-and-cloud-kms-incident-2026.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-11-10",
+    "pages": [
+      "topic-agent-sandbox.html",
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "phala-inference-and-cloud-kms-incident-2026"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security",
+      "agent-sandbox"
+    ]
+  },
+  {
     "title": "Cyera任务级访问模型说明 · Cyera",
     "kind": "新闻资料",
     "section": "技术文档",
@@ -2465,6 +6661,7 @@
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-10",
     "pages": [
+      "topic-agent-sandbox.html",
       "topic-agent-security.html",
       "topic-data-security.html"
     ],
@@ -2473,7 +6670,8 @@
     ],
     "companies": [],
     "topics": [
-      "data-security"
+      "data-security",
+      "agent-sandbox"
     ]
   },
   {
@@ -2672,24 +6870,6 @@
     "section": "技术文档",
     "language": "原文",
     "url": "https://www.minister.defence.gov.au/media-releases/2026-11-10/new-australian-ai-safety-security-protections",
-    "reading": "news-australia-ai-safety-proposal.html",
-    "status": "来源页 · 阅读范围见新闻",
-    "path": "2026-11-10",
-    "pages": [
-      "topic-agent-security.html"
-    ],
-    "news_ids": [
-      "australia-ai-safety-proposal"
-    ],
-    "companies": [],
-    "topics": []
-  },
-  {
-    "title": "PM&C快速审查入口 · 澳大利亚政府",
-    "kind": "新闻资料",
-    "section": "技术文档",
-    "language": "原文",
-    "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
     "reading": "news-australia-ai-safety-proposal.html",
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-11-10",
@@ -2983,7 +7163,8 @@
     "path": "2026-11-05",
     "pages": [
       "defender.html",
-      "topic-adaptive-operations.html"
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html"
     ],
     "news_ids": [
       "microsoft-november-mxc"
@@ -2992,7 +7173,8 @@
       "defender"
     ],
     "topics": [
-      "adaptive-operations"
+      "adaptive-operations",
+      "agent-sandbox"
     ]
   },
   {
@@ -3006,7 +7188,8 @@
     "path": "2026-11-05",
     "pages": [
       "defender.html",
-      "topic-adaptive-operations.html"
+      "topic-adaptive-operations.html",
+      "topic-agent-sandbox.html"
     ],
     "news_ids": [
       "microsoft-november-mxc"
@@ -3015,7 +7198,8 @@
       "defender"
     ],
     "topics": [
-      "adaptive-operations"
+      "adaptive-operations",
+      "agent-sandbox"
     ]
   },
   {
@@ -3362,11 +7546,57 @@
     "topics": []
   },
   {
+    "title": "Google Workspace MCP 与 CLI 正式可用及管理控制",
+    "kind": "产品公告",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/",
+    "reading": "news-google-workspace-agentic-client-enforcement.html",
+    "status": "Google 官方原文 · 2026-11-24",
+    "path": "2026-10-12",
+    "pages": [
+      "topic-agent-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "google-workspace-agentic-client-enforcement"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
     "title": "Google Workspace官方发布记录 · Google Workspace",
     "kind": "新闻资料",
     "section": "技术文档",
     "language": "原文",
     "url": "https://developers.google.com/workspace/release-notes",
+    "reading": "news-google-workspace-agentic-client-enforcement.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-10-12",
+    "pages": [
+      "topic-agent-security.html",
+      "topic-intent-security.html",
+      "topic-shadow-agent.html"
+    ],
+    "news_ids": [
+      "google-workspace-agentic-client-enforcement"
+    ],
+    "companies": [],
+    "topics": [
+      "shadow-ai",
+      "intent-security"
+    ]
+  },
+  {
+    "title": "Google Workspace 11 月 24 日正式可用公告 · Google Workspace",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
     "reading": "news-google-workspace-agentic-client-enforcement.html",
     "status": "来源页 · 阅读范围见新闻",
     "path": "2026-10-12",
@@ -3420,5 +7650,45 @@
     ],
     "companies": [],
     "topics": []
+  },
+  {
+    "title": "EUR-Lex 法规 (EU) 2026/1744 正式文本",
+    "kind": "法规原文",
+    "section": "行业标准",
+    "language": "原文",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+    "reading": "news-eu-ai-act-art50-marking-transition-2026-12.html",
+    "status": "EUR-Lex 正式文本 · Article 50(2) 过渡规则",
+    "path": "2026-07-24",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "eu-ai-act-art50-marking-transition-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
+  },
+  {
+    "title": "欧盟委员会 AI Act Service Desk 执行时间说明 · 欧盟",
+    "kind": "新闻资料",
+    "section": "技术文档",
+    "language": "原文",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+    "reading": "news-eu-ai-act-art50-marking-transition-2026-12.html",
+    "status": "来源页 · 阅读范围见新闻",
+    "path": "2026-07-24",
+    "pages": [
+      "topic-data-security.html"
+    ],
+    "news_ids": [
+      "eu-ai-act-art50-marking-transition-2026-12"
+    ],
+    "companies": [],
+    "topics": [
+      "data-security"
+    ]
   }
 ]

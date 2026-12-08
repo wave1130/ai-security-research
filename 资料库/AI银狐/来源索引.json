@@ -70,5 +70,13 @@
     "title": "甲蚁（G01）团伙攻击态势深入分析报告",
     "url": "https://www.cert.org.cn/publish/main/10/2026/20260928181524758579103/20260928181524758579103_.html",
     "scope": "仅取得原始公告搜索索引；正文附件未获取，直接访问返回404"
+  },
+  {
+    "id": "cncert-g04",
+    "org": "CNCERT / 安恒信息",
+    "date": "2026-12-04",
+    "title": "CNCERT 银狐“灰鹦（G04）”团伙攻击态势分析",
+    "url": "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm",
+    "scope": "已核对网页原文的事件、仿冒主题与统计口径；未复测样本或独立验证监测数据。"
   }
 ]

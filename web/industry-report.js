@@ -2,7 +2,12 @@
 const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const id = new URLSearchParams(location.search).get('id') || 'cyera';
 const report = window.INDUSTRY_REPORTS.find(r=>r.id===id);
-if (!report) {
+if (report?.mergedInto) {
+ const target = new URL(report.mergedInto, location.href);
+ const oldChapter = /^#section-(\d+)$/.exec(location.hash);
+ target.hash = oldChapter ? (report.sectionAnchors?.[Number(oldChapter[1])-1] || '') : location.hash;
+ location.replace(target);
+} else if (!report) {
  document.querySelector('#reading').innerHTML='<h1>未找到该资料</h1><p>请从研究资料库重新选择。</p><a href="industry.html#library">返回资料库 →</a>';
 } else {
  document.title=report.title+' · 行业分析详细解读';

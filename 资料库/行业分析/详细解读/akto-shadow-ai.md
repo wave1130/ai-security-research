@@ -68,4 +68,4 @@ Atlas 优先回应员工使用工具与端点治理；Argus 关注自建 Agent�
 
 ## 延伸阅读
 
-- [影子 AI 综合专题](../../../web/shadow-ai.html#akto)
+- [影子 AI 综合专题](../../../web/topic-shadow-agent.html#akto)

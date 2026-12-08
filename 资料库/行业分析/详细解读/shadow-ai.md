@@ -124,4 +124,4 @@ Akto 连接器文档提供了具体例子：Endpoint Shield 组合本地 MCP 发
 
 ## 延伸阅读
 
-- [打开完整影子 AI 专题](../../../web/shadow-ai.html)
+- [打开完整影子 AI 专题](../../../web/topic-shadow-agent.html)

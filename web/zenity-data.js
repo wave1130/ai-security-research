@@ -4,7 +4,7 @@ window.PRODUCT_RESEARCH = {
   "tagline": "在 Agent 做出行动时，理解并约束它。",
   "lead": "围绕 Surface、Enforce、Protect，展开资产可见性、身份、MCP、安全边界与 AI 检测响应。",
   "channel": "https://www.youtube.com/@zenitysecurity/videos",
-  "updated": "2026-11-19",
+  "updated": "2026-11-20",
   "flow": [
     [
       "SURFACE",
@@ -71,6 +71,10 @@ window.PRODUCT_RESEARCH = {
     "arise": {
       "title": "SACR ARISE 框架",
       "url": "https://softwareanalyst.substack.com/p/arise-agentic-runtime-identity-security"
+    },
+    "microsoft-ecosystem": {
+      "title": "Zenity 微软生态集成公告 · 2026-11-17",
+      "url": "https://zenity.io/blog/zenity-now-secures-agents-across-your-microsoft-ecosystem"
     }
   },
   "sections": [
@@ -82,7 +86,20 @@ window.PRODUCT_RESEARCH = {
         "厂商提出从引导、限制到冻结、重建的不同响应级别。实际验收应逐个记录哪些动作需要审批，冻结时是否保留证据，限制网络与撤销凭据是否同时生效，以及重建前后的日志和策略是否可核对。",
         "公告列举 OpenShell、E2B、Daytona 和 Modal。不同平台开放的控制接口、默认态、许可证和租户上线节奏未核实；目前不能从产品示意推断各平台都支持相同级别的防护。"
       ],
-      "sources": ["sandboxes"]
+      "sources": [
+        "sandboxes"
+      ]
+    },
+    {
+      "title": "微软生态：遥测、风险信号和阻断分别验收",
+      "label": "2026-11-20 补录 · 厂商公告解读",
+      "paragraphs": [
+        "Zenity 11月17日称其 Foundry 接入已迁移至新 Agent Service，且可向 Agent 365 提供跨多个微软平台的 Agent 风险信号。该能力属于风险上下文汇集；不等于 Agent 365 直接施加所有策略。",
+        "公告对 Cowork 和 Agent Builder 强调遥测和发现；对 GitHub Copilot coding agent 及 Microsoft 365 中的 Claude Enterprise 宣称可内联防护，Copilot Studio 的指定运行环境则是受限内联能力。不同环境的许可、版本和执行证据仍需实测。"
+      ],
+      "sources": [
+        "microsoft-ecosystem"
+      ]
     },
     {
       "title": "产品定位：治理 Agent 的决策与行动",
